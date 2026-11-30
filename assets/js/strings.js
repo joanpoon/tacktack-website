@@ -7,6 +7,7 @@ window.TT_STRINGS = {
     pieces: n => n === 1 ? "1 piece" : n + " pieces",
     comingSoon: "Coming soon", dropH: { neu: "New this week", latest: "Latest pieces" },
     badge: { hold: "On hold", sold: "Sold", neu: "New this week", preorder: "Pre-order" },
+    inquire: "Inquire now",
     grades: {
       "brand-new": ["Brand new", "Unused, never installed; in its original packaging unless stated."],
       "display": ["Display", "Never used at home, shown in a showroom or shop."],
@@ -34,6 +35,7 @@ window.TT_STRINGS = {
     },
     policy: {
       sold: "This piece has found a new home. WhatsApp us for something similar.",
+      inquire: "Inquire now. It is not in Hong Kong yet: once it lands, you pick up from the showroom by appointment or we deliver.",
       dep: d => "A 30% deposit (" + d + ") reserves it. Balance before pickup or delivery.",
       preorderDep: d => "Pre-order with a 30% deposit (" + d + "). It is not in Hong Kong yet: we ship it when it lands, then you pick up from the showroom by appointment or we deliver. Balance before pickup or delivery.",
       preorderDepNoted: d => "Pre-order with a 30% deposit (" + d + "). It is not in Hong Kong yet: we ship it when it lands, then you pick up from the showroom by appointment or we deliver. Balance before pickup or delivery.",
@@ -42,11 +44,13 @@ window.TT_STRINGS = {
     },
     wa: {
       ask: "WhatsApp to reserve",
+      askInquire: "Inquire now",
       askPreorder: "WhatsApp to pre-order",
       askHold: "Join the waitlist",
       askSold: "WhatsApp me for similar pieces",
       general: "Chat on WhatsApp",
       msg: (name, url, sku) => "Hi Tack, tack! I'm interested in " + name + (sku ? " (SKU " + sku + ")" : "") + ". Is it still available?\n" + url,
+      msgInquire: (name, url) => "Hi Tack, tack! I'd like to inquire about " + name + ".\n" + url,
       msgPreorder: (name, url, sku) => "Hi Tack, tack! I'd like to pre-order " + name + (sku ? " (SKU " + sku + ")" : "") + ". Please let me know when it lands.\n" + url,
       msgHold: (name, url, sku) => "Hi Tack, tack! " + name + (sku ? " (SKU " + sku + ")" : "") + " shows as on hold. Could you let me know if it becomes available?\n" + url,
       msgSold: (name, url, sku) => "Hi Tack, tack! I saw " + name + (sku ? " (SKU " + sku + ")" : "") + " in your sold archive. Please let me know if you find another one.\n" + url,
@@ -82,6 +86,7 @@ window.TT_STRINGS = {
     pieces: n => n + " 件",
     comingSoon: "即將上架", dropH: { neu: "本週新貨", latest: "最新貨品" },
     badge: { hold: "已留貨", sold: "已售出", neu: "本週新貨", preorder: "預購" },
+    inquire: "歡迎查詢",
     grades: {
       "brand-new": ["全新", "未使用、未安裝；除另有註明外，連原裝包裝。"],
       "display": ["展示品", "未曾家用，曾於陳列室或店舖展示。"],
@@ -109,6 +114,7 @@ window.TT_STRINGS = {
     },
     policy: {
       sold: "這件已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。",
+      inquire: "歡迎查詢。這件尚未到港，到港後才安排自取或送貨。",
       dep: d => "付 30% 訂金（" + d + "）即可留貨。餘款須於自取或送貨前付清。",
       preorderDep: d => "預購付 30% 訂金（" + d + "）。這件尚未到港：日本空運，到港後才安排自取或送貨。餘款須於自取或送貨前付清。",
       preorderDepNoted: d => "預購付 30% 訂金（" + d + "）。這件尚未到港，到港後才安排自取或送貨。餘款須於自取或送貨前付清。",
@@ -117,11 +123,13 @@ window.TT_STRINGS = {
     },
     wa: {
       ask: "WhatsApp 查詢／留貨",
+      askInquire: "歡迎查詢",
       askPreorder: "WhatsApp 預購",
       askHold: "加入候補名單",
       askSold: "WhatsApp 我查詢同類貨品",
       general: "WhatsApp 聯絡我們",
       msg: (name, url, sku) => "你好 Tack, tack!，我想查詢「" + name + "」" + (sku ? "（貨號 " + sku + "）" : "") + "，請問還有貨嗎？\n" + url,
+      msgInquire: (name, url) => "你好 Tack, tack!，我想查詢「" + name + "」。\n" + url,
       msgPreorder: (name, url, sku) => "你好 Tack, tack!，我想預購「" + name + "」" + (sku ? "（貨號 " + sku + "）" : "") + "，到貨後可以通知我嗎？\n" + url,
       msgHold: (name, url, sku) => "你好 Tack, tack!，「" + name + "」" + (sku ? "（貨號 " + sku + "）" : "") + "顯示已留貨，如果重新有貨可以通知我嗎？\n" + url,
       msgSold: (name, url, sku) => "你好 Tack, tack!，我在已售出區看到「" + name + "」" + (sku ? "（貨號 " + sku + "）" : "") + "，如果再找到同款可以通知我嗎？\n" + url,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-30",
  "homepageDrop": [
  "andtradition-lato-ln8-verde-grigio",
  "andtradition-rotate-sc73-ivory",
@@ -1668,7 +1668,6 @@
   {
    "slug": "akari-55d",
    "zhType": "和紙吊燈",
-   "sku": "TT-NOG-0001",
    "featured": false,
    "dropDate": "2026-09-24",
    "newFrom": "2026-10-08",
@@ -1725,8 +1724,12 @@
      "zh": "只售燈罩。香港電線及安裝可按需要安排。"
     }
    },
-   "price": 2080,
-   "status": "sold",
+   "status": "pre-order",
+   "inquire": true,
+   "stockNote": {
+    "en": "Next batch arriving soon. Pre-order available.",
+    "zh": "下一批即將到貨。仍可預購。"
+   },
    "fulfilment": "both",
    "notices": [
     "cordNotIncluded"
@@ -1906,8 +1909,12 @@
      "zh": "只售燈罩。香港電線及安裝可按需要安排。"
     }
    },
-   "price": 1780,
-   "status": "sold",
+   "status": "pre-order",
+   "inquire": true,
+   "stockNote": {
+    "en": "Next batch arriving soon. Pre-order available.",
+    "zh": "下一批即將到貨。仍可預購。"
+   },
    "fulfilment": "both",
    "notices": [
     "cordNotIncluded"
@@ -3322,6 +3329,74 @@
     "w": 55,
     "d": 55,
     "h": 53,
+    "unit": "cm"
+   }
+  },
+  {
+   "slug": "akari-45d-sold",
+   "zhType": "和紙吊燈",
+   "featured": false,
+   "brand": "AKARI",
+   "name": {
+    "en": "AKARI 45D Pendant",
+    "zh": "AKARI 45D 吊燈"
+   },
+   "model": "45D",
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "description": {
+    "en": "The 45D has the same organic, irregular ribbing as its bigger sibling in a more versatile 45 cm size. It works over a small dining table, in a bedroom, or grouped with other AKARI at different heights. Washi paper, bamboo and a light steel frame, handmade in Gifu, Japan.",
+    "zh": "45D 保留了 55D 那種有機、不規則的竹骨線條，換成更百搭的 45 cm 尺寸。吊在小餐桌上、放在睡房，或者與其他 AKARI 高低錯落地掛在一起，也很好看。和紙、竹骨配輕巧鋼架，日本岐阜人手製作。"
+   },
+   "category": "lighting",
+   "status": "sold",
+   "fulfilment": "both",
+   "price": 1780,
+   "photos": [
+    "/assets/products/akari-45d/1.jpg",
+    "/assets/products/akari-45d/2.jpg",
+    "/assets/products/akari-45d/3.jpg",
+    "/assets/products/akari-45d/4.jpg",
+    "/assets/products/akari-45d/5.jpg",
+    "/assets/products/akari-45d/6.jpg"
+   ],
+   "photoAlt": {
+    "en": "Isamu Noguchi AKARI 45D pendant lamp, lit, in a living room with a sofa, plant and bookcase: round natural white washi shade on bamboo ribbing, 45 cm across",
+    "zh": "野口勇 AKARI 45D 和紙吊燈亮燈，掛在有沙發、植物及書櫃的客廳：原色白和紙配竹骨圓形燈罩，直徑 45 cm"
+   },
+   "photoAlts": {
+    "en": [
+     "Isamu Noguchi AKARI 45D pendant lamp, lit, in a living room with a sofa, plant and bookcase: round natural white washi shade on bamboo ribbing, 45 cm across",
+     "The AKARI 45D glowing above a black dining table in a pale, curved room",
+     "The AKARI 45D hanging in an attic bedroom under skylights",
+     "The AKARI 45D pendant against a dark brown background, unlit",
+     "The AKARI 45D pendant lit against a dark background, glowing warm through the washi paper",
+     "The AKARI 45D paper shade lit under dark timber ceiling beams"
+    ],
+    "zh": [
+     "野口勇 AKARI 45D 和紙吊燈亮燈，掛在有沙發、植物及書櫃的客廳：原色白和紙配竹骨圓形燈罩，直徑 45 cm",
+     "AKARI 45D 在淺色弧形房間的黑色餐桌上方亮燈",
+     "AKARI 45D 和紙吊燈掛在有天窗的斜頂閣樓睡房",
+     "AKARI 45D 吊燈（未亮燈），深啡色背景",
+     "AKARI 45D 吊燈亮燈，暖光透過和紙，深色背景",
+     "AKARI 45D 和紙燈罩亮燈，掛在深色木樑下"
+    ]
+   },
+   "designer": "Isamu Noguchi",
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "dimensions": {
+    "w": 45,
+    "d": 45,
+    "h": 44,
     "unit": "cm"
    }
   },
