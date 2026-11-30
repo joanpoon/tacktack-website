@@ -308,6 +308,8 @@ def feed_record(product: dict, lang: str) -> tuple[dict | None, str | None, str 
         if status == "other":
             return None, f"{label}: status {product.get('status')!r} is not purchasable", None
         return None, f"{label}: {STATUS_REASON[status]}", None
+    if product.get("inquire"):
+        return None, f"{slug or label}: inquire, no public price", None
     if not sku:
         kind = "Pre-order" if status == "preorder" else "Available"
         return None, f"{slug}: {kind}, no SKU", None
@@ -499,6 +501,9 @@ def sync_product_node(node: dict, product: dict, lang: str, page_name: str, page
     sku = (product.get("sku") or "").strip()
     if sku:
         changed |= set_if(node, "sku", sku)
+    elif product.get("inquire") and "sku" in node:
+        node.pop("sku", None)
+        changed = True
     brand = (product.get("brand") or "").strip()
     if brand:
         changed |= set_if(node, "brand", {"@type": "Brand", "name": brand})
@@ -513,6 +518,7 @@ def sync_product_node(node: dict, product: dict, lang: str, page_name: str, page
     status = normalize_status(product.get("status"))
     availability = SCHEMA_AVAILABILITY.get(status)
     condition = schema_condition((product.get("condition") or {}).get("grade"))
+    inquire = bool(product.get("inquire"))
     price = product.get("price")
     if isinstance(price, float) and price.is_integer():
         price = int(price)
@@ -533,7 +539,14 @@ def sync_product_node(node: dict, product: dict, lang: str, page_name: str, page
             changed |= set_if(offer, "availability", availability)
         if condition:
             changed |= set_if(offer, "itemCondition", condition)
-        if isinstance(price, (int, float)) and not isinstance(price, bool):
+        if inquire:
+            if "price" in offer:
+                offer.pop("price", None)
+                changed = True
+            if "priceCurrency" in offer:
+                offer.pop("priceCurrency", None)
+                changed = True
+        elif isinstance(price, (int, float)) and not isinstance(price, bool):
             changed |= set_if(offer, "price", price)
             changed |= set_if(offer, "priceCurrency", "HKD")
     return changed
@@ -720,6 +733,8 @@ def self_test() -> None:
     assert held is None and "On hold" in held_reason
     no_sku, no_sku_reason, _note = feed_record({**sample, "sku": ""}, "en")
     assert no_sku is None and "no SKU" in no_sku_reason
+    inquire_item, inquire_reason, _note = feed_record({**sample, "inquire": True, "sku": "", "price": None}, "en")
+    assert inquire_item is None and "no public price" in (inquire_reason or "")
 
 
 def main() -> None:
