@@ -24,14 +24,15 @@ window.TT_STRINGS = {
     scaleTitle: "Our 5-grade condition scale",
     gradeHelp: "What do the grades mean?",
     labels: { designer: "Designer", brand: "Brand", model: "Model", year: "Year", colour: "Colour", material: "Material", origin: "Origin", dims: "Dimensions", weight: "Weight", sku: "SKU", condition: "Condition", details: "Good to know", fulfilment: "Pickup & delivery", policy: "Reserving & paying", story: "The story", specs: "Details" },
-    stock: { available: "Available now", onHold: "On hold right now", onHoldPreorder: "On hold in Hong Kong. More are available to pre-order: Japan air freight, and we ship it when it lands.", sold: "This piece has found its home", preorder: "Coming soon · pre-order available. Japan air freight; we ship it when it lands." },
+    stock: { available: "Available now", onHold: "On hold right now", onHoldPreorder: "On hold in Hong Kong. More are available to pre-order: Japan air freight, and we ship it when it lands.", sold: "This piece has found its home", preorder: "Coming soon · pre-order available. Japan air freight; we ship it when it lands.", inquire: "Next batch arriving soon. It is not in Hong Kong yet." },
     retail: p => "New retail approx. " + p,
     fulfil: {
       pickup: "Showroom self-pickup by appointment. We share the address when you book.",
       delivery: "Delivery across Hong Kong, quoted over WhatsApp.",
       both: "Showroom self-pickup by appointment, or delivery across Hong Kong quoted over WhatsApp. Small pieces can go by courier.",
       preorder: "Japan air freight. Once it lands in Hong Kong, pick up from the showroom by appointment or we deliver across Hong Kong, quoted on WhatsApp.",
-      preorderNoted: "Once it lands in Hong Kong, pick up from the showroom by appointment or we deliver across Hong Kong, quoted on WhatsApp."
+      preorderNoted: "Once it lands in Hong Kong, pick up from the showroom by appointment or we deliver across Hong Kong, quoted on WhatsApp.",
+      inquire: "Once it lands in Hong Kong, pick up from the showroom by appointment or we deliver across Hong Kong, quoted on WhatsApp."
     },
     policy: {
       sold: "This piece has found a new home. WhatsApp us for something similar.",
@@ -103,14 +104,15 @@ window.TT_STRINGS = {
     scaleTitle: "五級品相評級",
     gradeHelp: "評級代表甚麼？",
     labels: { designer: "設計師", brand: "品牌", model: "型號", year: "年份", colour: "顏色", material: "物料", origin: "產地", dims: "尺寸", weight: "重量", sku: "貨號", condition: "品相", details: "小提示", fulfilment: "自取及送貨", policy: "留貨及付款", story: "設計故事", specs: "規格" },
-    stock: { available: "現貨供應", onHold: "目前已被留貨", onHoldPreorder: "香港現貨已被留貨。仍可預購更多：日本空運，到港後寄出。", sold: "這件已經找到新主人", preorder: "即將到貨 · 接受預購。日本空運，到港後寄出。" },
+    stock: { available: "現貨供應", onHold: "目前已被留貨", onHoldPreorder: "香港現貨已被留貨。仍可預購更多：日本空運，到港後寄出。", sold: "這件已經找到新主人", preorder: "即將到貨 · 接受預購。日本空運，到港後寄出。", inquire: "下一批即將到貨，尚未到港。" },
     retail: p => "全新參考價約 " + p,
     fulfil: {
       pickup: "Showroom 預約自取，確認後會提供地址。",
       delivery: "全港送貨，運費經 WhatsApp 報價。",
       both: "可於 Showroom 預約自取，或全港送貨（運費經 WhatsApp 報價）。小件貨品可安排速遞。",
       preorder: "日本空運。到港後可於 Showroom 預約自取，或全港送貨（運費經 WhatsApp 報價）。",
-      preorderNoted: "到港後可於 Showroom 預約自取，或全港送貨（運費經 WhatsApp 報價）。"
+      preorderNoted: "到港後可於 Showroom 預約自取，或全港送貨（運費經 WhatsApp 報價）。",
+      inquire: "到港後可於 Showroom 預約自取，或全港送貨（運費經 WhatsApp 報價）。"
     },
     policy: {
       sold: "這件已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。",
