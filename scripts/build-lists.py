@@ -166,7 +166,8 @@ def badges(p, lang):
 def price_html(p, lang):
     if st(p) == "sold":
         return f'<span class="sold-label">{esc(S[lang]["badge"]["sold"])}</span>'
-    if p.get("inquire"):
+    # Priced inbound pieces keep inquire (not 現貨, not pre-order) and still show the HKD price.
+    if p.get("inquire") and not p.get("price"):
         label = "歡迎查詢" if lang == "zh" else "Inquire now"
         return f"<span>{esc(label)}</span>"
     r = f'<span class="retail">{esc(S[lang]["retail"].format(money(p["retailPrice"])))}</span>' if p.get("retailPrice") else ""
@@ -211,7 +212,8 @@ def sig(lst, lang):
     rows = []
     for p in lst:
         sold = st(p) == "sold"
-        price_bit = "0" if sold else ("inquire" if p.get("inquire") else js_str(p.get("price") or 0))
+        unpriced = p.get("inquire") and not p.get("price")
+        price_bit = "0" if sold else ("inquire" if unpriced else js_str(p.get("price") or 0))
         rows.append(":".join([p["slug"], st(p), "1" if is_new(p) else "0", price_bit,
                               js_str(p.get("retailPrice")) if p.get("retailPrice") and not sold else "",
                               L(p.get("name"), lang), photo(p)]))

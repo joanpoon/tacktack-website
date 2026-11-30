@@ -551,14 +551,15 @@ def sync_product_node(node: dict, product: dict, lang: str, page_name: str, page
                 name = ship.get("name") or ""
                 if name.startswith("Pre-order") or name.startswith("預購"):
                     ship["name"] = (
-                        "全港送貨（WhatsApp 報價）" if lang == "zh" else "Hong Kong delivery, quoted on WhatsApp"
+                        "預購後香港送貨" if lang == "zh" else "Pre-order, then Hong Kong delivery"
                     )
                     changed = True
         elif availability:
             changed |= set_if(offer, "availability", availability)
         if condition:
             changed |= set_if(offer, "itemCondition", condition)
-        if inquire:
+        if inquire and not (isinstance(price, (int, float)) and not isinstance(price, bool)):
+            # No locked selling price: leave the offer without one.
             if "price" in offer:
                 offer.pop("price", None)
                 changed = True
@@ -758,6 +759,10 @@ def self_test() -> None:
         {**sample, "status": "inquire", "inquire": True, "sku": "", "price": None}, "en"
     )
     assert inquire_status is None and "no public price" in (inquire_status_reason or "")
+    priced_inquire, priced_reason, _note = feed_record(
+        {**sample, "status": "inquire", "inquire": True, "sku": "", "price": 2580}, "en"
+    )
+    assert priced_inquire is None and "no public price" in (priced_reason or "")
 
 
 def main() -> None:

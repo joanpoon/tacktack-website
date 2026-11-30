@@ -1,25 +1,16 @@
 {
  "updated": "2026-11-30",
  "homepageDrop": [
- "andtradition-lato-ln8-verde-grigio",
- "andtradition-rotate-sc73-ivory",
- "andtradition-rotate-sc73-terracotta",
- "hay-bowler",
- "hay-facet-cabinet-grey",
- "hay-la-pittura-bowl-12-pomelo",
- "hay-la-pittura-bowl-12-moon",
- "hay-la-pittura-bowl-18-moon",
- "hay-la-pittura-plate-24-blush",
- "hay-la-pittura-plate-24-golden-leaf",
- "hay-la-pittura-platter-josephine",
- "hay-barro-plate-18-off-white",
- "hay-barro-plate-18-green",
- "hay-barro-bowl-light-blue",
- "hay-barro-bowl-natural",
- "hay-ellipse-tray-m-beige",
- "hay-bottoms-up-vase-l-navy",
+ "akari-40dl",
+ "akari-45a",
  "akari-45d",
- "akari-55d"
+ "akari-1ad",
+ "akari-1ag",
+ "akari-55d",
+ "akari-1at",
+ "akari-1at-unused",
+ "nounou-potpot-blue",
+ "nounou-blue-giant-rug"
  ],
  "stories": {
   "isamu-noguchi": {
@@ -111,6 +102,9 @@
   },
   "Herman Miller": {
    "slug": "herman-miller"
+  },
+  "NouNou": {
+   "slug": "nounou"
   }
  },
  "products": [
@@ -1672,7 +1666,7 @@
    "zhType": "和紙吊燈",
    "featured": false,
    "dropDate": "2026-09-24",
-   "newFrom": "2026-10-08",
+   "newFrom": "2026-11-30",
    "brand": "AKARI",
    "designer": "Isamu Noguchi",
    "name": {
@@ -1718,8 +1712,8 @@
    "condition": {
     "grade": "brand-new",
     "notes": {
-     "en": "",
-     "zh": ""
+     "en": "Brand new.",
+     "zh": "全新。"
     },
     "electrics": {
      "en": "Shade only. Hong Kong wiring and installation are available on request.",
@@ -1757,7 +1751,15 @@
      "AKARI 55D 吊燈亮燈，暖光透過和紙，深色背景"
     ]
    },
-   "storyKey": "isamu-noguchi"
+   "storyKey": "isamu-noguchi",
+   "price": 2980,
+   "hidePublicSku": true,
+   "variantGroup": "akari-shop",
+   "variantOrder": 6,
+   "variantLabel": {
+    "en": "55D",
+    "zh": "55D"
+   }
   },
   {
    "slug": "akari-30a",
@@ -1857,7 +1859,7 @@
    "zhType": "和紙吊燈",
    "featured": false,
    "dropDate": "2026-09-24",
-   "newFrom": "2026-10-08",
+   "newFrom": "2026-11-30",
    "brand": "AKARI",
    "designer": "Isamu Noguchi",
    "name": {
@@ -1903,8 +1905,8 @@
    "condition": {
     "grade": "brand-new",
     "notes": {
-     "en": "",
-     "zh": ""
+     "en": "Brand new, shade only.",
+     "zh": "全新，僅罩。"
     },
     "electrics": {
      "en": "Shade only. Hong Kong wiring and installation are available on request.",
@@ -1951,7 +1953,15 @@
      "AKARI 45D 和紙燈罩亮燈，掛在深色木樑下"
     ]
    },
-   "storyKey": "isamu-noguchi"
+   "storyKey": "isamu-noguchi",
+   "price": 2580,
+   "hidePublicSku": true,
+   "variantGroup": "akari-shop",
+   "variantOrder": 3,
+   "variantLabel": {
+    "en": "45D, shade only",
+    "zh": "45D，僅罩"
+   }
   },
   {
    "slug": "heller-swell-white",
@@ -5615,6 +5625,684 @@
     "dia": 12,
     "h": 29.5,
     "unit": "cm"
+   }
+  }
+ ,
+  {
+   "featured": false,
+   "dropDate": "2026-11-30",
+   "newFrom": "2026-11-30",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "stockNote": {
+    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "下一批即將到貨，尚未到港。"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "slug": "akari-40dl",
+   "zhType": "和紙吊燈",
+   "name": {
+    "en": "AKARI 40DL Pendant",
+    "zh": "AKARI 40DL 吊燈"
+   },
+   "model": "40DL",
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "description": {
+    "en": "A spherical AKARI pendant. Washi paper over bamboo ribbing, handmade in Gifu. Brand new. Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "球形 AKARI 吊燈。和紙配竹骨，日本岐阜人手製作。全新。下一批即將到貨，尚未到港。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Shade only. Hong Kong wiring and installation are available on request."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "只售燈罩。香港電線及安裝可按需要安排。"
+    ]
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    },
+    "electrics": {
+     "en": "Shade only. Hong Kong wiring and installation are available on request.",
+     "zh": "只售燈罩。香港電線及安裝可按需要安排。"
+    }
+   },
+   "price": 2280,
+   "variantOrder": 1,
+   "variantLabel": {
+    "en": "40DL",
+    "zh": "40DL"
+   },
+   "notices": [
+    "cordNotIncluded"
+   ],
+   "photos": [
+    "/assets/products/akari-40dl/1.webp",
+    "/assets/products/akari-40dl/2.webp"
+   ],
+   "photoAlt": {
+    "en": "AKARI 40DL pendant lit in a dark interior, a spherical washi shade beside shoji",
+    "zh": "AKARI 40DL 吊燈在深色室內亮燈，球形和紙燈罩，旁邊是障子"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 40DL pendant lit in a dark interior, a spherical washi shade beside shoji",
+     "AKARI 40DL pendant, a closer view of the lit washi shade"
+    ],
+    "zh": [
+     "AKARI 40DL 吊燈在深色室內亮燈，球形和紙燈罩，旁邊是障子",
+     "AKARI 40DL 吊燈近照，亮着的和紙燈罩"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-11-30",
+   "newFrom": "2026-11-30",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "stockNote": {
+    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "下一批即將到貨，尚未到港。"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "slug": "akari-45a",
+   "zhType": "和紙吊燈",
+   "name": {
+    "en": "AKARI 45A Pendant",
+    "zh": "AKARI 45A 吊燈"
+   },
+   "model": "45A",
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "description": {
+    "en": "A round AKARI 45A pendant. Washi paper over bamboo ribbing, handmade in Gifu. Brand new. Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "圓形 AKARI 45A 吊燈。和紙配竹骨，日本岐阜人手製作。全新。下一批即將到貨，尚未到港。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Shade only. Hong Kong wiring and installation are available on request."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "只售燈罩。香港電線及安裝可按需要安排。"
+    ]
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    },
+    "electrics": {
+     "en": "Shade only. Hong Kong wiring and installation are available on request.",
+     "zh": "只售燈罩。香港電線及安裝可按需要安排。"
+    }
+   },
+   "price": 2580,
+   "variantOrder": 2,
+   "variantLabel": {
+    "en": "45A",
+    "zh": "45A"
+   },
+   "notices": [
+    "cordNotIncluded"
+   ],
+   "photos": [
+    "/assets/products/akari-45a/1.png",
+    "/assets/products/akari-45a/2.png",
+    "/assets/products/akari-45a/3.png",
+    "/assets/products/akari-45a/4.png"
+   ],
+   "photoAlt": {
+    "en": "AKARI 45A pendant, a lit spherical washi shade in a dark studio",
+    "zh": "AKARI 45A 吊燈，深色工作室裡亮着的球形和紙燈罩"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 45A pendant, a lit spherical washi shade in a dark studio",
+     "AKARI 45A pendant hanging in a white room beside a floral print",
+     "AKARI 45A pendant lit in a dark studio, bulb glowing through the washi",
+     "AKARI 45A pendant hanging over a wooden dining table by the windows"
+    ],
+    "zh": [
+     "AKARI 45A 吊燈，深色工作室裡亮着的球形和紙燈罩",
+     "AKARI 45A 吊燈掛在白色房間，旁邊有一幅花卉畫",
+     "AKARI 45A 吊燈在深色工作室亮燈，光線透過和紙",
+     "AKARI 45A 吊燈掛在窗邊的木餐桌上方"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-11-30",
+   "newFrom": "2026-11-30",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "stockNote": {
+    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "下一批即將到貨，尚未到港。"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "slug": "akari-1ad",
+   "zhType": "和紙燈",
+   "name": {
+    "en": "AKARI 1AD",
+    "zh": "AKARI 1AD"
+   },
+   "model": "1AD",
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "description": {
+    "en": "AKARI 1AD, washi paper over bamboo ribbing, handmade in Gifu. Brand new. Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "AKARI 1AD，和紙配竹骨，日本岐阜人手製作。全新。下一批即將到貨，尚未到港。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Brand new."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "全新。"
+    ]
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 2780,
+   "variantOrder": 4,
+   "variantLabel": {
+    "en": "1AD",
+    "zh": "1AD"
+   },
+   "photos": [
+    "/assets/products/akari-1ad/1.png",
+    "/assets/products/akari-1ad/2.png",
+    "/assets/products/akari-1ad/3.png",
+    "/assets/products/akari-1ad/4.png"
+   ],
+   "photoAlt": {
+    "en": "AKARI 1AD, a close view of the lit washi shade on books by a window",
+    "zh": "AKARI 1AD 近照，亮着的和紙燈放在窗邊的書上"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 1AD, a close view of the lit washi shade on books by a window",
+     "AKARI 1AD lit on a wooden stool",
+     "AKARI 1AD lit on a side table in a living room",
+     "AKARI 1AD seen from the dining side of the room"
+    ],
+    "zh": [
+     "AKARI 1AD 近照，亮着的和紙燈放在窗邊的書上",
+     "AKARI 1AD 在木凳上亮燈",
+     "AKARI 1AD 在客廳邊几上亮燈",
+     "AKARI 1AD，從飯廳一側望向客廳"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-11-30",
+   "newFrom": "2026-11-30",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "stockNote": {
+    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "下一批即將到貨，尚未到港。"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "slug": "akari-1ag",
+   "zhType": "和紙燈",
+   "name": {
+    "en": "AKARI 1AG",
+    "zh": "AKARI 1AG"
+   },
+   "model": "1AG",
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "description": {
+    "en": "AKARI 1AG, washi paper over bamboo ribbing, handmade in Gifu. Brand new. Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "AKARI 1AG，和紙配竹骨，日本岐阜人手製作。全新。下一批即將到貨，尚未到港。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Brand new."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "全新。"
+    ]
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 3280,
+   "variantOrder": 5,
+   "variantLabel": {
+    "en": "1AG",
+    "zh": "1AG"
+   },
+   "photos": [
+    "/assets/products/akari-1ag/1.png",
+    "/assets/products/akari-1ag/2.png",
+    "/assets/products/akari-1ag/3.png"
+   ],
+   "photoAlt": {
+    "en": "AKARI 1AG lit on a wooden ledge between wood slats",
+    "zh": "AKARI 1AG 在木條之間的木台上亮燈"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 1AG lit on a wooden ledge between wood slats",
+     "AKARI 1AG, a close indoor view on a white surface",
+     "AKARI 1AG lit on the floor in a concrete corner"
+    ],
+    "zh": [
+     "AKARI 1AG 在木條之間的木台上亮燈",
+     "AKARI 1AG 近照，放在白色表面上",
+     "AKARI 1AG 在水泥牆角的地上亮燈"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-11-30",
+   "newFrom": "2026-11-30",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "stockNote": {
+    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "下一批即將到貨，尚未到港。"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "slug": "akari-1at",
+   "zhType": "和紙燈",
+   "name": {
+    "en": "AKARI 1AT · brand new, with box and original bulb",
+    "zh": "AKARI 1AT · 新品，連盒，附原裝燈泡"
+   },
+   "model": "1AT",
+   "colour": {
+    "en": "Orange washi",
+    "zh": "橙色和紙"
+   },
+   "description": {
+    "en": "A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Brand new, with box and original bulb. Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "座地 AKARI 1AT，橙色和紙配竹骨，日本岐阜人手製作。新品，連盒，附原裝燈泡。下一批即將到貨，尚未到港。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Brand new, with box and original bulb."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "新品，連盒，附原裝燈泡。"
+    ]
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new, with box and original bulb.",
+     "zh": "新品，連盒，附原裝燈泡。"
+    }
+   },
+   "price": 3000,
+   "variantOrder": 7,
+   "variantLabel": {
+    "en": "1AT, brand new, with box and original bulb",
+    "zh": "1AT，新品，連盒，附原裝燈泡"
+   },
+   "photos": [
+    "/assets/products/akari-1at/1.jpg",
+    "/assets/products/akari-1at/2.png",
+    "/assets/products/akari-1at/3.png",
+    "/assets/products/akari-1at/4.png"
+   ],
+   "photoAlt": {
+    "en": "AKARI 1AT, brand new, with box and original bulb, lit and standing on its box",
+    "zh": "AKARI 1AT 新品，連盒，附原裝燈泡，亮燈並立在盒上"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 1AT, brand new, with box and original bulb, lit and standing on its box",
+     "A lit AKARI 1AT standing on the floor",
+     "AKARI 1AT, the orange hourglass shade on a desk",
+     "A group of AKARI shades. The orange vertical shade is the 1AT"
+    ],
+    "zh": [
+     "AKARI 1AT 新品，連盒，附原裝燈泡，亮燈並立在盒上",
+     "亮着的 AKARI 1AT，立在地上",
+     "AKARI 1AT 橙色沙漏形燈罩，放在桌上",
+     "一組 AKARI 燈罩。橙色直立的是 1AT"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-11-30",
+   "newFrom": "2026-11-30",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "stockNote": {
+    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "下一批即將到貨，尚未到港。"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "slug": "akari-1at-unused",
+   "zhType": "和紙燈",
+   "name": {
+    "en": "AKARI 1AT · unused, with box, no original bulb",
+    "zh": "AKARI 1AT · 未使用，連盒，不附原裝燈泡"
+   },
+   "model": "1AT",
+   "colour": {
+    "en": "Orange washi",
+    "zh": "橙色和紙"
+   },
+   "description": {
+    "en": "A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Unused, with box, no original bulb. Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "座地 AKARI 1AT，橙色和紙配竹骨，日本岐阜人手製作。未使用，連盒，不附原裝燈泡。下一批即將到貨，尚未到港。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Unused, with box, no original bulb."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "未使用，連盒，不附原裝燈泡。"
+    ]
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Unused, with box, no original bulb.",
+     "zh": "未使用，連盒，不附原裝燈泡。"
+    }
+   },
+   "price": 2800,
+   "variantOrder": 8,
+   "variantLabel": {
+    "en": "1AT, unused, with box, no original bulb",
+    "zh": "1AT，未使用，連盒，不附原裝燈泡"
+   },
+   "photos": [
+    "/assets/products/akari-1at-unused/1.webp",
+    "/assets/products/akari-1at-unused/2.webp",
+    "/assets/products/akari-1at-unused/3.webp",
+    "/assets/products/akari-1at-unused/4.png"
+   ],
+   "photoAlt": {
+    "en": "AKARI 1AT, unused, with box, no original bulb. The shade is still folded in the box with the booklet",
+    "zh": "AKARI 1AT 未使用，連盒，不附原裝燈泡。燈罩仍摺在盒內，附說明書"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 1AT, unused, with box, no original bulb. The shade is still folded in the box with the booklet",
+     "The unused AKARI 1AT shade, front, still packed, no original bulb",
+     "The unused AKARI 1AT shade, back, still packed, no original bulb",
+     "A lit AKARI 1AT, shown for the shape. The shade on this page is still packed and does not include the original bulb"
+    ],
+    "zh": [
+     "AKARI 1AT 未使用，連盒，不附原裝燈泡。燈罩仍摺在盒內，附說明書",
+     "未使用的 AKARI 1AT 燈罩正面，仍在包裝內，不附原裝燈泡",
+     "未使用的 AKARI 1AT 燈罩背面，仍在包裝內，不附原裝燈泡",
+     "亮着的 AKARI 1AT，用來說明造型。本頁這盞燈罩仍在包裝內，不附原裝燈泡"
+    ]
+   }
+  },
+  {
+   "slug": "nounou-potpot-blue",
+   "zhType": "家品",
+   "featured": false,
+   "dropDate": "2026-11-30",
+   "newFrom": "2026-11-30",
+   "brand": "NouNou",
+   "name": {
+    "en": "NouNou PotPot · Blue",
+    "zh": "NouNou PotPot · 藍色"
+   },
+   "description": {
+    "en": "NouNou PotPot in blue. Brand new, in Hong Kong now.",
+    "zh": "NouNou PotPot，藍色。全新，香港現貨。"
+   },
+   "details": {
+    "en": [
+     "Brand new.",
+     "In Hong Kong now."
+    ],
+    "zh": [
+     "全新。",
+     "香港現貨。"
+    ]
+   },
+   "category": "decor",
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 480,
+   "status": "available",
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "nounou",
+   "variantOrder": 1,
+   "variantLabel": {
+    "en": "PotPot · Blue",
+    "zh": "PotPot · 藍色"
+   },
+   "fulfilment": "both",
+   "photos": [
+    "/assets/products/nounou-potpot-blue/1.webp",
+    "/assets/products/nounou-potpot-blue/2.jpg"
+   ],
+   "photoAlt": {
+    "en": "NouNou PotPot in blue, on a cream background",
+    "zh": "NouNou PotPot 藍色，奶油色背景"
+   },
+   "photoAlts": {
+    "en": [
+     "NouNou PotPot in blue, on a cream background",
+     "NouNou PotPot in blue, with plants"
+    ],
+    "zh": [
+     "NouNou PotPot 藍色，奶油色背景",
+     "NouNou PotPot 藍色，配植物"
+    ]
+   }
+  },
+  {
+   "slug": "nounou-blue-giant-rug",
+   "zhType": "地毯",
+   "featured": false,
+   "dropDate": "2026-11-30",
+   "newFrom": "2026-11-30",
+   "brand": "NouNou",
+   "name": {
+    "en": "NouNou Blue Giant Rug",
+    "zh": "NouNou Blue Giant 地毯"
+   },
+   "description": {
+    "en": "NouNou Blue Giant Rug. Brand new, in Hong Kong now.",
+    "zh": "NouNou Blue Giant 地毯。全新，香港現貨。"
+   },
+   "details": {
+    "en": [
+     "Brand new.",
+     "In Hong Kong now."
+    ],
+    "zh": [
+     "全新。",
+     "香港現貨。"
+    ]
+   },
+   "category": "decor",
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 980,
+   "status": "available",
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "nounou",
+   "variantOrder": 2,
+   "variantLabel": {
+    "en": "Blue Giant Rug",
+    "zh": "Blue Giant 地毯"
+   },
+   "fulfilment": "both",
+   "photos": [
+    "/assets/products/nounou-blue-giant-rug/1.webp",
+    "/assets/products/nounou-blue-giant-rug/2.jpg"
+   ],
+   "photoAlt": {
+    "en": "NouNou Blue Giant Rug on a cream background",
+    "zh": "NouNou Blue Giant 地毯，奶油色背景"
+   },
+   "photoAlts": {
+    "en": [
+     "NouNou Blue Giant Rug on a cream background",
+     "NouNou Blue Giant Rug in a room"
+    ],
+    "zh": [
+     "NouNou Blue Giant 地毯，奶油色背景",
+     "NouNou Blue Giant 地毯放在室內"
+    ]
    }
   }
  ]
