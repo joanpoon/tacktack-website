@@ -304,12 +304,14 @@ def feed_record(product: dict, lang: str) -> tuple[dict | None, str | None, str 
     sku = (product.get("sku") or "").strip()
     status = normalize_status(product.get("status"))
     label = sku or slug
+    # Inquire listings have no public price. Keep them out even when status is
+    # "inquire" rather than pre-order or available.
+    if product.get("inquire"):
+        return None, f"{slug or label}: inquire, no public price", None
     if status not in {"in_stock", "preorder"}:
         if status == "other":
             return None, f"{label}: status {product.get('status')!r} is not purchasable", None
         return None, f"{label}: {STATUS_REASON[status]}", None
-    if product.get("inquire"):
-        return None, f"{slug or label}: inquire, no public price", None
     if not sku:
         kind = "Pre-order" if status == "preorder" else "Available"
         return None, f"{slug}: {kind}, no SKU", None
@@ -535,7 +537,24 @@ def sync_product_node(node: dict, product: dict, lang: str, page_name: str, page
     for offer in offer_list:
         changed |= set_if(offer, "@type", "Offer")
         changed |= set_if(offer, "url", url)
-        if availability:
+        if inquire:
+            # Not PreOrder, not InStock, not SoldOut. Omit availability.
+            if offer.get("availability") in {
+                "https://schema.org/PreOrder",
+                "https://schema.org/InStock",
+                "https://schema.org/SoldOut",
+            }:
+                offer.pop("availability", None)
+                changed = True
+            ship = offer.get("shippingDetails")
+            if isinstance(ship, dict):
+                name = ship.get("name") or ""
+                if name.startswith("Pre-order") or name.startswith("預購"):
+                    ship["name"] = (
+                        "全港送貨（WhatsApp 報價）" if lang == "zh" else "Hong Kong delivery, quoted on WhatsApp"
+                    )
+                    changed = True
+        elif availability:
             changed |= set_if(offer, "availability", availability)
         if condition:
             changed |= set_if(offer, "itemCondition", condition)
@@ -735,6 +754,10 @@ def self_test() -> None:
     assert no_sku is None and "no SKU" in no_sku_reason
     inquire_item, inquire_reason, _note = feed_record({**sample, "inquire": True, "sku": "", "price": None}, "en")
     assert inquire_item is None and "no public price" in (inquire_reason or "")
+    inquire_status, inquire_status_reason, _note = feed_record(
+        {**sample, "status": "inquire", "inquire": True, "sku": "", "price": None}, "en"
+    )
+    assert inquire_status is None and "no public price" in (inquire_status_reason or "")
 
 
 def main() -> None:

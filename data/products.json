@@ -17,7 +17,9 @@
  "hay-barro-bowl-light-blue",
  "hay-barro-bowl-natural",
  "hay-ellipse-tray-m-beige",
- "hay-bottoms-up-vase-l-navy"
+ "hay-bottoms-up-vase-l-navy",
+ "akari-45d",
+ "akari-55d"
  ],
  "stories": {
   "isamu-noguchi": {
@@ -1724,11 +1726,11 @@
      "zh": "只售燈罩。香港電線及安裝可按需要安排。"
     }
    },
-   "status": "pre-order",
+   "status": "inquire",
    "inquire": true,
    "stockNote": {
-    "en": "Next batch arriving soon. Pre-order available.",
-    "zh": "下一批即將到貨。仍可預購。"
+    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "下一批即將到貨，尚未到港。"
    },
    "fulfilment": "both",
    "notices": [
@@ -1909,11 +1911,11 @@
      "zh": "只售燈罩。香港電線及安裝可按需要安排。"
     }
    },
-   "status": "pre-order",
+   "status": "inquire",
    "inquire": true,
    "stockNote": {
-    "en": "Next batch arriving soon. Pre-order available.",
-    "zh": "下一批即將到貨。仍可預購。"
+    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
+    "zh": "下一批即將到貨，尚未到港。"
    },
    "fulfilment": "both",
    "notices": [

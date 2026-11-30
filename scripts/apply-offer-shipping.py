@@ -30,10 +30,11 @@ RETURN_POLICY = {
 }
 
 
-def delivery_time(preorder: bool) -> dict:
-    # Local stock is arranged after the quote. Pre-order waits on air freight,
-    # then the same local delivery. The site does not publish a day count.
-    handling = (7, 21) if preorder else (1, 7)
+def delivery_time(wait_to_land: bool) -> dict:
+    # Local stock is arranged after the quote. Pre-order and inquire listings
+    # are not in Hong Kong yet, so they use the longer handling window. The
+    # site does not publish a day count. Inquire listings are not called pre-order.
+    handling = (7, 21) if wait_to_land else (1, 7)
     return {
         "@type": "ShippingDeliveryTime",
         "handlingTime": {
@@ -51,8 +52,10 @@ def delivery_time(preorder: bool) -> dict:
     }
 
 
-def shipping_details(zh: bool, preorder: bool) -> dict:
+def shipping_details(zh: bool, preorder: bool, wait_to_land: bool | None = None) -> dict:
     link = "https://tacktackstudio.com/zh/delivery/" if zh else "https://tacktackstudio.com/delivery/"
+    if wait_to_land is None:
+        wait_to_land = preorder
     if zh:
         name = "預購後全港送貨（WhatsApp 報價）" if preorder else "全港送貨（WhatsApp 報價）"
         description = (
@@ -75,11 +78,11 @@ def shipping_details(zh: bool, preorder: bool) -> dict:
         "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "HK"},
         "shippingSettingsLink": link,
         "shippingRate": {"@type": "MonetaryAmount", "currency": "HKD"},
-        "deliveryTime": delivery_time(preorder),
+        "deliveryTime": delivery_time(wait_to_land),
     }
 
 
-def patch_offer(offer: dict, zh: bool) -> bool:
+def patch_offer(offer: dict, zh: bool, inquire: bool = False) -> bool:
     changed = False
     availability = offer.get("availability") or ""
     if availability.endswith("/Reserved"):
@@ -90,8 +93,10 @@ def patch_offer(offer: dict, zh: bool) -> bool:
         return changed
     if "shippingDetails" not in offer:
         return changed
-    preorder = availability.endswith("/PreOrder")
-    new_details = shipping_details(zh, preorder)
+    # Inquire listings are not pre-orders. Keep the longer handling window
+    # (they are not in Hong Kong yet) and do not label the offer Pre-order.
+    preorder = availability.endswith("/PreOrder") and not inquire
+    new_details = shipping_details(zh, preorder, wait_to_land=preorder or inquire)
     if offer.get("shippingDetails") != new_details:
         offer["shippingDetails"] = new_details
         changed = True
@@ -101,7 +106,12 @@ def patch_offer(offer: dict, zh: bool) -> bool:
     return changed
 
 
-def patch_html(path: Path) -> bool:
+def inquire_slugs() -> set[str]:
+    catalog = json.loads((ROOT / "data/products.json").read_text(encoding="utf-8"))
+    return {p["slug"] for p in catalog.get("products", []) if p.get("inquire")}
+
+
+def patch_html(path: Path, inquire: bool = False) -> bool:
     text = path.read_text(encoding="utf-8")
     if 'type="application/ld+json"' not in text:
         return False
@@ -121,7 +131,7 @@ def patch_html(path: Path) -> bool:
                 types = [types]
             offers = node.get("offers")
             if "Product" in types and isinstance(offers, dict):
-                if patch_offer(offers, zh):
+                if patch_offer(offers, zh, inquire):
                     touched = True
             if touched and "dateModified" in node and set(types) & {"ItemPage", "WebPage", "CollectionPage"}:
                 node["dateModified"] = DATE
@@ -139,10 +149,11 @@ def patch_html(path: Path) -> bool:
 
 def main() -> None:
     n = 0
+    inquire = inquire_slugs()
     for path in sorted(ROOT.rglob("index.html")):
         if "assets" in path.parts:
             continue
-        if patch_html(path):
+        if patch_html(path, path.parent.name in inquire):
             n += 1
             print(path.relative_to(ROOT))
     print(f"{n} pages")

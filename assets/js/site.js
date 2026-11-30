@@ -65,9 +65,11 @@
 
   /* ---------------- product helpers (same markup as scripts/build-pages.py) ---------------- */
   function state(p) {
-    // Public availability only: available, pre-order, on-hold or sold. No counts.
+    // Public availability only: available, pre-order, inquire, on-hold or sold. No counts.
+    // inquire is not available: these pieces are not in Hong Kong yet, and not a pre-order.
     var s = p.status;
-    if (s === "sold" || s === "on-hold" || s === "pre-order") return { st: s };
+    if (s === "sold" || s === "on-hold" || s === "pre-order" || s === "inquire") return { st: s };
+    if (inquire(p)) return { st: "inquire" };
     return { st: "available" };
   }
   function colourWord(p) { return L(p.colour) || L(p.name); }
@@ -77,6 +79,7 @@
   }
   function statusWord(st) {
     if (st === "available") return lang === "zh" ? "現貨" : "Available";
+    if (st === "inquire") return T().inquire;
     if (st === "pre-order") return T().badge.preorder;
     if (st === "sold") return T().badge.sold;
     if (st === "on-hold") return T().badge.hold;
@@ -264,6 +267,12 @@
   function setHTML(el, h) { if (el && el.innerHTML !== h) el.innerHTML = h; }
   function byNewest(a, b) { return (b.dropDate || "").localeCompare(a.dropDate || "") || (b.featured ? 1 : 0) - (a.featured ? 1 : 0); }
   function soldLast(a, b) { return (state(a).st === "sold" ? 1 : 0) - (state(b).st === "sold" ? 1 : 0) || byNewest(a, b); }
+  function pinDrop(list) {
+    var pin = (DATA && DATA.homepageDrop) || [], by = {}, seen = {}, head = [];
+    list.forEach(function (p) { by[p.slug] = p; });
+    pin.forEach(function (slug) { if (by[slug]) { head.push(by[slug]); seen[slug] = 1; } });
+    return head.concat(list.filter(function (p) { return !seen[p.slug]; }));
+  }
 
   /* ---------------- data ---------------- */
   function load() {
@@ -396,6 +405,8 @@
     options($("#f-price"), ["any", "u500", "500-1500", "1500-5000", "o5000"].map(function (k) { return [k, t.price[k]]; }), f.price);
     options($("#f-sort"), ["newest", "price-asc", "price-desc", "brand"].map(function (k) { return [k, t.sort[k]]; }), f.sort);
     var list = applyFilters(PRODUCTS, f);
+    // Default shop view leads with the pinned New this week rail, then everything else.
+    if (f.sort === "newest" && !f.category && !f.brand && f.price === "any" && f.status === "active") list = pinDrop(list);
     var rc = $("#result-count"), rtx = t.results(list.length); if (rc.textContent !== rtx) rc.textContent = rtx;
     var dirty = f.category || f.brand || f.status !== "active" || f.price !== "any";
     $("#reset").hidden = !dirty;
@@ -483,7 +494,8 @@
     var t = T(), s = state(p), cta = waFor(p), name = L(p.name);
     var grade = (p.condition || {}).grade; if (grade === "open-box") grade = "brand-new";   // old grade merged into Brand new
     var G = t.grades, gkeys = Object.keys(G), gi = gkeys.indexOf(grade);
-    var stockLine = L(p.stockNote) || t.stock[s.st === "sold" ? "sold" : preorderOpen(p) ? "onHoldPreorder" : s.st === "on-hold" ? "onHold" : s.st === "pre-order" ? "preorder" : "available"];
+    var stockKey = s.st === "sold" ? "sold" : inquire(p) ? "inquire" : preorderOpen(p) ? "onHoldPreorder" : s.st === "on-hold" ? "onHold" : s.st === "pre-order" ? "preorder" : "available";
+    var stockLine = L(p.stockNote) || t.stock[stockKey];
     var specs = [
       [t.labels.designer, p.designer], [t.labels.brand, p.brand, p.brand && DATA.brands && DATA.brands[p.brand] ? brandUrl(p.brand) : ""], [t.labels.model, p.model], [t.labels.year, L(p.year)],
       [t.labels.colour, L(p.colour)], [t.labels.material, L(p.material)], [t.labels.origin, L(p.origin)], [t.labels.dims, dims(p)],
@@ -522,7 +534,7 @@
           (details.length ? '<section class="block"><h2>' + esc(t.labels.details) + '</h2><ul class="ticks">' + details.map(function (d) { return "<li>" + esc(d) + "</li>"; }).join("") + "</ul></section>" : "") +
           addonBlock(p) +
           (sizeRow(p, p) && state(p).st !== "sold" ? '<section class="block size-block"><h2>' + esc(t.sizeTitle(p.brand || "")) + "</h2>" + sizeRow(p, p) + '<p class="fine">' + esc(t.sizeNote) + "</p></section>" : "") +
-          '<section class="block"><h2>' + esc(t.labels.fulfilment) + "</h2><p>" + esc(s.st === "pre-order" || preorderOpen(p) ? (p.stockNote && t.fulfil.preorderNoted ? t.fulfil.preorderNoted : t.fulfil.preorder) : (t.fulfil[p.fulfilment] || t.fulfil.both)) + ' <a href="' + lp("/delivery/") + '">' + esc(t.fulfilMore) + '</a></p><p class="install-note">' + esc(t.install) + "</p></section>" +
+          '<section class="block"><h2>' + esc(t.labels.fulfilment) + "</h2><p>" + esc(inquire(p) ? t.fulfil.inquire : (s.st === "pre-order" || preorderOpen(p) ? (p.stockNote && t.fulfil.preorderNoted ? t.fulfil.preorderNoted : t.fulfil.preorder) : (t.fulfil[p.fulfilment] || t.fulfil.both))) + ' <a href="' + lp("/delivery/") + '">' + esc(t.fulfilMore) + '</a></p><p class="install-note">' + esc(t.install) + "</p></section>" +
           '<section class="block"><h2>' + esc(t.labels.policy) + '</h2><p id="policy-text">' + esc(policyText(p)) + '</p><p><a class="text-link" href="' + lp("/how-to-buy/") + '">' + esc(t.policy.more) + " →</a></p></section>" +
         "</div>" +
       "</div>" +

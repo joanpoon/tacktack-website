@@ -85,8 +85,13 @@ def esc(s) -> str:
 
 
 def st(p):
+    """Public state. inquire is its own state: not pre-order, and not available (現貨)."""
     s = p.get("status")
-    return s if s in ("sold", "on-hold", "pre-order") else "available"
+    if s in ("sold", "on-hold", "pre-order", "inquire"):
+        return s
+    if p.get("inquire"):
+        return "inquire"
+    return "available"
 
 
 def money(n) -> str:
@@ -306,6 +311,13 @@ def homepage_drop():
     return (neu or newest(active))[:24]
 
 
+def shop_list(active):
+    """Default shop order: the pinned New this week rail, then the rest sold-last."""
+    pinned = homepage_drop()
+    seen = {p["slug"] for p in pinned}
+    return pinned + sold_last([p for p in active if p["slug"] not in seen])
+
+
 def lists():
     """(path, grid id, products, eager, lang) for every pre-rendered list."""
     out = []
@@ -313,7 +325,7 @@ def lists():
     drop = homepage_drop()
     for lang, pre in (("en", ""), ("zh", "zh/")):
         out.append((ROOT / pre / "index.html", "drop-grid", drop, True, lang))
-        out.append((ROOT / pre / "shop/index.html", "shop-grid", sold_last(active), True, lang))
+        out.append((ROOT / pre / "shop/index.html", "shop-grid", shop_list(active), True, lang))
         out.append((ROOT / pre / "sold/index.html", "sold-grid", newest([p for p in PUBLIC if st(p) == "sold"]), False, lang))
         for path in sorted((ROOT / pre / "category").glob("*/index.html")):
             out.append((path, "list-grid", sold_last([p for p in PUBLIC if (p.get("category") or "other") == path.parent.name]), True, lang))
