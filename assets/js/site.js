@@ -67,7 +67,7 @@
   /* ---------------- product helpers (same markup as scripts/build-pages.py) ---------------- */
   function state(p) {
     // Public availability only: available, pre-order, inquire, on-hold or sold. No counts.
-    // inquire is not available: these pieces are not in Hong Kong yet, and not a pre-order.
+    // inquire keeps the Inquire now button. It is not a pre-order and not the reserve button.
     var s = p.status;
     if (s === "sold" || s === "on-hold" || s === "pre-order" || s === "inquire") return { st: s };
     if (inquire(p)) return { st: "inquire" };

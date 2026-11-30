@@ -24,7 +24,7 @@ window.TT_STRINGS = {
     scaleTitle: "Our 5-grade condition scale",
     gradeHelp: "What do the grades mean?",
     labels: { designer: "Designer", brand: "Brand", model: "Model", year: "Year", colour: "Colour", material: "Material", origin: "Origin", dims: "Dimensions", weight: "Weight", sku: "SKU", condition: "Condition", details: "Good to know", fulfilment: "Pickup & delivery", policy: "Reserving & paying", story: "The story", specs: "Details" },
-    stock: { available: "Available now", onHold: "On hold right now", onHoldPreorder: "On hold in Hong Kong. More are available to pre-order: Japan air freight, and we ship it when it lands.", sold: "This piece has found its home", preorder: "Coming soon · pre-order available. Japan air freight; we ship it when it lands.", inquire: "Next batch arriving soon. It is not in Hong Kong yet." },
+    stock: { available: "Available now", onHold: "On hold right now", onHoldPreorder: "On hold in Hong Kong. More are available to pre-order: Japan air freight, and we ship it when it lands.", sold: "This piece has found its home", preorder: "Coming soon · pre-order available. Japan air freight; we ship it when it lands.", inquire: "Available now" },
     retail: p => "New retail approx. " + p,
     fulfil: {
       pickup: "Showroom self-pickup by appointment. We share the address when you book. Pickup stays free.",
@@ -32,12 +32,12 @@ window.TT_STRINGS = {
       both: "Showroom pickup is by appointment (we share the address when you book). Hong Kong delivery is free on orders of HK$1,000 or more; we quote the cost before you pay on smaller orders. Large furniture goes by movers, quoted separately.",
       preorder: "Japan air freight. Once it lands in Hong Kong, pick up from the showroom by appointment or we deliver across Hong Kong. Delivery is free on orders of HK$1,000 or more; we quote the cost before you pay on smaller orders. Large furniture goes by movers, quoted separately.",
       preorderNoted: "Once it lands in Hong Kong, pick up from the showroom by appointment or we deliver across Hong Kong. Delivery is free on orders of HK$1,000 or more; we quote the cost before you pay on smaller orders. Large furniture goes by movers, quoted separately.",
-      inquire: "Once it lands in Hong Kong, pick up from the showroom by appointment or we deliver across Hong Kong. Delivery is free on orders of HK$1,000 or more; we quote the cost before you pay on smaller orders. Large furniture goes by movers, quoted separately."
+      inquire: "Showroom pickup is by appointment (we share the address when you book). Hong Kong delivery is free on orders of HK$1,000 or more; we quote the cost before you pay on smaller orders. Large furniture goes by movers, quoted separately."
     },
     policy: {
       sold: "This piece has found a new home. WhatsApp us for something similar.",
-      inquire: "Inquire now. It is not in Hong Kong yet: once it lands, you pick up from the showroom by appointment or we deliver.",
-      inquireDep: d => "A 30% deposit (" + d + ") reserves it. It is not in Hong Kong yet: once it lands, you pick up from the showroom by appointment or we deliver. Balance before pickup or delivery.",
+      inquire: "Inquire now. Showroom pickup by appointment or delivery across Hong Kong.",
+      inquireDep: d => "A 30% deposit (" + d + ") reserves it. Balance before pickup or delivery.",
       dep: d => "A 30% deposit (" + d + ") reserves it. Balance before pickup or delivery.",
       preorderDep: d => "Pre-order with a 30% deposit (" + d + "). It is not in Hong Kong yet: we ship it when it lands, then you pick up from the showroom by appointment or we deliver. Balance before pickup or delivery.",
       preorderDepNoted: d => "Pre-order with a 30% deposit (" + d + "). It is not in Hong Kong yet: we ship it when it lands, then you pick up from the showroom by appointment or we deliver. Balance before pickup or delivery.",
@@ -105,7 +105,7 @@ window.TT_STRINGS = {
     scaleTitle: "五級品相評級",
     gradeHelp: "評級代表甚麼？",
     labels: { designer: "設計師", brand: "品牌", model: "型號", year: "年份", colour: "顏色", material: "物料", origin: "產地", dims: "尺寸", weight: "重量", sku: "貨號", condition: "品相", details: "小提示", fulfilment: "自取及送貨", policy: "留貨及付款", story: "設計故事", specs: "規格" },
-    stock: { available: "現貨供應", onHold: "目前已被留貨", onHoldPreorder: "香港現貨已被留貨。仍可預購更多：日本空運，到港後寄出。", sold: "這件已經找到新主人", preorder: "即將到貨 · 接受預購。日本空運，到港後寄出。", inquire: "下一批即將到貨，尚未到港。" },
+    stock: { available: "現貨供應", onHold: "目前已被留貨", onHoldPreorder: "香港現貨已被留貨。仍可預購更多：日本空運，到港後寄出。", sold: "這件已經找到新主人", preorder: "即將到貨 · 接受預購。日本空運，到港後寄出。", inquire: "現貨供應" },
     retail: p => "全新參考價約 " + p,
     fulfil: {
       pickup: "Showroom 預約自取，確認後會提供地址。自取維持免費。",
@@ -113,12 +113,12 @@ window.TT_STRINGS = {
       both: "Showroom 預約自取（確認後提供地址）。香港訂單滿 HK$1,000 免運；未滿門檻的訂單運費於付款前報價。大型家具由搬運公司運送，費用另計。",
       preorder: "日本空運。到港後可於 Showroom 預約自取，或安排全港送貨。香港訂單滿 HK$1,000 免運；未滿門檻的訂單運費於付款前報價。大型家具由搬運公司運送，費用另計。",
       preorderNoted: "到港後可於 Showroom 預約自取，或安排全港送貨。香港訂單滿 HK$1,000 免運；未滿門檻的訂單運費於付款前報價。大型家具由搬運公司運送，費用另計。",
-      inquire: "到港後可於 Showroom 預約自取，或安排全港送貨。香港訂單滿 HK$1,000 免運；未滿門檻的訂單運費於付款前報價。大型家具由搬運公司運送，費用另計。"
+      inquire: "Showroom 預約自取（確認後提供地址）。香港訂單滿 HK$1,000 免運；未滿門檻的訂單運費於付款前報價。大型家具由搬運公司運送，費用另計。"
     },
     policy: {
       sold: "這件已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。",
-      inquire: "歡迎查詢。這件尚未到港，到港後才安排自取或送貨。",
-      inquireDep: d => "付 30% 訂金（" + d + "）即可留貨。這件尚未到港，到港後才安排自取或送貨。餘款須於自取或送貨前付清。",
+      inquire: "歡迎查詢。可於 Showroom 預約自取，或全港送貨。",
+      inquireDep: d => "付 30% 訂金（" + d + "）即可留貨。餘款須於自取或送貨前付清。",
       dep: d => "付 30% 訂金（" + d + "）即可留貨。餘款須於自取或送貨前付清。",
       preorderDep: d => "預購付 30% 訂金（" + d + "）。這件尚未到港：日本空運，到港後才安排自取或送貨。餘款須於自取或送貨前付清。",
       preorderDepNoted: d => "預購付 30% 訂金（" + d + "）。這件尚未到港，到港後才安排自取或送貨。餘款須於自取或送貨前付清。",

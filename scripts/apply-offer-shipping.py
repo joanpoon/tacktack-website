@@ -31,8 +31,9 @@ RETURN_POLICY = {
 
 
 def delivery_time(wait_to_land: bool) -> dict:
-    # Local stock is arranged after the quote. Pre-order and inquire listings
-    # are not in Hong Kong yet, so they use the longer handling window. The
+    # Local stock is arranged after the quote. Pre-order listings are not in
+    # Hong Kong yet, so they use the longer handling window. Inquire listings
+    # in this catalog are already in Hong Kong and use the local window. The
     # site does not publish a day count. Inquire listings are not called pre-order.
     handling = (7, 21) if wait_to_land else (1, 7)
     return {
@@ -95,10 +96,10 @@ def patch_offer(offer: dict, zh: bool, inquire: bool = False) -> bool:
         return changed
     if "shippingDetails" not in offer:
         return changed
-    # Inquire listings are not pre-orders. Keep the longer handling window
-    # (they are not in Hong Kong yet) and do not label the offer Pre-order.
+    # Inquire listings are not pre-orders, and they are already in Hong Kong.
+    # Do not label the offer Pre-order, and do not use the longer handling window.
     preorder = availability.endswith("/PreOrder") and not inquire
-    new_details = shipping_details(zh, preorder, wait_to_land=preorder or inquire)
+    new_details = shipping_details(zh, preorder, wait_to_land=preorder)
     if offer.get("shippingDetails") != new_details:
         offer["shippingDetails"] = new_details
         changed = True

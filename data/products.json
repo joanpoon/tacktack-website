@@ -1,16 +1,16 @@
 {
  "updated": "2026-11-30",
  "homepageDrop": [
- "akari-40dl",
- "akari-45a",
- "akari-45d",
- "akari-1ad",
- "akari-1ag",
- "akari-55d",
- "akari-1at",
- "akari-1at-unused",
- "nounou-potpot-blue",
- "nounou-blue-giant-rug"
+  "akari-40dl",
+  "akari-45a",
+  "akari-45d",
+  "akari-1ad",
+  "akari-1ag",
+  "akari-55d",
+  "akari-1at",
+  "akari-1at-unused",
+  "nounou-potpot-blue",
+  "nounou-blue-giant-rug"
  ],
  "stories": {
   "isamu-noguchi": {
@@ -1723,8 +1723,8 @@
    "status": "inquire",
    "inquire": true,
    "stockNote": {
-    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "下一批即將到貨，尚未到港。"
+    "en": "Available now",
+    "zh": "現貨供應"
    },
    "fulfilment": "both",
    "notices": [
@@ -1916,8 +1916,8 @@
    "status": "inquire",
    "inquire": true,
    "stockNote": {
-    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "下一批即將到貨，尚未到港。"
+    "en": "Available now",
+    "zh": "現貨供應"
    },
    "fulfilment": "both",
    "notices": [
@@ -3680,8 +3680,8 @@
      "HAY Manolito stool in Natural Short, on a pale grey background"
     ],
     "zh": [
-"HAY Manolito 凳，原色矮款，放在灰色沙發旁",
-      "HAY Manolito 凳 原色矮款，淺灰背景產品照"
+     "HAY Manolito 凳，原色矮款，放在灰色沙發旁",
+     "HAY Manolito 凳 原色矮款，淺灰背景產品照"
     ]
    }
   },
@@ -5626,8 +5626,7 @@
     "h": 29.5,
     "unit": "cm"
    }
-  }
- ,
+  },
   {
    "featured": false,
    "dropDate": "2026-11-30",
@@ -5649,8 +5648,8 @@
    "sizeGuide": false,
    "variantGroup": "akari-shop",
    "stockNote": {
-    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "下一批即將到貨，尚未到港。"
+    "en": "Available now",
+    "zh": "現貨供應"
    },
    "fulfilment": "both",
    "storyKey": "isamu-noguchi",
@@ -5666,8 +5665,8 @@
     "zh": "原色白和紙"
    },
    "description": {
-    "en": "A spherical AKARI pendant. Washi paper over bamboo ribbing, handmade in Gifu. Brand new. Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "球形 AKARI 吊燈。和紙配竹骨，日本岐阜人手製作。全新。下一批即將到貨，尚未到港。"
+    "en": "A spherical AKARI pendant. Washi paper over bamboo ribbing, handmade in Gifu. Brand new.",
+    "zh": "球形 AKARI 吊燈。和紙配竹骨，日本岐阜人手製作。全新。"
    },
    "details": {
     "en": [
@@ -5741,8 +5740,8 @@
    "sizeGuide": false,
    "variantGroup": "akari-shop",
    "stockNote": {
-    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "下一批即將到貨，尚未到港。"
+    "en": "Available now",
+    "zh": "現貨供應"
    },
    "fulfilment": "both",
    "storyKey": "isamu-noguchi",
@@ -5758,8 +5757,8 @@
     "zh": "原色白和紙"
    },
    "description": {
-    "en": "A round AKARI 45A pendant. Washi paper over bamboo ribbing, handmade in Gifu. Brand new. Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "圓形 AKARI 45A 吊燈。和紙配竹骨，日本岐阜人手製作。全新。下一批即將到貨，尚未到港。"
+    "en": "A round AKARI 45A pendant. Washi paper over bamboo ribbing, handmade in Gifu. Brand new.",
+    "zh": "圓形 AKARI 45A 吊燈。和紙配竹骨，日本岐阜人手製作。全新。"
    },
    "details": {
     "en": [
@@ -5839,8 +5838,8 @@
    "sizeGuide": false,
    "variantGroup": "akari-shop",
    "stockNote": {
-    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "下一批即將到貨，尚未到港。"
+    "en": "Available now",
+    "zh": "現貨供應"
    },
    "fulfilment": "both",
    "storyKey": "isamu-noguchi",
@@ -5856,8 +5855,8 @@
     "zh": "原色白和紙"
    },
    "description": {
-    "en": "AKARI 1AD, washi paper over bamboo ribbing, handmade in Gifu. Brand new. Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "AKARI 1AD，和紙配竹骨，日本岐阜人手製作。全新。下一批即將到貨，尚未到港。"
+    "en": "AKARI 1AD, washi paper over bamboo ribbing, handmade in Gifu. Brand new.",
+    "zh": "AKARI 1AD，和紙配竹骨，日本岐阜人手製作。全新。"
    },
    "details": {
     "en": [
@@ -5930,8 +5929,8 @@
    "sizeGuide": false,
    "variantGroup": "akari-shop",
    "stockNote": {
-    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "下一批即將到貨，尚未到港。"
+    "en": "Available now",
+    "zh": "現貨供應"
    },
    "fulfilment": "both",
    "storyKey": "isamu-noguchi",
@@ -5947,8 +5946,8 @@
     "zh": "原色白和紙"
    },
    "description": {
-    "en": "AKARI 1AG, washi paper over bamboo ribbing, handmade in Gifu. Brand new. Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "AKARI 1AG，和紙配竹骨，日本岐阜人手製作。全新。下一批即將到貨，尚未到港。"
+    "en": "AKARI 1AG, washi paper over bamboo ribbing, handmade in Gifu. Brand new.",
+    "zh": "AKARI 1AG，和紙配竹骨，日本岐阜人手製作。全新。"
    },
    "details": {
     "en": [
@@ -6018,8 +6017,8 @@
    "sizeGuide": false,
    "variantGroup": "akari-shop",
    "stockNote": {
-    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "下一批即將到貨，尚未到港。"
+    "en": "Available now",
+    "zh": "現貨供應"
    },
    "fulfilment": "both",
    "storyKey": "isamu-noguchi",
@@ -6027,7 +6026,7 @@
    "zhType": "和紙燈",
    "name": {
     "en": "AKARI 1AT · brand new, with box and original bulb",
-    "zh": "AKARI 1AT · 新品，連盒，附原裝燈泡"
+    "zh": "AKARI 1AT · 全新，連盒，附原裝燈泡"
    },
    "model": "1AT",
    "colour": {
@@ -6035,8 +6034,8 @@
     "zh": "橙色和紙"
    },
    "description": {
-    "en": "A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Brand new, with box and original bulb. Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "座地 AKARI 1AT，橙色和紙配竹骨，日本岐阜人手製作。新品，連盒，附原裝燈泡。下一批即將到貨，尚未到港。"
+    "en": "A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Brand new, with box and original bulb.",
+    "zh": "座地 AKARI 1AT，橙色和紙配竹骨，日本岐阜人手製作。全新，連盒，附原裝燈泡。"
    },
    "details": {
     "en": [
@@ -6047,21 +6046,21 @@
     "zh": [
      "日本岐阜人手製作",
      "可摺平，搬運方便",
-     "新品，連盒，附原裝燈泡。"
+     "全新，連盒，附原裝燈泡。"
     ]
    },
    "condition": {
     "grade": "brand-new",
     "notes": {
      "en": "Brand new, with box and original bulb.",
-     "zh": "新品，連盒，附原裝燈泡。"
+     "zh": "全新，連盒，附原裝燈泡。"
     }
    },
    "price": 3000,
    "variantOrder": 7,
    "variantLabel": {
     "en": "1AT, brand new, with box and original bulb",
-    "zh": "1AT，新品，連盒，附原裝燈泡"
+    "zh": "1AT，全新，連盒，附原裝燈泡"
    },
    "photos": [
     "/assets/products/akari-1at/1.jpg",
@@ -6071,7 +6070,7 @@
    ],
    "photoAlt": {
     "en": "AKARI 1AT, brand new, with box and original bulb, lit and standing on its box",
-    "zh": "AKARI 1AT 新品，連盒，附原裝燈泡，亮燈並立在盒上"
+    "zh": "AKARI 1AT 全新，連盒，附原裝燈泡，亮燈並立在盒上"
    },
    "photoAlts": {
     "en": [
@@ -6081,7 +6080,7 @@
      "A group of AKARI shades. The orange vertical shade is the 1AT"
     ],
     "zh": [
-     "AKARI 1AT 新品，連盒，附原裝燈泡，亮燈並立在盒上",
+     "AKARI 1AT 全新，連盒，附原裝燈泡，亮燈並立在盒上",
      "亮着的 AKARI 1AT，立在地上",
      "AKARI 1AT 橙色沙漏形燈罩，放在桌上",
      "一組 AKARI 燈罩。橙色直立的是 1AT"
@@ -6109,8 +6108,8 @@
    "sizeGuide": false,
    "variantGroup": "akari-shop",
    "stockNote": {
-    "en": "Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "下一批即將到貨，尚未到港。"
+    "en": "Available now",
+    "zh": "現貨供應"
    },
    "fulfilment": "both",
    "storyKey": "isamu-noguchi",
@@ -6126,8 +6125,8 @@
     "zh": "橙色和紙"
    },
    "description": {
-    "en": "A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Unused, with box, no original bulb. Next batch arriving soon. It is not in Hong Kong yet.",
-    "zh": "座地 AKARI 1AT，橙色和紙配竹骨，日本岐阜人手製作。未使用，連盒，不附原裝燈泡。下一批即將到貨，尚未到港。"
+    "en": "A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Unused, with box, no original bulb.",
+    "zh": "座地 AKARI 1AT，橙色和紙配竹骨，日本岐阜人手製作。未使用，連盒，不附原裝燈泡。"
    },
    "details": {
     "en": [

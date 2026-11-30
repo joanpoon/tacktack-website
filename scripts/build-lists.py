@@ -166,7 +166,7 @@ def badges(p, lang):
 def price_html(p, lang):
     if st(p) == "sold":
         return f'<span class="sold-label">{esc(S[lang]["badge"]["sold"])}</span>'
-    # Priced inbound pieces keep inquire (not 現貨, not pre-order) and still show the HKD price.
+    # Priced inquire pieces keep Inquire now (not the reserve button) and still show the HKD price.
     if p.get("inquire") and not p.get("price"):
         label = "歡迎查詢" if lang == "zh" else "Inquire now"
         return f"<span>{esc(label)}</span>"
