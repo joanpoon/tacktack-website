@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Fill Product offers.shippingDetails with a quoted Hong Kong delivery policy.
+"""Fill Product offers.shippingDetails with the Hong Kong delivery policy.
 
 Google Merchant listing wants shippingRate and deliveryTime inside
-offers.shippingDetails. The shop does not publish a flat delivery fee: the
-delivery page says Hong Kong delivery is quoted on WhatsApp before payment.
-Every delivery is quoted on WhatsApp, so this script does not set
+offers.shippingDetails. Hong Kong delivery is free on orders of HK$1,000 or
+more for small pieces. Smaller orders are quoted before you pay. Large
+furniture goes by movers, quoted separately, so this script does not set
 shippingRate.value to 0.
 
 deliveryTime is a generic local window (arrange on WhatsApp, then courier or
@@ -31,8 +31,9 @@ RETURN_POLICY = {
 
 
 def delivery_time(wait_to_land: bool) -> dict:
-    # Local stock is arranged after the quote. Pre-order and inquire listings
-    # are not in Hong Kong yet, so they use the longer handling window. The
+    # Local stock is arranged after the quote. Pre-order listings are not in
+    # Hong Kong yet, so they use the longer handling window. Inquire listings
+    # in this catalog are already in Hong Kong and use the local window. The
     # site does not publish a day count. Inquire listings are not called pre-order.
     handling = (7, 21) if wait_to_land else (1, 7)
     return {
@@ -57,19 +58,21 @@ def shipping_details(zh: bool, preorder: bool, wait_to_land: bool | None = None)
     if wait_to_land is None:
         wait_to_land = preorder
     if zh:
-        name = "預購後全港送貨（WhatsApp 報價）" if preorder else "全港送貨（WhatsApp 報價）"
+        name = "預購後香港送貨" if preorder else "香港送貨"
         description = (
-            "全港送貨於付款前經 WhatsApp 報價。小件可速遞，大型家具由搬運公司運送。"
+            "香港訂單滿 HK$1,000，小件可享免費送貨。未滿門檻的訂單運費於付款前報價。"
+            "大型家具由搬運公司運送，費用另計。"
         )
     else:
         name = (
-            "Pre-order, then Hong Kong delivery quoted on WhatsApp"
+            "Pre-order, then Hong Kong delivery"
             if preorder
-            else "Hong Kong delivery, quoted on WhatsApp"
+            else "Hong Kong delivery"
         )
         description = (
-            "Delivery anywhere in Hong Kong is quoted on WhatsApp before you pay. "
-            "Small pieces go by courier; large furniture goes by movers."
+            "Hong Kong delivery is free on orders of HK$1,000 or more for small pieces by courier. "
+            "We quote the cost before you pay on smaller orders. "
+            "Large furniture goes by movers, quoted separately."
         )
     return {
         "@type": "OfferShippingDetails",
@@ -93,10 +96,10 @@ def patch_offer(offer: dict, zh: bool, inquire: bool = False) -> bool:
         return changed
     if "shippingDetails" not in offer:
         return changed
-    # Inquire listings are not pre-orders. Keep the longer handling window
-    # (they are not in Hong Kong yet) and do not label the offer Pre-order.
+    # Inquire listings are not pre-orders, and they are already in Hong Kong.
+    # Do not label the offer Pre-order, and do not use the longer handling window.
     preorder = availability.endswith("/PreOrder") and not inquire
-    new_details = shipping_details(zh, preorder, wait_to_land=preorder or inquire)
+    new_details = shipping_details(zh, preorder, wait_to_land=preorder)
     if offer.get("shippingDetails") != new_details:
         offer["shippingDetails"] = new_details
         changed = True

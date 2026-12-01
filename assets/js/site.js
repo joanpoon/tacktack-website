@@ -52,6 +52,7 @@
   function preorderOpen(p) { return state(p).st === "on-hold" && !!p.preorderOpen; }   // HK piece is on hold; more can still be pre-ordered
   function waSku(p) { return p && p.hidePublicSku ? "" : ((p && p.sku) || ""); }
   function inquire(p) { return !!(p && p.inquire); }
+  function hasPublicPrice(p) { return !!(p && p.price != null && p.price !== "" && !isNaN(+p.price) && +p.price > 0); }
   function waFor(p) {
     var st = state(p).st, w = T().wa, name = L(p.name), sku = waSku(p);
     if (st === "sold") return { href: wa(w.msgSold(name, pageUrl(p), sku)), label: w.askSold };
@@ -66,7 +67,7 @@
   /* ---------------- product helpers (same markup as scripts/build-pages.py) ---------------- */
   function state(p) {
     // Public availability only: available, pre-order, inquire, on-hold or sold. No counts.
-    // inquire is not available: these pieces are not in Hong Kong yet, and not a pre-order.
+    // inquire keeps the Inquire now button. It is not a pre-order and not the reserve button.
     var s = p.status;
     if (s === "sold" || s === "on-hold" || s === "pre-order" || s === "inquire") return { st: s };
     if (inquire(p)) return { st: "inquire" };
@@ -91,6 +92,11 @@
   }
   // Same labels as the static colour row on each PDP. Only products that share variantGroup.
   function colourLabel(x, mates) {
+    var custom = L(x.variantLabel);
+    if (custom) {
+      var bit = state(x).st === "sold" ? T().badge.sold : (hasPublicPrice(x) ? money(x.price) : statusWord(state(x).st));
+      return custom + " · " + bit;
+    }
     var colour = colourWord(x);
     var same = mates.filter(function (y) { return colourWord(y) === colour; });
     var st = state(x).st;
@@ -102,6 +108,10 @@
   function colourNav(p) {
     if (!p.variantGroup) return "";
     var mates = PRODUCTS.filter(function (x) { return x.variantGroup === p.variantGroup; });
+    mates.sort(function (a, b) {
+      var d = (a.variantOrder || 0) - (b.variantOrder || 0);
+      return d || (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0);
+    });
     if (mates.length < 2) return "";
     return '<nav class="pay-chips" data-colour-nav aria-label="' + esc(T().labels.colour) + '">' + mates.map(function (x) {
       return '<a class="chip" href="' + url(x) + '"' + (x.slug === p.slug ? ' aria-current="page"' : "") + ">" + esc(colourLabel(x, mates)) + "</a>";
@@ -169,7 +179,7 @@
     var big = Math.max.apply(null, uniq);
     return '<div class="sg-row">' + same.map(function (x) {
       return '<a class="sg-item" href="' + url(x) + '"' + (current && x.slug === current.slug ? ' aria-current="page"' : "") + '><span class="sg-shade" style="width:' + Math.round(100 * sizeCm(x) / big) + '%" aria-hidden="true"></span>' +
-        "<strong>" + esc(x.model) + "</strong><span>Ø" + sizeCm(x) + ' cm</span><span class="sg-price">' + esc(state(x).st === "sold" ? T().badge.sold : inquire(x) ? T().inquire : money(x.price)) + "</span></a>";
+        "<strong>" + esc(x.model) + "</strong><span>Ø" + sizeCm(x) + ' cm</span><span class="sg-price">' + esc(state(x).st === "sold" ? T().badge.sold : (inquire(x) && !hasPublicPrice(x) ? T().inquire : money(x.price))) + "</span></a>";
     }).join("") + "</div>";
   }
   function pdpTrust(p) {   // same as pdp_trust() in build-pages.py
@@ -215,7 +225,7 @@
   // a sold piece shows only "Sold", never its price (same as price_html() in build-pages.py)
   function priceHtml(p) {
     if (state(p).st === "sold") return '<span class="sold-label">' + esc(T().badge.sold) + "</span>";
-    if (inquire(p)) return "<span>" + esc(T().inquire) + "</span>";
+    if (inquire(p) && !hasPublicPrice(p)) return "<span>" + esc(T().inquire) + "</span>";
     return "<span>" + money(p.price) + "</span>" + (p.retailPrice ? '<span class="retail">' + esc(T().retail(money(p.retailPrice))) + "</span>" : "");
   }
   // condition: grade chip, open-box note, condition notes, final-sale line (same as build-pages.py)
@@ -236,6 +246,7 @@
     var brands = [
       ["&Tradition", "andtradition", "&Tradition"],
       ["Isamu Noguchi AKARI", "isamu-noguchi-akari", "野口勇 AKARI"],
+      ["NouNou", "nounou", "NouNou"],
       ["DULTON", "dulton", "DULTON"],
       ["Heller", "heller", "Heller"],
       ["Herman Miller", "herman-miller", "Herman Miller"],
@@ -255,7 +266,7 @@
   }
   function finalNote(p) { var g = gradeOf(p); return g && g !== "brand-new" ? '<p class="final-note">' + esc(T().finalNote) + "</p>" : ""; }
   function sig(list) {
-    return hash(list.map(function (p) { var s = state(p); var sold = s.st === "sold"; return [p.slug, s.st, isNew(p) ? 1 : 0, sold ? 0 : (inquire(p) ? "inquire" : (p.price || 0)), p.retailPrice && !sold ? p.retailPrice : "", L(p.name), photo(p)].join(":"); }).join("|"));
+    return hash(list.map(function (p) { var s = state(p); var sold = s.st === "sold"; var unpriced = inquire(p) && !hasPublicPrice(p); return [p.slug, s.st, isNew(p) ? 1 : 0, sold ? 0 : (unpriced ? "inquire" : (p.price || 0)), p.retailPrice && !sold ? p.retailPrice : "", L(p.name), photo(p)].join(":"); }).join("|"));
   }
   function grid(el, list, eager) {
     if (!el) return;
@@ -319,7 +330,7 @@
     var brands = {};
     PRODUCTS.forEach(function (p) { if (state(p).st === "sold" || !p.brand) return; var k = p.brand; if (!brands[k]) brands[k] = { brand: k, designers: [], n: 0 }; brands[k].n++; if (p.designer && brands[k].designers.indexOf(p.designer) < 0) brands[k].designers.push(p.designer); });
     // Locked strip order. Counts still come from listed (not sold) pieces. Ring-a-Date sits next to Heller.
-    var BRAND_ORDER = ["&Tradition", "AKARI", "DULTON", "Heller", "Ring-a-Date", "Herman Miller", "HAY", "Yoshitomo Nara"];
+    var BRAND_ORDER = ["&Tradition", "AKARI", "NouNou", "DULTON", "Heller", "Ring-a-Date", "Herman Miller", "HAY", "Yoshitomo Nara"];
     setHTML($("#brand-row"), Object.keys(brands).sort(function (a, b) {
       var ia = BRAND_ORDER.indexOf(a), ib = BRAND_ORDER.indexOf(b);
       if (ia < 0) ia = BRAND_ORDER.length;
@@ -370,12 +381,12 @@
       if (f.brand && p.brand !== f.brand && p.designer !== f.brand) return false;
       if (f.status === "active" && st === "sold") return false;
       if (f.status !== "active" && f.status !== "all" && st !== f.status && !(f.status === "pre-order" && preorderOpen(p))) return false;
-      if (PRICE[f.price] && (inquire(p) || p.price < PRICE[f.price][0] || p.price > PRICE[f.price][1])) return false;
+      if (PRICE[f.price]) { var pr = (inquire(p) && !hasPublicPrice(p)) || p.price == null ? null : +p.price; if (pr == null || pr < PRICE[f.price][0] || pr > PRICE[f.price][1]) return false; }
       return true;
     }).sort(function (a, b) {
       if (f.sort === "price-asc" || f.sort === "price-desc") {
-        var ap = inquire(a) || a.price == null ? null : +a.price;
-        var bp = inquire(b) || b.price == null ? null : +b.price;
+        var ap = (inquire(a) && !hasPublicPrice(a)) || a.price == null ? null : +a.price;
+        var bp = (inquire(b) && !hasPublicPrice(b)) || b.price == null ? null : +b.price;
         if (ap == null && bp == null) return 0;
         if (ap == null) return 1;
         if (bp == null) return -1;
@@ -454,10 +465,15 @@
     if (d.w) parts.push("W " + d.w); if (d.d) parts.push("D " + d.d); if (d.h) parts.push("H " + d.h);
     return parts.length ? parts.join(" × ") + " " + (d.unit || "cm") : "";
   }
+  function specDims(p) {   // a locked public size line, when the W × D × H form would drop inches or reorder it
+    var d = p.dimensions || {};
+    if (d.display) return L(d.display);
+    return dims(p);
+  }
   function policyText(p) {
     var t = T().policy, price = +p.price || 0;
     if (state(p).st === "sold") return t.sold;
-    if (inquire(p)) return t.inquire;
+    if (inquire(p)) return hasPublicPrice(p) ? t.inquireDep(money(Math.ceil(price * 0.3))) : t.inquire;
     var dep = money(Math.ceil(price * 0.3));
     if (state(p).st === "pre-order" || preorderOpen(p)) return p.stockNote ? t.preorderDepNoted(dep) : t.preorderDep(dep);
     return t.dep(dep);
@@ -476,7 +492,7 @@
       return '<li><a href="' + url(x) + '">' + esc(L(x.name)) + "</a></li>";
     }).join("") + "</ul></section>";
   }
-  var AKARI_FAMILY = ["akari-45d", "akari-55d", "akari-30a", "akari-45d-sold", "akari-55d-sold", "akari-30a-sold"];
+  var AKARI_FAMILY = ["akari-40dl", "akari-45a", "akari-45d", "akari-1ad", "akari-1ag", "akari-55d", "akari-1at", "akari-1at-unused", "akari-30a", "akari-45d-sold", "akari-55d-sold", "akari-30a-sold"];
   function related(p) {
     if (AKARI_FAMILY.indexOf(p.slug) >= 0) {
       var mates = AKARI_FAMILY.filter(function (s) { return s !== p.slug; }).map(function (s) {
@@ -498,7 +514,7 @@
     var stockLine = L(p.stockNote) || t.stock[stockKey];
     var specs = [
       [t.labels.designer, p.designer], [t.labels.brand, p.brand, p.brand && DATA.brands && DATA.brands[p.brand] ? brandUrl(p.brand) : ""], [t.labels.model, p.model], [t.labels.year, L(p.year)],
-      [t.labels.colour, L(p.colour)], [t.labels.material, L(p.material)], [t.labels.origin, L(p.origin)], [t.labels.dims, dims(p)],
+      [t.labels.colour, L(p.colour)], [t.labels.material, L(p.material)], [t.labels.origin, L(p.origin)], [t.labels.dims, specDims(p)],
       [t.labels.weight, p.dimensions && p.dimensions.weightKg ? "≈ " + p.dimensions.weightKg + " kg" : ""],
       [t.labels.sku, waSku(p)]
     ].filter(function (r) { return r[1]; });
@@ -541,7 +557,7 @@
       (story ? '<section class="section-tight"><div class="story"><div><p class="eyebrow">' + esc(t.labels.story) + "</p><h2>" + esc(L(story.title)) + "</h2></div><p>" + esc(L(story.body)) + "</p></div></section>" : "") +
       '<section class="section-tight" id="more"><div class="section-head"><h2>' + esc(rel.same.length >= 4 && p.brand ? t.more(p.brand) : t.alsoLike) + '</h2><span>' + (p.brand && DATA.brands && DATA.brands[p.brand] ? '<a class="text-link" href="' + brandUrl(p.brand) + '">' + esc(t.more(p.brand)) + " →</a> · " : "") + '<a class="text-link" href="' + lp("/shop/") + '">' + esc(t.shopAll) + " →</a></span></div><div class=\"grid grid-4\">" + rel.more.map(function (x) { return card(x); }).join("") + "</div></section>" +
       discoverLinks(p) +
-      '<div class="sticky-cta" id="sticky-cta"><div class="p">' + (s.st === "sold" ? esc(t.badge.sold) : inquire(p) ? esc(t.inquire) : money(p.price)) + "<small>" + esc(name) + '</small></div><a class="btn" href="' + cta.href + '" target="_blank" rel="noopener">' + WA_ICON + "WhatsApp</a></div>";
+      '<div class="sticky-cta" id="sticky-cta"><div class="p">' + (s.st === "sold" ? esc(t.badge.sold) : (inquire(p) && !hasPublicPrice(p) ? esc(t.inquire) : money(p.price))) + "<small>" + esc(name) + '</small></div><a class="btn" href="' + cta.href + '" target="_blank" rel="noopener">' + WA_ICON + "WhatsApp</a></div>";
   }
   var LIVE_PARTS = [".pdp-info > .badges", ".pdp-price", ".pdp-stock", "#main-cta", "#policy-text", "#more", "#sticky-cta"];
   function renderProduct() {
