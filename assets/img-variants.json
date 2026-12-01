@@ -2008,33 +2008,33 @@
   "webp": "/assets/products/akari-1at/r/4-160.webp 160w, /assets/products/akari-1at/r/4-400.webp 400w, /assets/products/akari-1at/r/4-800.webp 800w, /assets/products/akari-1at/r/4-1080.webp 1080w",
   "jpg": "/assets/products/akari-1at/r/4-160.jpg 160w, /assets/products/akari-1at/r/4-400.jpg 400w, /assets/products/akari-1at/r/4-800.jpg 800w, /assets/products/akari-1at/4.png 1080w"
  },
- "/assets/products/akari-1at-unused/1.webp": {
-  "w": 900,
-  "h": 900,
-  "avif": "/assets/products/akari-1at-unused/r/1-160.avif 160w, /assets/products/akari-1at-unused/r/1-400.avif 400w, /assets/products/akari-1at-unused/r/1-800.avif 800w, /assets/products/akari-1at-unused/r/1-900.avif 900w",
-  "webp": "/assets/products/akari-1at-unused/r/1-160.webp 160w, /assets/products/akari-1at-unused/r/1-400.webp 400w, /assets/products/akari-1at-unused/r/1-800.webp 800w, /assets/products/akari-1at-unused/r/1-900.webp 900w",
-  "jpg": "/assets/products/akari-1at-unused/r/1-160.jpg 160w, /assets/products/akari-1at-unused/r/1-400.jpg 400w, /assets/products/akari-1at-unused/r/1-800.jpg 800w, /assets/products/akari-1at-unused/1.webp 900w"
+ "/assets/products/akari-1at-unused/1.png": {
+  "w": 640,
+  "h": 640,
+  "avif": "/assets/products/akari-1at-unused/r/1-160.avif 160w, /assets/products/akari-1at-unused/r/1-400.avif 400w, /assets/products/akari-1at-unused/r/1-640.avif 640w",
+  "webp": "/assets/products/akari-1at-unused/r/1-160.webp 160w, /assets/products/akari-1at-unused/r/1-400.webp 400w, /assets/products/akari-1at-unused/r/1-640.webp 640w",
+  "jpg": "/assets/products/akari-1at-unused/r/1-160.jpg 160w, /assets/products/akari-1at-unused/r/1-400.jpg 400w, /assets/products/akari-1at-unused/1.png 640w"
  },
- "/assets/products/akari-1at-unused/2.webp": {
+ "/assets/products/akari-1at-unused/2.png": {
   "w": 900,
   "h": 900,
   "avif": "/assets/products/akari-1at-unused/r/2-160.avif 160w, /assets/products/akari-1at-unused/r/2-400.avif 400w, /assets/products/akari-1at-unused/r/2-800.avif 800w, /assets/products/akari-1at-unused/r/2-900.avif 900w",
   "webp": "/assets/products/akari-1at-unused/r/2-160.webp 160w, /assets/products/akari-1at-unused/r/2-400.webp 400w, /assets/products/akari-1at-unused/r/2-800.webp 800w, /assets/products/akari-1at-unused/r/2-900.webp 900w",
-  "jpg": "/assets/products/akari-1at-unused/r/2-160.jpg 160w, /assets/products/akari-1at-unused/r/2-400.jpg 400w, /assets/products/akari-1at-unused/r/2-800.jpg 800w, /assets/products/akari-1at-unused/2.webp 900w"
+  "jpg": "/assets/products/akari-1at-unused/r/2-160.jpg 160w, /assets/products/akari-1at-unused/r/2-400.jpg 400w, /assets/products/akari-1at-unused/r/2-800.jpg 800w, /assets/products/akari-1at-unused/2.png 900w"
  },
- "/assets/products/akari-1at-unused/3.webp": {
+ "/assets/products/akari-1at-unused/3.png": {
   "w": 900,
   "h": 900,
   "avif": "/assets/products/akari-1at-unused/r/3-160.avif 160w, /assets/products/akari-1at-unused/r/3-400.avif 400w, /assets/products/akari-1at-unused/r/3-800.avif 800w, /assets/products/akari-1at-unused/r/3-900.avif 900w",
   "webp": "/assets/products/akari-1at-unused/r/3-160.webp 160w, /assets/products/akari-1at-unused/r/3-400.webp 400w, /assets/products/akari-1at-unused/r/3-800.webp 800w, /assets/products/akari-1at-unused/r/3-900.webp 900w",
-  "jpg": "/assets/products/akari-1at-unused/r/3-160.jpg 160w, /assets/products/akari-1at-unused/r/3-400.jpg 400w, /assets/products/akari-1at-unused/r/3-800.jpg 800w, /assets/products/akari-1at-unused/3.webp 900w"
+  "jpg": "/assets/products/akari-1at-unused/r/3-160.jpg 160w, /assets/products/akari-1at-unused/r/3-400.jpg 400w, /assets/products/akari-1at-unused/r/3-800.jpg 800w, /assets/products/akari-1at-unused/3.png 900w"
  },
  "/assets/products/akari-1at-unused/4.png": {
-  "w": 640,
-  "h": 852,
-  "avif": "/assets/products/akari-1at-unused/r/4-160.avif 160w, /assets/products/akari-1at-unused/r/4-400.avif 400w, /assets/products/akari-1at-unused/r/4-640.avif 640w",
-  "webp": "/assets/products/akari-1at-unused/r/4-160.webp 160w, /assets/products/akari-1at-unused/r/4-400.webp 400w, /assets/products/akari-1at-unused/r/4-640.webp 640w",
-  "jpg": "/assets/products/akari-1at-unused/r/4-160.jpg 160w, /assets/products/akari-1at-unused/r/4-400.jpg 400w, /assets/products/akari-1at-unused/4.png 640w"
+  "w": 900,
+  "h": 900,
+  "avif": "/assets/products/akari-1at-unused/r/4-160.avif 160w, /assets/products/akari-1at-unused/r/4-400.avif 400w, /assets/products/akari-1at-unused/r/4-800.avif 800w, /assets/products/akari-1at-unused/r/4-900.avif 900w",
+  "webp": "/assets/products/akari-1at-unused/r/4-160.webp 160w, /assets/products/akari-1at-unused/r/4-400.webp 400w, /assets/products/akari-1at-unused/r/4-800.webp 800w, /assets/products/akari-1at-unused/r/4-900.webp 900w",
+  "jpg": "/assets/products/akari-1at-unused/r/4-160.jpg 160w, /assets/products/akari-1at-unused/r/4-400.jpg 400w, /assets/products/akari-1at-unused/r/4-800.jpg 800w, /assets/products/akari-1at-unused/4.png 900w"
  },
  "/assets/products/nounou-potpot-blue/1.webp": {
   "w": 1646,

@@ -465,6 +465,11 @@
     if (d.w) parts.push("W " + d.w); if (d.d) parts.push("D " + d.d); if (d.h) parts.push("H " + d.h);
     return parts.length ? parts.join(" × ") + " " + (d.unit || "cm") : "";
   }
+  function specDims(p) {   // a locked public size line, when the W × D × H form would drop inches or reorder it
+    var d = p.dimensions || {};
+    if (d.display) return L(d.display);
+    return dims(p);
+  }
   function policyText(p) {
     var t = T().policy, price = +p.price || 0;
     if (state(p).st === "sold") return t.sold;
@@ -509,7 +514,7 @@
     var stockLine = L(p.stockNote) || t.stock[stockKey];
     var specs = [
       [t.labels.designer, p.designer], [t.labels.brand, p.brand, p.brand && DATA.brands && DATA.brands[p.brand] ? brandUrl(p.brand) : ""], [t.labels.model, p.model], [t.labels.year, L(p.year)],
-      [t.labels.colour, L(p.colour)], [t.labels.material, L(p.material)], [t.labels.origin, L(p.origin)], [t.labels.dims, dims(p)],
+      [t.labels.colour, L(p.colour)], [t.labels.material, L(p.material)], [t.labels.origin, L(p.origin)], [t.labels.dims, specDims(p)],
       [t.labels.weight, p.dimensions && p.dimensions.weightKg ? "≈ " + p.dimensions.weightKg + " kg" : ""],
       [t.labels.sku, waSku(p)]
     ].filter(function (r) { return r[1]; });

@@ -5717,6 +5717,12 @@
      "AKARI 40DL 吊燈在深色室內亮燈，球形和紙燈罩，旁邊是障子",
      "AKARI 40DL 吊燈近照，亮着的和紙燈罩"
     ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Diameter 15\" / 38.1 cm; Height 16.5\" / 41.9 cm",
+     "zh": "直徑 15\" / 38.1 cm；高度 16.5\" / 41.9 cm"
+    }
    }
   },
   {
@@ -5815,6 +5821,12 @@
      "AKARI 45A 吊燈在深色工作室亮燈，光線透過和紙",
      "AKARI 45A 吊燈掛在窗邊的木餐桌上方"
     ]
+   },
+   "dimensions": {
+    "w": 45,
+    "d": 45,
+    "h": 44,
+    "unit": "cm"
    }
   },
   {
@@ -5906,6 +5918,12 @@
      "AKARI 1AD 在客廳邊几上亮燈",
      "AKARI 1AD，從飯廳一側望向客廳"
     ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Overall: Width 10\" / 25.4 cm; Height 17\" / 43.2 cm. Shade: Width 10\" / 25.4 cm; Height 12.5\" / 31.7 cm",
+     "zh": "整體尺寸：闊 10\" / 25.4 cm；高 17\" / 43.2 cm。燈罩：闊 10\" / 25.4 cm；高 12.5\" / 31.7 cm"
+    }
    }
   },
   {
@@ -5994,6 +6012,12 @@
      "AKARI 1AG 近照，放在白色表面上",
      "AKARI 1AG 在水泥牆角的地上亮燈"
     ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Overall: Width 10\" / 25.4 cm; Height 17\" / 43.2 cm. Shade: Width 10\" / 25.4 cm; Height 12.5\" / 31.7 cm",
+     "zh": "整體尺寸：闊 10\" / 25.4 cm；高 17\" / 43.2 cm。燈罩：闊 10\" / 25.4 cm；高 12.5\" / 31.7 cm"
+    }
    }
   },
   {
@@ -6085,6 +6109,12 @@
      "AKARI 1AT 橙色沙漏形燈罩，放在桌上",
      "一組 AKARI 燈罩。橙色直立的是 1AT"
     ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Overall: Width 10\" / 25.4 cm; Height 17\" / 43.2 cm. Shade: Width 10\" / 25.4 cm; Height 12.5\" / 31.7 cm",
+     "zh": "整體尺寸：闊 10\" / 25.4 cm；高 17\" / 43.2 cm。燈罩：闊 10\" / 25.4 cm；高 12.5\" / 31.7 cm"
+    }
    }
   },
   {
@@ -6154,28 +6184,34 @@
     "zh": "1AT，未使用，連盒，不附原裝燈泡"
    },
    "photos": [
-    "/assets/products/akari-1at-unused/1.webp",
-    "/assets/products/akari-1at-unused/2.webp",
-    "/assets/products/akari-1at-unused/3.webp",
+    "/assets/products/akari-1at-unused/1.png",
+    "/assets/products/akari-1at-unused/2.png",
+    "/assets/products/akari-1at-unused/3.png",
     "/assets/products/akari-1at-unused/4.png"
    ],
    "photoAlt": {
-    "en": "AKARI 1AT, unused, with box, no original bulb. The shade is still folded in the box with the booklet",
-    "zh": "AKARI 1AT 未使用，連盒，不附原裝燈泡。燈罩仍摺在盒內，附說明書"
+    "en": "AKARI 1AT, unused, with box, no original bulb, lit on the floor",
+    "zh": "AKARI 1AT 未使用，連盒，不附原裝燈泡，在地上亮燈"
    },
    "photoAlts": {
     "en": [
+     "AKARI 1AT, unused, with box, no original bulb, lit on the floor",
      "AKARI 1AT, unused, with box, no original bulb. The shade is still folded in the box with the booklet",
      "The unused AKARI 1AT shade, front, still packed, no original bulb",
-     "The unused AKARI 1AT shade, back, still packed, no original bulb",
-     "A lit AKARI 1AT, shown for the shape. The shade on this page is still packed and does not include the original bulb"
+     "The unused AKARI 1AT shade, back, still packed, no original bulb"
     ],
     "zh": [
+     "AKARI 1AT 未使用，連盒，不附原裝燈泡，在地上亮燈",
      "AKARI 1AT 未使用，連盒，不附原裝燈泡。燈罩仍摺在盒內，附說明書",
      "未使用的 AKARI 1AT 燈罩正面，仍在包裝內，不附原裝燈泡",
-     "未使用的 AKARI 1AT 燈罩背面，仍在包裝內，不附原裝燈泡",
-     "亮着的 AKARI 1AT，用來說明造型。本頁這盞燈罩仍在包裝內，不附原裝燈泡"
+     "未使用的 AKARI 1AT 燈罩背面，仍在包裝內，不附原裝燈泡"
     ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Overall: Width 10\" / 25.4 cm; Height 17\" / 43.2 cm. Shade: Width 10\" / 25.4 cm; Height 12.5\" / 31.7 cm",
+     "zh": "整體尺寸：闊 10\" / 25.4 cm；高 17\" / 43.2 cm。燈罩：闊 10\" / 25.4 cm；高 12.5\" / 31.7 cm"
+    }
    }
   },
   {
@@ -6196,11 +6232,13 @@
    "details": {
     "en": [
      "Brand new.",
-     "In Hong Kong now."
+     "In Hong Kong now.",
+     "Material: Ceramic. Colour: Blue (matt finish). Pot: dia 14 cm, H 11.5 cm. Saucer: dia 12 cm, H 1.8 cm. Includes: 1 pot + 1 saucer. Made in Korea."
     ],
     "zh": [
      "全新。",
-     "香港現貨。"
+     "香港現貨。",
+     "物料：陶瓷。顏色：藍色（啞光）。花盆：直徑 14 cm，高 11.5 cm。托碟：直徑 12 cm，高 1.8 cm。包括：花盆 × 1、托碟 × 1。韓國製造。"
     ]
    },
    "category": "decor",
@@ -6259,11 +6297,13 @@
    "details": {
     "en": [
      "Brand new.",
-     "In Hong Kong now."
+     "In Hong Kong now.",
+     "Colour: Blue. Material: 100% polyester washable jacquard. Size: 150 × 30 cm. Made in Korea."
     ],
     "zh": [
      "全新。",
-     "香港現貨。"
+     "香港現貨。",
+     "顏色：藍色。物料：100% 聚酯纖維，可水洗提花。尺寸：150 × 30 cm。韓國製造。"
     ]
    },
    "category": "decor",
