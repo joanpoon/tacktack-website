@@ -311,7 +311,7 @@
     var dh = $("#drop-h"), dtx = T().dropH[drop.length ? "neu" : "latest"]; if (dh && dh.textContent !== dtx) dh.textContent = dtx;
     if (!drop.length) drop = active.slice().sort(byNewest);
     grid($("#drop-grid"), drop.slice(0, 24), true);
-    // #drop-date is fixed text ("New pieces every Thursday"), pre-rendered per language: nothing to update here
+    // #drop-date is fixed text ("A new drop every week"), pre-rendered per language: nothing to update here
 
     $$("[data-cat-count]").forEach(function (el) {
       var k = el.getAttribute("data-cat-count"), n = active.filter(function (p) { return p.category === k; }).length;

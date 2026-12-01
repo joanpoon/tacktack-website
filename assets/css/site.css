@@ -95,7 +95,6 @@ html[data-lang="zh"] .label, html[data-lang="zh"] .eyebrow { letter-spacing: .12
 .announce { background: var(--walnut); color: var(--cream); font-size: .8rem; text-align: center; padding: 9px var(--gutter); letter-spacing: .02em; }
 .announce p { margin: 0; }
 .announce p + p { margin-top: 4px; }
-.announce-label { display: inline-block; margin-right: .35em; padding: 0 .4em; border: 1px solid currentColor; border-radius: 999px; font-size: .72em; letter-spacing: .04em; text-transform: uppercase; vertical-align: 1px; }
 .announce a { text-decoration: underline; }
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(245, 239, 228, .92); backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid transparent; transition: border-color .2s; }
 .site-header.scrolled { border-bottom-color: var(--line); }

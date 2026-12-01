@@ -6261,21 +6261,21 @@
    },
    "fulfilment": "both",
    "photos": [
-    "/assets/products/nounou-potpot-blue/1.webp",
-    "/assets/products/nounou-potpot-blue/2.jpg"
+    "/assets/products/nounou-potpot-blue/2.jpg",
+    "/assets/products/nounou-potpot-blue/1.webp"
    ],
    "photoAlt": {
-    "en": "NouNou PotPot in blue, on a cream background",
-    "zh": "NouNou PotPot 藍色，奶油色背景"
+    "en": "NouNou PotPot in blue, with plants",
+    "zh": "NouNou PotPot 藍色，配植物"
    },
    "photoAlts": {
     "en": [
-     "NouNou PotPot in blue, on a cream background",
-     "NouNou PotPot in blue, with plants"
+     "NouNou PotPot in blue, with plants",
+     "NouNou PotPot in blue, on a cream background"
     ],
     "zh": [
-     "NouNou PotPot 藍色，奶油色背景",
-     "NouNou PotPot 藍色，配植物"
+     "NouNou PotPot 藍色，配植物",
+     "NouNou PotPot 藍色，奶油色背景"
     ]
    }
   },
@@ -6326,21 +6326,21 @@
    },
    "fulfilment": "both",
    "photos": [
-    "/assets/products/nounou-blue-giant-rug/1.webp",
-    "/assets/products/nounou-blue-giant-rug/2.jpg"
+    "/assets/products/nounou-blue-giant-rug/2.jpg",
+    "/assets/products/nounou-blue-giant-rug/1.webp"
    ],
    "photoAlt": {
-    "en": "NouNou Blue Giant Rug on a cream background",
-    "zh": "NouNou Blue Giant 地毯，奶油色背景"
+    "en": "NouNou Blue Giant Rug in a room",
+    "zh": "NouNou Blue Giant 地毯放在室內"
    },
    "photoAlts": {
     "en": [
-     "NouNou Blue Giant Rug on a cream background",
-     "NouNou Blue Giant Rug in a room"
+     "NouNou Blue Giant Rug in a room",
+     "NouNou Blue Giant Rug on a cream background"
     ],
     "zh": [
-     "NouNou Blue Giant 地毯，奶油色背景",
-     "NouNou Blue Giant 地毯放在室內"
+     "NouNou Blue Giant 地毯放在室內",
+     "NouNou Blue Giant 地毯，奶油色背景"
     ]
    }
   }
