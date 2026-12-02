@@ -18,6 +18,7 @@ import json
 import re
 import subprocess
 import sys
+from datetime import datetime
 from fnmatch import fnmatch
 from pathlib import Path
 
@@ -96,6 +97,97 @@ def matches_glob(rel_path: str, globs: list[str]) -> bool:
 
 def is_pdp_path(rel_path: str) -> bool:
     return bool(re.search(r"(^|/)item/", rel_path))
+
+
+_WEEKDAY_UNSET = object()
+_CATALOG_WEEKDAY: str | None = None
+_CATALOG_WEEKDAY_READY = False
+_WEEKDAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+_ANNOUNCE_DIV = re.compile(
+    r"<div\b[^>]*\bclass\s*=\s*[\"'][^\"']*\bannounce\b[^\"']*[\"'][^>]*>.*?</div>",
+    re.I | re.S,
+)
+
+
+def weekday_name(raw: str) -> str | None:
+    match = re.match(r"(\d{4}-\d{2}-\d{2})", raw.strip())
+    if not match:
+        return None
+    try:
+        day = datetime.strptime(match.group(1), "%Y-%m-%d").date()
+    except ValueError:
+        return None
+    return _WEEKDAYS[day.weekday()]
+
+
+def homepage_drop_weekday(catalog: dict) -> str | None:
+    """Weekday of this week's rail, using the same date renderHome() uses.
+
+    site.js dropStart() reads newFrom, then dropDate. homepageDrop is only
+    slugs: it does not carry a weekday, and #drop-date is fixed template text.
+    Mixed dates are not one week's day, so a Thursday claim is not allowed.
+    """
+    products = {p.get("slug"): p for p in catalog.get("products") or [] if isinstance(p, dict)}
+    days: list[str] = []
+    slugs = list(catalog.get("homepageDrop") or [])
+    if not slugs:
+        return None
+    for slug in slugs:
+        product = products.get(slug)
+        if not product:
+            return None
+        raw = product.get("newFrom") or product.get("dropDate") or ""
+        day = weekday_name(str(raw))
+        if not day:
+            return None
+        days.append(day)
+    if any(day != days[0] for day in days):
+        return None
+    return days[0]
+
+
+def catalog_drop_weekday() -> str | None:
+    global _CATALOG_WEEKDAY, _CATALOG_WEEKDAY_READY
+    if not _CATALOG_WEEKDAY_READY:
+        path = ROOT / "data" / "products.json"
+        catalog = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+        _CATALOG_WEEKDAY = homepage_drop_weekday(catalog)
+        _CATALOG_WEEKDAY_READY = True
+    return _CATALOG_WEEKDAY
+
+
+def in_announce(text: str, pos: int) -> bool:
+    """True when pos sits in the shared announce bar, a sitewide template."""
+    for match in _ANNOUNCE_DIV.finditer(text):
+        if match.start() <= pos < match.end():
+            return True
+    return False
+
+
+def week_drop_allowed(ban: dict, rel_path: str, where: str, text: str, start: int, drop_weekday: str | None) -> bool:
+    """Homepage copy may name this Thursday when the rail's dates are Thursday.
+
+    Standing labels use patterns and never reach here. The announce bar and
+    shared_paths are templates, not that week's data, so they stay fails.
+    """
+    if ban.get("allow") != "homepage-week-is-thursday":
+        return False
+    if drop_weekday != "Thursday":
+        return False
+    if rel_path in set(ban.get("shared_paths") or []):
+        return False
+    if in_announce(text, start):
+        return False
+    if rel_path in set(ban.get("allow_paths") or []):
+        return True
+    return where in set(ban.get("allow_wheres") or [])
+
+
+def pattern_rows(ban: dict) -> list[tuple[str, bool]]:
+    rows = [(pattern, False) for pattern in ban_patterns(ban)]
+    conditional = ban.get("allow") == "homepage-week-is-thursday"
+    rows.extend((pattern, conditional) for pattern in ban.get("week_patterns") or [])
+    return rows
 
 
 def slug_from_path(rel_path: str) -> str | None:
@@ -190,9 +282,14 @@ def scan_text(
     slug: str | None = None,
     brand_key: str | None = None,
     scope_pdp: bool | None = None,
+    drop_weekday: str | None | object = _WEEKDAY_UNSET,
 ) -> list[tuple[str, str, str, str]]:
     if not text:
         return []
+    if drop_weekday is _WEEKDAY_UNSET:
+        resolved_weekday = catalog_drop_weekday()
+    else:
+        resolved_weekday = drop_weekday if isinstance(drop_weekday, str) else None
     prepared = prepare_text(text, rules, rel_path, slug, brand_key)
     pdp = is_pdp_path(rel_path) if scope_pdp is None else scope_pdp
     hits: list[tuple[str, str, str, str]] = []
@@ -200,9 +297,11 @@ def scan_text(
     for ban in rules["bans"]:
         if ban.get("scope") == "pdp" and not pdp:
             continue
-        for pattern in ban_patterns(ban):
+        for pattern, conditional in pattern_rows(ban):
             regex = compile_one(pattern)
             for match in regex.finditer(prepared):
+                if conditional and week_drop_allowed(ban, rel_path, where, prepared, match.start(), resolved_weekday):
+                    continue
                 key = (ban["id"], match.group(0), match.start())
                 if key in seen:
                     continue
@@ -383,17 +482,24 @@ def self_test() -> None:
     assert not scan_text("Official Heller dealer.", rules, "data/products.json", "t", brand_key="Heller")
 
     # 8 Nov 2026 privacy widening. Customer delivery, Made in, and Heller × MoMA stay.
-    assert rules["updated"] == "2026-11-08"
+    assert rules["updated"] == "2026-12-02"
     named = next(ban for ban in rules["bans"] if ban["id"] == "privacy-named-supplier")
     assert "Lamp Twist" in named.get("names", [])
 
-    def banned(text: str, rule_id: str, rel_path: str = "item/x/index.html", ruleset: dict | None = None, **kwargs):
-        found = scan_text(text, ruleset or rules, rel_path, "t", **kwargs)
+    def banned(
+        text: str,
+        rule_id: str,
+        rel_path: str = "item/x/index.html",
+        ruleset: dict | None = None,
+        where: str = "t",
+        **kwargs,
+    ):
+        found = scan_text(text, ruleset or rules, rel_path, where, **kwargs)
         ids = {hit[2] for hit in found}
         assert rule_id in ids, (rule_id, text, found)
 
-    def allowed(text: str, rel_path: str = "item/x/index.html", **kwargs):
-        found = scan_text(text, rules, rel_path, "t", **kwargs)
+    def allowed(text: str, rel_path: str = "item/x/index.html", where: str = "t", **kwargs):
+        found = scan_text(text, rules, rel_path, where, **kwargs)
         assert not found, (text, found)
 
     banned("Ask the vendor before you list it.", "privacy-vendor")
@@ -489,6 +595,78 @@ def self_test() -> None:
     )
     allowed("2022 design, launched by Heller 2023.")
     allowed("Bought the lamp for the living room.")
+
+    # 1 Dec 2026 leak: review chips and a Thursday locked into the template.
+    # homepageDrop does not render a weekday. These strings failed live HTML.
+    assert "review-label" in {ban["id"] for ban in rules["bans"]}
+    assert "thursday-locked-drop" in {ban["id"] for ban in rules["bans"]}
+    dec1_en = (
+        '<div class="announce"><p><span class="l-en"><span class="announce-label">Current line</span> '
+        "<strong>Fresh Thursday:</strong> new pieces every Thursday · Showroom viewings by appointment only</span></p></div>"
+    )
+    dec1_zh = (
+        '<div class="announce"><p><span class="l-zh" lang="zh-Hant-HK"><span class="announce-label">現時這句</span> '
+        "<strong>Fresh Thursday：</strong>每週四上新 · Showroom 取貨須預約</span></p></div>"
+    )
+    banned(dec1_en, "review-label", "index.html", drop_weekday="Thursday")
+    banned(dec1_en, "thursday-locked-drop", "index.html", drop_weekday="Thursday")
+    banned(dec1_zh, "review-label", "zh/index.html", drop_weekday="Thursday")
+    banned(dec1_zh, "thursday-locked-drop", "zh/index.html", drop_weekday="Thursday")
+    banned('<p class="eyebrow" id="drop-date"><span class="l-en">New pieces every Thursday</span></p>', "thursday-locked-drop", "index.html", drop_weekday="Thursday")
+    banned('<p class="eyebrow" id="drop-date"><span class="l-zh" lang="zh-Hant-HK">逢星期四上新</span></p>', "thursday-locked-drop", "zh/index.html", drop_weekday="Thursday")
+    banned("Every Thursday (Fresh Thursday). Follow @tacktackstudio on Instagram or Threads for first looks.", "thursday-locked-drop", "faq/index.html", drop_weekday="Thursday")
+    banned("<dt>New pieces</dt><dd>Every Thursday. Follow @tacktackstudio on Instagram or Threads.</dd>", "thursday-locked-drop", "index.html", drop_weekday="Thursday")
+    banned("<dt>上新</dt><dd>逢星期四上新。追蹤 Instagram 或 Threads @tacktackstudio。</dd>", "thursday-locked-drop", "zh/faq/index.html", drop_weekday="Thursday")
+    banned('dropH: { neu: "Fresh Thursday", latest: "Latest pieces" }', "thursday-locked-drop", "assets/js/strings.js", drop_weekday="Thursday")
+    banned('dropH: { neu: "每週四上新" }', "thursday-locked-drop", "assets/js/strings.js", drop_weekday="Thursday")
+    banned("Current line", "review-label", "about/index.html")
+    banned("現時這句", "review-label", "zh/about/index.html")
+    banned('<span class="announce-label">Draft</span>', "review-label")
+    banned('<em id="announce-label">Option</em>', "review-label")
+    banned("<span class=\"chip announce-label\">New line</span>", "review-label")
+    banned(">Draft<", "review-label")
+    banned(">Option<", "review-label")
+    banned(">New line<", "review-label")
+    banned("> Draft <", "review-label")
+    allowed("We offer color options on the Flowerpot.")
+    allowed("This shade is a draft stopper for the window.")
+    allowed("A new line of furniture arrives with the next drop.")
+    allowed("Noguchi visited Gifu on a Thursday afternoon in 1951.")
+
+    # This week's homepage copy may name Thursday only when the rail is a Thursday.
+    thursday_title = "<title>Tack, tack! · This Thursday's drop: AKARI and NouNou</title>"
+    allowed(thursday_title, "index.html", drop_weekday="Thursday")
+    banned(thursday_title, "thursday-locked-drop", "index.html", drop_weekday="Monday")
+    banned(thursday_title, "thursday-locked-drop", "index.html", drop_weekday=None)
+    allowed("星期四上新：AKARI 與 NouNou", "zh/index.html", drop_weekday="Thursday")
+    banned("星期四上新：AKARI 與 NouNou", "thursday-locked-drop", "zh/index.html", drop_weekday="Monday")
+    allowed("本週四新貨：AKARI 與 NouNou", "data/zh-seo.json", where="zh/index.html", drop_weekday="Thursday")
+    banned("本週四新貨：AKARI 與 NouNou", "thursday-locked-drop", "data/zh-seo.json", where="zh/index.html", drop_weekday="Monday")
+    banned("本週四新貨：AKARI 與 NouNou", "thursday-locked-drop", "faq/index.html", drop_weekday="Thursday")
+    announce_week = '<div class="announce"><p><span class="l-en">This Thursday\'s drop: AKARI</span></p></div>'
+    banned(announce_week, "thursday-locked-drop", "index.html", drop_weekday="Thursday")
+    banned('neu: "This Thursday\'s drop"', "thursday-locked-drop", "assets/js/strings.js", drop_weekday="Thursday")
+    allowed('<p class="eyebrow" id="drop-date"><span class="l-en">This Thursday\'s drop</span></p>', "index.html", drop_weekday="Thursday")
+
+    assert homepage_drop_weekday({
+        "homepageDrop": ["a", "b"],
+        "products": [
+            {"slug": "a", "newFrom": "2026-12-03"},
+            {"slug": "b", "dropDate": "2026-12-03"},
+        ],
+    }) == "Thursday"
+    # newFrom wins, same as dropStart() in site.js. An older Thursday dropDate does not set the week.
+    assert homepage_drop_weekday({
+        "homepageDrop": ["a"],
+        "products": [{"slug": "a", "newFrom": "2026-11-30", "dropDate": "2026-09-24"}],
+    }) == "Monday"
+    assert homepage_drop_weekday({
+        "homepageDrop": ["a", "b"],
+        "products": [
+            {"slug": "a", "dropDate": "2026-12-03"},
+            {"slug": "b", "dropDate": "2026-11-30"},
+        ],
+    }) is None
 
 
 def main() -> int:
