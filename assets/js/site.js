@@ -321,9 +321,9 @@
       var tile = el.closest(".cat"), on = n >= (k === "storage" ? 1 : MIN_CAT); if (tile && tile.hidden === on) tile.hidden = !on;
     });
     var cs = $("#cat-section"); if (cs) { var anyCat = $$("[data-cat-count]").some(function (el) { return !el.closest(".cat").hidden; }); if (cs.hidden === anyCat) cs.hidden = !anyCat; }
-    var sg = $("#size-section"), sp = active.filter(function (p) { return sizeRow(p); })[0];   // AKARI size guide: shows by itself once the lamps are live
+    var sg = $("#size-section"), sp = active.filter(function (p) { return sizeRow(p); })[0];   // show the homepage guide once the lamps are live
     if (sg) {
-      if (sp) { setHTML($("#size-guide"), sizeRow(sp)); var sh = $("#size-guide-h"), stx = T().sizeTitle(sp.brand || ""); if (sh && sh.textContent !== stx) sh.textContent = stx; }
+      // #size-guide is authored on the homepage. sizeRow() is the PDP size block and would replace this row.
       if (sg.hidden === !!sp) sg.hidden = !sp;
     }
 
