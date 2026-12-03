@@ -460,8 +460,6 @@ body.has-sticky { padding-bottom: 76px; }
 @media (max-width: 820px) {
   #size-section .sg-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; align-items: end; }
 }
-#size-section .sg-item:not(:has(.sg-price))::after { content: ""; display: block; height: calc(.82rem * 1.6); }
-html[data-lang="zh"] #size-section .sg-item:not(:has(.sg-price))::after { height: calc(.82rem * 1.75); }
 .sg-item:hover, .sg-item:focus-visible { border-color: var(--line); background: var(--paper); }
 .sg-item[aria-current="page"] { border-color: var(--walnut); background: var(--paper); }
 .sg-shade { display: block; aspect-ratio: 1; border-radius: 50%; margin-bottom: 10px; background: radial-gradient(circle at 42% 38%, #fffaf0 0 38%, #f4e6c8 70%, #e8d3a8 100%); box-shadow: inset 0 0 0 1px rgba(75,46,33,.18), 0 10px 24px -14px rgba(228,160,60,.7); }
