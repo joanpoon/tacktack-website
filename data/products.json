@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-04",
  "homepageDrop": [
   "akari-40dl",
   "akari-45a",
@@ -105,6 +105,15 @@
   },
   "NouNou": {
    "slug": "nounou"
+  },
+  "ferm LIVING": {
+   "slug": "ferm-living"
+  },
+  "Miyoshi": {
+   "slug": "miyoshi"
+  },
+  "Vitra Design Museum": {
+   "slug": "vitra-design-museum"
   }
  },
  "products": [
@@ -6348,6 +6357,183 @@
     "zh": [
      "NouNou Blue Giant 地毯放在室內",
      "NouNou Blue Giant 地毯，奶油色背景"
+    ]
+   }
+  },
+  {
+   "slug": "ferm-living-pond-mirror-preorder",
+   "zhType": "掛牆鏡",
+   "featured": false,
+   "brand": "ferm LIVING",
+   "name": {
+    "en": "ferm LIVING Pond Mirror",
+    "zh": "ferm LIVING Pond 掛牆鏡"
+   },
+   "model": "Pond Mirror",
+   "description": {
+    "en": "An organic wavy-edged wall mirror from ferm LIVING, 63.5 × 110 × 1.5 cm. Brand new. Pre-order.",
+    "zh": "ferm LIVING 的不規則波浪形掛牆鏡，63.5 × 110 × 1.5 cm。全新。預購。"
+   },
+   "category": "decor",
+   "dimensions": {
+    "w": 63.5,
+    "d": 1.5,
+    "h": 110,
+    "unit": "cm"
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 3850,
+   "status": "pre-order",
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "fulfilment": "both",
+   "stockNote": {
+    "en": "Pre-order available.",
+    "zh": "接受預購。"
+   },
+   "photos": [
+    "/assets/products/ferm-living-pond-mirror-preorder/1.jpg",
+    "/assets/products/ferm-living-pond-mirror-preorder/2.jpg",
+    "/assets/products/ferm-living-pond-mirror-preorder/3.jpg",
+    "/assets/products/ferm-living-pond-mirror-preorder/4.jpg"
+   ],
+   "photoAlt": {
+    "en": "ferm LIVING Pond wall mirror with an organic wavy edge, hung on a pale wall",
+    "zh": "ferm LIVING Pond 掛牆鏡，不規則波浪邊緣，掛在淺色牆上"
+   },
+   "photoAlts": {
+    "en": [
+     "ferm LIVING Pond wall mirror with an organic wavy edge, hung on a pale wall",
+     "ferm LIVING Pond wall mirror with a wavy edge, hung beside a window above a white radiator",
+     "ferm LIVING Pond mirrors with wavy edges, grouped on a dark wood wall",
+     "ferm LIVING Pond wall mirror with a wavy edge, hung on a plaster wall"
+    ],
+    "zh": [
+     "ferm LIVING Pond 掛牆鏡，不規則波浪邊緣，掛在淺色牆上",
+     "ferm LIVING Pond 掛牆鏡，波浪邊緣，掛在窗邊白色暖氣片上方",
+     "一組 ferm LIVING Pond 掛牆鏡，波浪邊緣，掛在深色木牆上",
+     "ferm LIVING Pond 掛牆鏡，波浪邊緣，掛在灰泥牆上"
+    ]
+   }
+  },
+  {
+   "slug": "miyoshi-rug-white",
+   "zhType": "地毯",
+   "featured": false,
+   "brand": "Miyoshi",
+   "name": {
+    "en": "Miyoshi rug · White",
+    "zh": "Miyoshi 地毯 · 白色"
+   },
+   "colour": {
+    "en": "White",
+    "zh": "白色"
+   },
+   "description": {
+    "en": "A white Miyoshi rug, 80 × 40 cm. Brand new.",
+    "zh": "白色 Miyoshi 地毯，80 × 40 cm。全新。"
+   },
+   "category": "decor",
+   "dimensions": {
+    "w": 40,
+    "h": 80,
+    "unit": "cm"
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 880,
+   "status": "available",
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "fulfilment": "both",
+   "photos": [
+    "/assets/products/miyoshi-rug-white/1.jpg",
+    "/assets/products/miyoshi-rug-white/2.jpg"
+   ],
+   "photoAlt": {
+    "en": "A white Miyoshi rug with a black line drawing, seen from above, with the Tack, tack! wordmark",
+    "zh": "白色 Miyoshi 地毯，黑色線條圖案，由上往下拍，有 Tack, tack! 字樣"
+   },
+   "photoAlts": {
+    "en": [
+     "A white Miyoshi rug with a black line drawing, seen from above, with the Tack, tack! wordmark",
+     "A white Miyoshi rug with a black line drawing on a wood floor, with the Tack, tack! wordmark"
+    ],
+    "zh": [
+     "白色 Miyoshi 地毯，黑色線條圖案，由上往下拍，有 Tack, tack! 字樣",
+     "白色 Miyoshi 地毯，黑色線條圖案，鋪在木地板上，有 Tack, tack! 字樣"
+    ]
+   }
+  },
+  {
+   "slug": "vitra-the-chair-collection-poster",
+   "zhType": "海報",
+   "featured": false,
+   "brand": "Vitra Design Museum",
+   "name": {
+    "en": "Vitra Design Museum The Chair Collection poster",
+    "zh": "Vitra Design Museum The Chair Collection 海報"
+   },
+   "model": "The Chair Collection",
+   "material": {
+    "en": "250 g/m² matte coated paper",
+    "zh": "250 g/m² 霧面塗布紙"
+   },
+   "description": {
+    "en": "A Vitra Design Museum poster of The Chair Collection. 84 × 119 cm (A0), on 250 g/m² matte coated paper. Brand new. Rolled in a tube.",
+    "zh": "Vitra Design Museum 的 The Chair Collection 海報。84 × 119 cm（A0），250 g/m² 霧面塗布紙。全新。以紙筒捲裝。"
+   },
+   "category": "decor",
+   "dimensions": {
+    "w": 84,
+    "h": 119,
+    "unit": "cm"
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 598,
+   "status": "available",
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "fulfilment": "both",
+   "photos": [
+    "/assets/products/vitra-the-chair-collection-poster/1.jpg",
+    "/assets/products/vitra-the-chair-collection-poster/2.jpg",
+    "/assets/products/vitra-the-chair-collection-poster/3.jpg",
+    "/assets/products/vitra-the-chair-collection-poster/4.jpg"
+   ],
+   "photoAlt": {
+    "en": "Vitra Design Museum poster of The Chair Collection, a sheet of chair illustrations on white",
+    "zh": "Vitra Design Museum The Chair Collection 海報，白色紙上的椅子插圖"
+   },
+   "photoAlts": {
+    "en": [
+     "Vitra Design Museum poster of The Chair Collection, a sheet of chair illustrations on white",
+     "A close view of the Vitra Design Museum The Chair Collection poster, chairs from the 2000s and 2010s",
+     "A close view of the Vitra Design Museum The Chair Collection poster, chairs from the 1950s and 1960s",
+     "The Vitra Design Museum The Chair Collection poster hung above a bed"
+    ],
+    "zh": [
+     "Vitra Design Museum The Chair Collection 海報，白色紙上的椅子插圖",
+     "Vitra Design Museum The Chair Collection 海報近看，2000 年代及 2010 年代的椅子",
+     "Vitra Design Museum The Chair Collection 海報近看，1950 年代及 1960 年代的椅子",
+     "Vitra Design Museum The Chair Collection 海報掛在床上方"
     ]
    }
   }
