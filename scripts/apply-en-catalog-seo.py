@@ -35,6 +35,10 @@ PAGES = {
         "DULTON Double Face clocks, Hong Kong | Tack, tack!",
         None,
     ),
+    "brand/isamu-noguchi-akari/index.html": (
+        "Isamu Noguchi AKARI Lamps Hong Kong | Tack, tack!",
+        None,
+    ),
     "delivery/index.html": (
         None,
         "Showroom pickup by appointment or delivery across Hong Kong, quoted on WhatsApp before you pay. Small pieces by courier, large furniture by movers.",
