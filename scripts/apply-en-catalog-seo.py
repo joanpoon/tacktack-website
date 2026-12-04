@@ -29,7 +29,7 @@ PAGES = {
     ),
     "shop/index.html": (
         None,
-        "Shop designer lighting and decor in Hong Kong: Noguchi AKARI, DULTON Double Face clocks, &Tradition Flowerpot VP9, Heller Swell and Nara prints.",
+        "Shop designer lighting, seating, tables and objects in Hong Kong, including this week's AKARI and NouNou, plus &Tradition, HAY, DULTON and Heller. Prices are on each page. Enquire on WhatsApp.",
     ),
     "brand/dulton/index.html": (
         "DULTON Double Face clocks, Hong Kong | Tack, tack!",

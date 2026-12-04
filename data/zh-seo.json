@@ -3,8 +3,8 @@
   "products": {
     "akari-55d": {
       "zhType": "和紙吊燈",
-      "title": "野口勇 AKARI 55D 和紙吊燈 | Tack, tack!",
-      "description": "野口勇 AKARI 55D 和紙吊燈，全新，竹骨圓形燈罩，直徑 55 cm。只售燈罩。歡迎查詢。"
+      "title": "AKARI 55D 吊燈｜香港 | Tack, tack!",
+      "description": "野口勇 AKARI 55D 吊燈，香港。全新。HK$2,980。"
     },
     "akari-30a": {
       "zhType": "和紙吊燈",
@@ -13,8 +13,8 @@
     },
     "akari-45d": {
       "zhType": "和紙吊燈",
-      "title": "野口勇 AKARI 45D 和紙吊燈 | Tack, tack!",
-      "description": "野口勇 AKARI 45D 和紙吊燈，全新，竹骨圓形燈罩，直徑 45 cm。只售燈罩。歡迎查詢。"
+      "title": "AKARI 45D 吊燈｜香港 | Tack, tack!",
+      "description": "野口勇 AKARI 45D 吊燈，香港。全新，僅罩。HK$2,580。"
     },
     "akari-30a-sold": {
       "zhType": "和紙吊燈",
@@ -219,7 +219,7 @@
     },
     "zh/shop/index.html": {
       "title": "選購設計師燈飾及家品｜香港 | Tack, tack!",
-      "description": "香港選購設計燈飾及家品：野口勇 AKARI 和紙燈、&Tradition Flowerpot 便攜燈、DULTON 雙面鐘（灰色香港現貨，綠色及黑色可預購）、Heller Swell、HAY 矽膠製冰盒及奈良美智海報。"
+      "description": "香港選購設計師燈飾、座椅、桌及家品，包括本週 AKARI 與 NouNou，以及 &Tradition、HAY、DULTON 及 Heller。售價見各頁。歡迎 WhatsApp 查詢。"
     },
     "zh/sold/index.html": {
       "title": "已售出｜香港設計師燈飾及家品 | Tack, tack!",
@@ -234,24 +234,24 @@
       "description": "香港設計家品：奈良美智海報、Heller Swell 波浪掛牆收納及掛鈎、DULTON 雙面鐘、HAY 矽膠製冰盒。WhatsApp 查詢，小件可速遞。"
     },
     "zh/brand/isamu-noguchi-akari/index.html": {
-      "title": "野口勇 AKARI 和紙燈 香港｜30A、45D、55D | Tack, tack!",
-      "description": "香港選購正品野口勇 AKARI 和紙燈（紙燈、吊燈），岐阜人手製作。30A 已售出。45D 及 55D 為全新燈罩，歡迎查詢。附按比例尺寸比較。"
+      "title": "野口勇 AKARI 和紙燈 香港｜40DL、45A、1AT | Tack, tack!",
+      "description": "香港選購正品野口勇 AKARI 和紙燈（紙燈、吊燈），岐阜人手製作。30A 已售出。本週有 40DL、45A、45D、1AD、1AG、55D 及 1AT，售價見各頁。附按比例尺寸比較。"
     },
     "zh/brand/dulton/index.html": {
       "title": "DULTON 雙面鐘｜香港 | Tack, tack!",
       "description": "DULTON 雙面鐘（長方形掛牆鐘）：灰色是香港現貨，已售出的綠色已經找到新家。綠色和黑色都可以預購，全新。WhatsApp 查詢，Showroom 預約自取或全港送貨。"
     },
     "zh/brand/hay/index.html": {
-      "title": "HAY 矽膠製冰盒｜香港 | Tack, tack!",
-      "description": "香港 HAY 矽膠製冰盒：XXL 冰藍色 HK$138、Square XL 蜜桃色 HK$148，全部全新。官方零售價約 HK$228。兩件一併 HK$268。WhatsApp 查詢。"
+      "title": "香港 HAY｜邊桌、收納櫃及餐桌用品 | Tack, tack!",
+      "description": "Tack, tack! 有 HAY Bowler 邊桌、Facet 櫃、La Pittura 及 Barro 餐桌用品、Manolito 凳，以及矽膠製冰盒。歡迎 WhatsApp 查詢。"
     },
     "zh/brand/heller/index.html": {
       "title": "Heller Swell 香港｜波浪掛牆收納及迷你掛鈎 | Tack, tack!",
       "description": "香港選購 Anna Dawson 為 Heller 設計的 Swell 波浪掛牆收納及 Swell Mini 迷你掛鈎，掛外套、袋、鎖匙都得。WhatsApp 查詢，Showroom 預約自取或全港送貨。"
     },
     "zh/brand/andtradition/index.html": {
-      "title": "&Tradition 香港｜二手燈 · Flowerpot 燈 | Tack, tack!",
-      "description": "香港 &Tradition 二手 Flowerpot 燈按品相分級，良好 Swim Blue HK$1,180。另有 Journey SHY2 壁燈及 Mist AP15 吊燈。WhatsApp 購買。"
+      "title": "香港 &Tradition｜Lato、Rotate、Flowerpot 及座椅 | Tack, tack!",
+      "description": "Tack, tack! 有 &Tradition Lato LN8、Rotate SC73、Flowerpot VP9，以及 Betty TK1 和 In Between SK1。歡迎 WhatsApp 查詢。"
     },
     "zh/brand/yoshitomo-nara/index.html": {
       "title": "奈良美智海報｜香港 Green Eyes、Eye Patch | Tack, tack!",

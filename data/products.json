@@ -1664,6 +1664,7 @@
   {
    "slug": "akari-55d",
    "zhType": "和紙吊燈",
+   "sku": "TT-NOG-0016",
    "featured": false,
    "dropDate": "2026-09-24",
    "newFrom": "2026-11-30",
@@ -1857,6 +1858,7 @@
   {
    "slug": "akari-45d",
    "zhType": "和紙吊燈",
+   "sku": "TT-NOG-0011",
    "featured": false,
    "dropDate": "2026-09-24",
    "newFrom": "2026-11-30",
@@ -3701,8 +3703,8 @@
     "zh": "Café Mousse"
    },
    "description": {
-    "en": "The Limited Edition perpetual wall calendar in Café Mousse. Comes with a special metal plaque for this collection. Only 999 pieces in this Special Collection. Each piece is unique and numbered, with an anti-counterfeiting hologram. Brand new, with box.",
-    "zh": "Café Mousse 特別版掛牆萬年曆。附此系列專屬金屬銘牌。特別版限量999件，每件獨一無二，附獨立編號及防偽全息標籤。全新，連盒。"
+    "en": "The Limited Edition perpetual wall calendar in Café Mousse. Comes with a special metal plaque for this collection. Only 999 pieces in this Special Collection. Each piece is unique and numbered, with an anti-counterfeiting hologram. Brand new.",
+    "zh": "Café Mousse 特別版掛牆萬年曆。附此系列專屬金屬銘牌。特別版限量999件，每件獨一無二，附獨立編號及防偽全息標籤。全新。"
    },
    "details": {
     "en": [
@@ -3722,8 +3724,8 @@
    "condition": {
     "grade": "brand-new",
     "notes": {
-     "en": "Brand new, with box.",
-     "zh": "全新，連盒。"
+     "en": "Brand new.",
+     "zh": "全新。"
     }
    },
    "price": 1580,
@@ -3763,8 +3765,8 @@
     "zh": "白色"
    },
    "description": {
-    "en": "A perpetual wall calendar from Ring-a-Date. Each morning we move the ring to mark the day, and the calendar keeps going year after year. Brand new, with box.",
-    "zh": "Ring-a-Date 的掛牆萬年曆。每天早上移動日期環標記當天，一年又一年都可繼續使用。全新，連盒。"
+    "en": "A perpetual wall calendar from Ring-a-Date. Each morning we move the ring to mark the day, and the calendar keeps going year after year. Brand new.",
+    "zh": "Ring-a-Date 的掛牆萬年曆。每天早上移動日期環標記當天，一年又一年都可繼續使用。全新。"
    },
    "details": {
     "en": [
@@ -3780,8 +3782,8 @@
    "condition": {
     "grade": "brand-new",
     "notes": {
-     "en": "Brand new, with box.",
-     "zh": "全新，連盒。"
+     "en": "Brand new.",
+     "zh": "全新。"
     }
    },
    "price": 1380,
@@ -3824,8 +3826,8 @@
     "zh": "綠色"
    },
    "description": {
-    "en": "A perpetual wall calendar from Ring-a-Date. Each morning we move the ring to mark the day, and the calendar keeps going year after year. Brand new, with box.",
-    "zh": "Ring-a-Date 的掛牆萬年曆。每天早上移動日期環標記當天，一年又一年都可繼續使用。全新，連盒。"
+    "en": "A perpetual wall calendar from Ring-a-Date. Each morning we move the ring to mark the day, and the calendar keeps going year after year. Brand new.",
+    "zh": "Ring-a-Date 的掛牆萬年曆。每天早上移動日期環標記當天，一年又一年都可繼續使用。全新。"
    },
    "details": {
     "en": [
@@ -3841,8 +3843,8 @@
    "condition": {
     "grade": "brand-new",
     "notes": {
-     "en": "Brand new, with box.",
-     "zh": "全新，連盒。"
+     "en": "Brand new.",
+     "zh": "全新。"
     }
    },
    "price": 1380,
@@ -3888,8 +3890,8 @@
     "zh": "橙色"
    },
    "description": {
-    "en": "A perpetual wall calendar from Ring-a-Date. Each morning we move the ring to mark the day, and the calendar keeps going year after year. Brand new, with box.",
-    "zh": "Ring-a-Date 的掛牆萬年曆。每天早上移動日期環標記當天，一年又一年都可繼續使用。全新，連盒。"
+    "en": "A perpetual wall calendar from Ring-a-Date. Each morning we move the ring to mark the day, and the calendar keeps going year after year. Brand new.",
+    "zh": "Ring-a-Date 的掛牆萬年曆。每天早上移動日期環標記當天，一年又一年都可繼續使用。全新。"
    },
    "details": {
     "en": [
@@ -3905,8 +3907,8 @@
    "condition": {
     "grade": "brand-new",
     "notes": {
-     "en": "Brand new, with box.",
-     "zh": "全新，連盒。"
+     "en": "Brand new.",
+     "zh": "全新。"
     }
    },
    "price": 1380,
@@ -5753,6 +5755,7 @@
    "storyKey": "isamu-noguchi",
    "slug": "akari-45a",
    "zhType": "和紙吊燈",
+   "sku": "TT-NOG-0007",
    "name": {
     "en": "AKARI 45A Pendant",
     "zh": "AKARI 45A 吊燈"
@@ -5857,6 +5860,7 @@
    "storyKey": "isamu-noguchi",
    "slug": "akari-1ad",
    "zhType": "和紙燈",
+   "sku": "TT-NOG-0008",
    "name": {
     "en": "AKARI 1AD",
     "zh": "AKARI 1AD"
@@ -5954,6 +5958,7 @@
    "storyKey": "isamu-noguchi",
    "slug": "akari-1ag",
    "zhType": "和紙燈",
+   "sku": "TT-NOG-0010",
    "name": {
     "en": "AKARI 1AG",
     "zh": "AKARI 1AG"
@@ -6048,6 +6053,7 @@
    "storyKey": "isamu-noguchi",
    "slug": "akari-1at",
    "zhType": "和紙燈",
+   "sku": "TT-NOG-0005",
    "name": {
     "en": "AKARI 1AT · brand new, with box and original bulb",
     "zh": "AKARI 1AT · 全新，連盒，附原裝燈泡"
@@ -6145,6 +6151,7 @@
    "storyKey": "isamu-noguchi",
    "slug": "akari-1at-unused",
    "zhType": "和紙燈",
+   "sku": "TT-NOG-0015",
    "name": {
     "en": "AKARI 1AT · unused, with box, no original bulb",
     "zh": "AKARI 1AT · 未使用，連盒，不附原裝燈泡"
