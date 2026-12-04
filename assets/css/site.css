@@ -586,10 +586,14 @@ body[data-page="home"] .site-footer { border-top: 3px solid var(--blue); margin-
   .w-hero--betty img { object-position: 100% 50%; }
 }
 
-/* Working homepage hero: three AKARI table lamps on black.
-   The lamps sit left-of-centre, low in the frame, with 1AT on the left edge.
-   The word sits in the open black on the right, above the shades. */
-.w-hero--drop8 .w-hero-text {
+/* Working homepage hero. Desktop (601px and up) is the three-lamp studio shot,
+   title only, word in the open black on the right. Phone (600px and under) is
+   the live AKARI 40DL portrait, type on the left. One treatment is display:none
+   at a time, so the other is out of layout and the accessibility tree. */
+.w-hero--drop8 .w-hero-desk,
+.w-hero--drop8 .w-hero-phone { position: absolute; inset: 0; }
+.w-hero--drop8 .w-hero-phone > a { display: block; height: 100%; }
+.w-hero--drop8 .w-hero-desk .w-hero-text {
   top: 9%;
   left: auto;
   right: clamp(28px, 7vw, 96px);
@@ -602,14 +606,29 @@ body[data-page="home"] .site-footer { border-top: 3px solid var(--blue); margin-
   text-shadow: 0 1px 2px rgba(20, 16, 12, .45), 0 8px 22px rgba(20, 16, 12, .28);
   pointer-events: none;
 }
-.w-hero--drop8 .w-hero-title a,
-.w-hero--drop8 .w-hero-sub a { color: inherit; text-decoration: none; pointer-events: auto; }
+.w-hero--drop8 .w-hero-desk .w-hero-title a { color: inherit; text-decoration: none; pointer-events: auto; }
+.w-hero--drop8 .w-hero-phone .w-hero-text {
+  top: 14%;
+  left: clamp(24px, 5vw, 72px);
+  right: auto;
+  margin: -12px 0 0 -16px;
+  padding: 12px 16px 14px;
+  max-width: min(24em, calc(100% - 48px));
+  text-align: left;
+  background: none;
+  color: var(--blue);
+  text-shadow: 0 1px 2px rgba(20, 16, 12, .45), 0 8px 22px rgba(20, 16, 12, .28);
+  pointer-events: none;
+}
+.w-hero--drop8 .w-hero-phone .w-hero-sub a { pointer-events: auto; }
 @media (min-width: 601px) {
-  .w-hero--drop8 img { object-position: 50% 100%; }
-  .w-hero--drop8 .w-hero-title { font-size: clamp(2.6rem, 4.2vw, 4rem); }
-  .w-hero--drop8 .w-hero-text { left: auto; right: clamp(28px, 7vw, 96px); top: 9%; }
+  .w-hero--drop8 .w-hero-phone { display: none; }
+  .w-hero--drop8 .w-hero-desk img { object-position: 50% 100%; }
+  .w-hero--drop8 .w-hero-desk .w-hero-title { font-size: clamp(2.6rem, 4.2vw, 4rem); }
+  .w-hero--drop8 .w-hero-desk .w-hero-text { left: auto; right: clamp(28px, 7vw, 96px); top: 9%; }
 }
 @media (max-width: 600px) {
-  .w-hero--drop8 img { object-position: 16% 50%; }
-  .w-hero--drop8 .w-hero-text { top: 6%; left: auto; right: 20px; max-width: 52%; }
+  .w-hero--drop8 .w-hero-desk { display: none; }
+  .w-hero--drop8 .w-hero-phone img { object-position: 66% 48%; }
+  .w-hero--drop8 .w-hero-phone .w-hero-text { top: 6%; left: 24px; }
 }
