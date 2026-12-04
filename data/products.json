@@ -10,7 +10,10 @@
   "akari-1at",
   "akari-1at-unused",
   "nounou-potpot-blue",
-  "nounou-blue-giant-rug"
+  "nounou-blue-giant-rug",
+  "ferm-living-pond-mirror-preorder",
+  "miyoshi-rug-white",
+  "vitra-the-chair-collection-poster"
  ],
  "stories": {
   "isamu-noguchi": {
@@ -816,17 +819,20 @@
    "sizeGuide": false,
    "storyKey": "andtradition",
    "photos": [
-    "/assets/products/andtradition-flowerpot-vp9-matt-black/1.jpg"
+    "/assets/products/andtradition-flowerpot-vp9-matt-black/1.jpg",
+    "/assets/products/andtradition-flowerpot-vp9-matt-black/2.jpg"
    ],
    "photoAlt": {
-    "en": "&Tradition Flowerpot VP9 in Matt Black on a pale wooden shelf beside a book",
-    "zh": "&Tradition Flowerpot VP9（Matt Black）放在淺木層架上，旁邊是一本書"
+    "en": "&Tradition Flowerpot VP9 in Matt Black, official packshot on a white background",
+    "zh": "&Tradition Flowerpot VP9 Matt Black，白色背景的產品照"
    },
    "photoAlts": {
     "en": [
+     "&Tradition Flowerpot VP9 in Matt Black, official packshot on a white background",
      "&Tradition Flowerpot VP9 in Matt Black on a pale wooden shelf beside a book"
     ],
     "zh": [
+     "&Tradition Flowerpot VP9 Matt Black，白色背景的產品照",
      "&Tradition Flowerpot VP9（Matt Black）放在淺木層架上，旁邊是一本書"
     ]
    },
@@ -2914,6 +2920,59 @@
    "variantGroup": "flowerpot-vp9"
   },
   {
+   "slug": "andtradition-flowerpot-vp9-ivory",
+   "zhType": "便攜燈",
+   "featured": false,
+   "brand": "&Tradition",
+   "designer": "Verner Panton",
+   "name": {
+    "en": "Flowerpot VP9 · Ivory",
+    "zh": "Flowerpot VP9 · Ivory"
+   },
+   "model": "Flowerpot VP9",
+   "colour": {
+    "en": "Ivory",
+    "zh": "Ivory"
+   },
+   "description": {
+    "en": "Verner Panton designed the Flowerpot in 1968. The VP9 is the portable lamp, with a lacquered shade and base, a built-in LED and a touch dimmer. This Ivory one has found a new home. WhatsApp us for something similar.",
+    "zh": "Verner Panton 於 1968 年設計 Flowerpot。VP9 是便攜燈：漆面燈罩及底座，內置 LED，觸控調光。這盞 Ivory Flowerpot 燈已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。"
+   },
+   "category": "lighting",
+   "status": "sold",
+   "fulfilment": "both",
+   "hidePublicSku": true,
+   "photos": [
+    "/assets/products/andtradition-flowerpot-vp9-ivory/1.jpg"
+   ],
+   "photoAlt": {
+    "en": "&Tradition Flowerpot VP9 in Ivory on a dining table",
+    "zh": "&Tradition Flowerpot VP9 便攜燈（Ivory）放在餐桌上"
+   },
+   "photoAlts": {
+    "en": [
+     "&Tradition Flowerpot VP9 in Ivory on a dining table"
+    ],
+    "zh": [
+     "&Tradition Flowerpot VP9 便攜燈（Ivory）放在餐桌上"
+    ]
+   },
+   "material": {
+    "en": "Lacquered polycarbonate and steel",
+    "zh": "漆面聚碳酸酯及鋼"
+   },
+   "year": {
+    "en": "1968",
+    "zh": "1968 年"
+   },
+   "dimensions": {
+    "dia": 16,
+    "h": 29.5,
+    "unit": "cm"
+   },
+   "variantGroup": "flowerpot-vp9"
+  },
+  {
    "slug": "hay-ice-cube-tray-light-blue",
    "zhType": "矽膠製冰盒",
    "featured": false,
@@ -3242,6 +3301,65 @@
    "variantGroup": "heller-swell"
   },
   {
+   "slug": "heller-swell-black-sold",
+   "zhType": "波浪掛牆收納",
+   "featured": false,
+   "brand": "Heller",
+   "name": {
+    "en": "Swell Wall Catchall · Black",
+    "zh": "Swell 波浪掛牆收納 · 黑色"
+   },
+   "model": "Swell",
+   "colour": {
+    "en": "Black",
+    "zh": "黑色"
+   },
+   "description": {
+    "en": "Anna Dawson shaped Swell after the rhythm of ocean waves. This Black one has found a new home. WhatsApp us for something similar. Black is still open to pre-order.",
+    "zh": "Anna Dawson 以海浪的起伏設計 Swell。這件黑色已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。黑色仍可預購。"
+   },
+   "category": "decor",
+   "status": "sold",
+   "fulfilment": "both",
+   "photos": [
+    "/assets/products/heller-swell-black/1.jpg"
+   ],
+   "photoAlt": {
+    "en": "Heller Swell wall catchall in Black by Anna Dawson on a white background",
+    "zh": "黑色 Heller Swell 波浪掛牆收納，Anna Dawson 設計，白色背景"
+   },
+   "photoAlts": {
+    "en": [
+     "Heller Swell wall catchall in Black by Anna Dawson on a white background"
+    ],
+    "zh": [
+     "黑色 Heller Swell 波浪掛牆收納，Anna Dawson 設計，白色背景"
+    ]
+   },
+   "designer": "Anna Dawson",
+   "material": {
+    "en": "Recycled ABS plastic",
+    "zh": "再生 ABS 塑膠"
+   },
+   "origin": {
+    "en": "Made in USA",
+    "zh": "美國製造"
+   },
+   "year": {
+    "en": "2022 design, launched by Heller 2023",
+    "zh": "2022 年設計，Heller 於 2023 年推出"
+   },
+   "dimensions": {
+    "w": 73,
+    "d": 7.6,
+    "h": 35.6,
+    "unit": "cm",
+    "weightKg": 2.3
+   },
+   "variantGroup": "heller-swell",
+   "hidePublicSku": true
+  },
+  {
    "slug": "dulton-double-face-clock-grey-sold",
    "zhType": "雙面鐘",
    "featured": false,
@@ -3295,6 +3413,61 @@
     "unit": "cm",
     "weightKg": 2
    }
+  },
+  {
+   "slug": "dulton-double-face-clock-black-sold",
+   "zhType": "雙面鐘",
+   "featured": false,
+   "brand": "DULTON",
+   "name": {
+    "en": "Double Face Clock, Rectangle · Black",
+    "zh": "雙面掛鐘（長方形）· 黑色"
+   },
+   "model": "Double Face Clock Rectangle",
+   "colour": {
+    "en": "Black",
+    "zh": "黑色"
+   },
+   "description": {
+    "en": "A station-style two-sided clock in black, redrawn by DULTON as a long, low rectangle for the home. This one has found a new home. WhatsApp us for something similar. The black clock is still open to pre-order.",
+    "zh": "DULTON 雙面掛鐘（長方形）· 黑色，車站風格、矮身長方形，適合家居。這隻已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。黑色那隻仍可預購。"
+   },
+   "category": "decor",
+   "status": "sold",
+   "fulfilment": "both",
+   "photos": [
+    "/assets/products/dulton-double-face-clock-black-preorder/1.png",
+    "/assets/products/dulton-double-face-clock-black-preorder/2.png",
+    "/assets/products/dulton-double-face-clock-black-preorder/3.png"
+   ],
+   "photoAlt": {
+    "en": "The black DULTON Double Face Clock on a white background, seen at an angle, with a cream dial and the side case",
+    "zh": "DULTON 黑色雙面掛鐘置於白底，側面可見米白鐘面及側盒"
+   },
+   "photoAlts": {
+    "en": [
+     "The black DULTON Double Face Clock on a white background, seen at an angle, with a cream dial and the side case",
+     "The black DULTON Double Face Clock mounted beside a wood panel on a patterned plaster wall",
+     "The black DULTON Double Face Clock on a pale wall above pink shelves, with a framed print to the right"
+    ],
+    "zh": [
+     "DULTON 黑色雙面掛鐘置於白底，側面可見米白鐘面及側盒",
+     "DULTON 黑色雙面掛鐘裝在圖案灰泥牆旁，右邊是木飾面",
+     "DULTON 黑色雙面掛鐘掛在淺色牆上，下方是粉紅色層架，旁邊有一幅框畫"
+    ]
+   },
+   "material": {
+    "en": "ABS resin body and frame, glass cover",
+    "zh": "ABS 樹脂機身及外框、玻璃面"
+   },
+   "dimensions": {
+    "w": 44.2,
+    "d": 9.8,
+    "h": 18.7,
+    "unit": "cm",
+    "weightKg": 2
+   },
+   "hidePublicSku": true
   },
   {
    "slug": "akari-55d-sold",
@@ -6420,7 +6593,8 @@
      "一組 ferm LIVING Pond 掛牆鏡，波浪邊緣，掛在深色木牆上",
      "ferm LIVING Pond 掛牆鏡，波浪邊緣，掛在灰泥牆上"
     ]
-   }
+   },
+   "newFrom": "2026-11-30"
   },
   {
    "slug": "miyoshi-rug-white",
@@ -6474,7 +6648,8 @@
      "白色 Miyoshi 地毯，黑色線條圖案，由上往下拍，有 Tack, tack! 字樣",
      "白色 Miyoshi 地毯，黑色線條圖案，鋪在木地板上，有 Tack, tack! 字樣"
     ]
-   }
+   },
+   "newFrom": "2026-11-30"
   },
   {
    "slug": "vitra-the-chair-collection-poster",
@@ -6535,7 +6710,8 @@
      "Vitra Design Museum The Chair Collection 海報近看，1950 年代及 1960 年代的椅子",
      "Vitra Design Museum The Chair Collection 海報掛在床上方"
     ]
-   }
+   },
+   "newFrom": "2026-11-30"
   }
  ]
 }
