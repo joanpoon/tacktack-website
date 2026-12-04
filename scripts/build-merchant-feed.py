@@ -55,6 +55,7 @@ SIMPLIFIED = set(
 CATEGORY_BY_TYPE = {
     "便攜燈": "4636",
     "和紙吊燈": "2524",
+    "和紙燈": "4636",
     "吊燈": "2524",
     "鐘形吊燈": "2524",
     "壁燈": "6073",
@@ -81,6 +82,8 @@ CATEGORY_BY_TYPE = {
     "橢圓餐盤": "3802",
     "托盤": "4009",
     "花瓶": "602",
+    "家品": "3875",
+    "地毯": "598",
 }
 
 PUBLIC_DATE_KEYS = (
@@ -304,16 +307,25 @@ def feed_record(product: dict, lang: str) -> tuple[dict | None, str | None, str 
     sku = (product.get("sku") or "").strip()
     status = normalize_status(product.get("status"))
     label = sku or slug
-    # Inquire listings have no public price. Keep them out even when status is
-    # "inquire" rather than pre-order or available.
+    # Inquire listings with no public price stay out. A priced inquire listing
+    # whose public stock line is "Available now" is in stock on the page, so
+    # the feed says in_stock. The catalog status is left as inquire.
     if product.get("inquire"):
-        return None, f"{slug or label}: inquire, no public price", None
+        note = localized(product.get("stockNote"), "en")
+        if not (format_price(product.get("price")) and note == "Available now"):
+            return None, f"{slug or label}: inquire, no public price", None
+        status = "in_stock"
     if status not in {"in_stock", "preorder"}:
         if status == "other":
             return None, f"{label}: status {product.get('status')!r} is not purchasable", None
         return None, f"{label}: {STATUS_REASON[status]}", None
     if not sku:
-        kind = "Pre-order" if status == "preorder" else "Available"
+        if product.get("inquire"):
+            kind = "Inquire"
+        elif status == "preorder":
+            kind = "Pre-order"
+        else:
+            kind = "Available"
         return None, f"{slug}: {kind}, no SKU", None
 
     title = clean_public_copy(localized(product.get("name"), lang))
@@ -763,6 +775,22 @@ def self_test() -> None:
         {**sample, "status": "inquire", "inquire": True, "sku": "", "price": 2580}, "en"
     )
     assert priced_inquire is None and "no public price" in (priced_reason or "")
+    live_inquire, live_reason, _note = feed_record(
+        {
+            **sample,
+            "status": "inquire",
+            "inquire": True,
+            "sku": "TT-TEST-0009",
+            "price": 2280,
+            "stockNote": {"en": "Available now", "zh": "現貨供應"},
+            "zhType": "和紙燈",
+        },
+        "en",
+    )
+    assert live_reason is None and live_inquire is not None
+    assert live_inquire["availability"] == "in_stock"
+    assert live_inquire["google_product_category"] == "4636"
+    assert "availability_date" not in live_inquire
 
 
 def main() -> None:
