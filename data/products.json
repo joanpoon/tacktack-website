@@ -124,6 +124,7 @@
    "slug": "rental-friendly-wall-hook",
    "zhType": "掛鈎",
    "sku": "TT-FUK-0001",
+   "hidePublicSku": true,
    "featured": false,
    "dropDate": "2026-10-18",
    "name": {
@@ -139,8 +140,8 @@
     "zh": "日本製造"
    },
    "description": {
-    "en": "Set of 2, silver / white, brand new. Made in Japan. A rental-friendly wall hook for gypsum board, for a DULTON clock, a picture, a Heller Swell (including Mini), or a Nara print in the solid wood picture frame. Holds up to 7 kg each.",
-    "zh": "兩件裝，銀色／白色，全新。日本製。租屋友善的石膏板掛牆掛鈎，可配 DULTON 時鐘、畫、Heller Swell（包括 Mini），或配實木相框的奈良美智海報。單個最多承重 7 kg。"
+    "en": "Set of 2, silver / white, brand new. Made in Japan. A rental-friendly wall hook for gypsum board, for a DULTON clock, a picture, a Heller Swell (including Mini), or a Nara print in the solid wood picture frame. Holds up to 7 kg each. This piece has found a new home. WhatsApp us for something similar.",
+    "zh": "兩件裝，銀色／白色，全新。日本製。租屋友善的石膏板掛牆掛鈎，可配 DULTON 時鐘、畫、Heller Swell（包括 Mini），或配實木相框的奈良美智海報。單個最多承重 7 kg。這件已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。"
    },
    "details": {
     "en": [
@@ -171,7 +172,7 @@
     }
    },
    "price": 45,
-   "status": "pre-order",
+   "status": "sold",
    "fulfilment": "both",
    "photos": [
     "/assets/products/rental-friendly-wall-hook/1.png"
@@ -194,11 +195,7 @@
     "yoshitomo-nara-green-eyes",
     "yoshitomo-nara-eye-patch",
     "solid-wood-picture-frame-for-nara-prints"
-   ],
-   "stockNote": {
-    "en": "Coming soon · pre-order available.",
-    "zh": "即將到貨 · 接受預購。"
-   }
+   ]
   },
   {
    "slug": "solid-wood-picture-frame-for-nara-prints",
