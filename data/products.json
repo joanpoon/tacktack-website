@@ -3734,7 +3734,7 @@
   {
    "featured": false,
    "dropDate": "2026-11-12",
-   "status": "available",
+   "status": "sold",
    "fulfilment": "both",
    "sizeGuide": false,
    "slug": "andtradition-in-between-sk1",
@@ -3757,8 +3757,8 @@
     "zh": "油裝橡木"
    },
    "description": {
-    "en": "&Tradition In Between SK1 chair in oiled oak, designed by Sami Kallio. Never used at home, shown in a showroom or shop.",
-    "zh": "&Tradition In Between SK1 餐椅，油裝橡木，由 Sami Kallio 設計。未曾家用，曾於陳列室或店舖展示。"
+    "en": "&Tradition In Between SK1 chair in oiled oak, designed by Sami Kallio. Never used at home, shown in a showroom or shop. This piece has found a new home. WhatsApp us for something similar.",
+    "zh": "&Tradition In Between SK1 餐椅，油裝橡木，由 Sami Kallio 設計。未曾家用，曾於陳列室或店舖展示。這件已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。"
    },
    "details": {
     "en": [
@@ -5736,7 +5736,7 @@
   {
    "featured": false,
    "dropDate": "2026-11-19",
-   "status": "available",
+   "status": "sold",
    "fulfilment": "both",
    "sizeGuide": false,
    "hidePublicSku": true,
@@ -5750,22 +5750,22 @@
    },
    "model": "Bottoms Up Vase L",
    "description": {
-    "en": "A navy glass vase by Ingrid Aspen, size L. The foot is a small rounded bulb. Brand new without packaging.",
-    "zh": "Ingrid Aspen 設計的海軍藍玻璃花瓶，L 碼。底部是一個圓玻璃球。全新，沒有包裝。"
+    "en": "A navy glass vase by Ingrid Aspen, size L. The foot is a small rounded bulb. Brand new. This piece has found a new home. WhatsApp us for something similar.",
+    "zh": "Ingrid Aspen 設計的海軍藍玻璃花瓶，L 碼。底部是一個圓玻璃球。全新。這件已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。"
    },
    "details": {
     "en": [
      "Navy",
      "Size L, Ø12 × H 29.5 cm",
      "Coloured glass",
-     "Brand new without packaging",
+     "Brand new",
      "Designed by Ingrid Aspen"
     ],
     "zh": [
      "海軍藍",
      "L 碼，Ø12 × 高 29.5 cm",
      "色玻璃",
-     "全新，沒有包裝",
+     "全新",
      "Ingrid Aspen 設計"
     ]
    },
@@ -5773,8 +5773,8 @@
    "condition": {
     "grade": "brand-new",
     "notes": {
-     "en": "Brand new without packaging.",
-     "zh": "全新，沒有包裝。"
+     "en": "Brand new.",
+     "zh": "全新。"
     }
    },
    "price": 580,
