@@ -6712,8 +6712,8 @@
     "zh": "漆面組件"
    },
    "description": {
-    "en": "Mia Hamborg designed the Shuffle MH1 side table for &Tradition. This one is the Array colourway. It is brand new, and it is not a complete set: the natural wood-lacquer cone is missing. The other Array pieces are here, including the wooden rod on the top piece. A complete Shuffle MH1 measures Ø45 × H 69 cm. Without that cone, this stack is shorter. The price is HK$2,610, half the new retail price of HK$5,220.",
-    "zh": "Mia Hamborg 為 &Tradition 設計的 Shuffle MH1 邊桌，Array 配色。全新，但不是完整一套：缺少原木漆面圓錐。其餘 Array 組件都在，頂部的木棒也在。完整的 Shuffle MH1 是 Ø45 × 高 69 cm。少了圓錐，這件疊起來會較矮。售價 HK$2,610，是全新參考價 HK$5,220 的一半。"
+    "en": "Mia Hamborg designed the Shuffle MH1 side table for &Tradition. This one is the Array colourway. It is brand new, and it is not a complete set: the natural wood-lacquer cone is missing. The other Array pieces are here, including the wooden rod on the top piece. A complete Shuffle MH1 measures Ø45 × H 69 cm. The price is HK$2,610, half the new retail price of HK$5,220.",
+    "zh": "Mia Hamborg 為 &Tradition 設計的 Shuffle MH1 邊桌，Array 配色。全新，但不是完整一套：缺少原木漆面圓錐。其餘 Array 組件都在，頂部的木棒也在。完整的 Shuffle MH1 是 Ø45 × 高 69 cm。售價 HK$2,610，是全新參考價 HK$5,220 的一半。"
    },
    "details": {
     "en": [
@@ -6772,8 +6772,8 @@
     "dia": 45,
     "unit": "cm",
     "display": {
-     "en": "Ø45 cm. A complete Shuffle MH1 is H 69 cm. This stack is shorter without the cone.",
-     "zh": "Ø45 cm。完整 Shuffle MH1 高 69 cm。少了圓錐，這件較矮。"
+     "en": "Ø45 cm. A complete Shuffle MH1 is H 69 cm.",
+     "zh": "Ø45 cm。完整 Shuffle MH1 高 69 cm。"
     }
    }
   },
@@ -7024,8 +7024,8 @@
     "zh": "編織繩"
    },
    "description": {
-    "en": "A braided HAY Dogs leash in blue and off-white, by Holly Golightly. Brand new. The photo is a cutout on white, so the colours are easy to see.",
-    "zh": "HAY Dogs 編織牽繩，藍／米白，Holly Golightly 設計。全新。相片是白底去背，方便看清顏色。"
+    "en": "A braided HAY Dogs leash in blue and off-white, by Holly Golightly. Brand new.",
+    "zh": "HAY Dogs 編織牽繩，藍／米白，Holly Golightly 設計。全新。"
    },
    "details": {
     "en": [
@@ -7050,18 +7050,21 @@
    "variantOrder": 2,
    "photoFit": "contain",
    "photos": [
-    "/assets/products/hay-dogs-leash-blue-off-white/1.jpg"
+    "/assets/products/hay-dogs-leash-blue-off-white/1.jpg",
+    "/assets/products/hay-dogs-leash-blue-off-white/2.jpg"
    ],
    "photoAlt": {
-    "en": "Braided HAY Dogs leash in blue and off-white, with a black clip, cutout on white",
-    "zh": "藍／米白編織 HAY Dogs 牽繩，黑色扣，白底去背"
+    "en": "A blue and off-white braided HAY Dogs leash on a dachshund",
+    "zh": "臘腸犬身上的藍／米白編織 HAY Dogs 牽繩"
    },
    "photoAlts": {
     "en": [
-     "Braided HAY Dogs leash in blue and off-white, with a black clip, cutout on white"
+     "A blue and off-white braided HAY Dogs leash on a dachshund",
+     "The blue and off-white braided leash laid flat, so the colours are clear"
     ],
     "zh": [
-     "藍／米白編織 HAY Dogs 牽繩，黑色扣，白底去背"
+     "臘腸犬身上的藍／米白編織 HAY Dogs 牽繩",
+     "藍／米白編織牽繩平放，方便看清顏色"
     ]
    }
   },
@@ -7216,19 +7219,21 @@
     "zh": "薄荷綠"
    },
    "description": {
-    "en": "A HAY Duo throw in mint, with a darker green stripe and a fringe. W 130 × L 180 cm. Brand new.",
-    "zh": "HAY Duo 毯子，薄荷綠，夾深綠色間條，有流蘇。闊 130 × 長 180 cm。全新。"
+    "en": "A HAY Duo throw in mint, with a darker green stripe and a fringe. 100% wool. W 130 × L 180 cm. Brand new.",
+    "zh": "HAY Duo 毯子，薄荷綠，夾深綠色間條，有流蘇。100% 羊毛。闊 130 × 長 180 cm。全新。"
    },
    "details": {
     "en": [
      "Mint, with a darker green stripe",
      "Fringe along the edge",
+     "100% wool",
      "W 130 × L 180 cm",
      "Brand new"
     ],
     "zh": [
      "薄荷綠，夾深綠色間條",
      "邊緣有流蘇",
+     "100% 羊毛",
      "闊 130 × 長 180 cm",
      "全新"
     ]
@@ -7239,7 +7244,8 @@
    },
    "price": 1098,
    "photos": [
-    "/assets/products/hay-duo-throw-mint/1.jpg"
+    "/assets/products/hay-duo-throw-mint/1.jpg",
+    "/assets/products/hay-duo-throw-mint/2.jpg"
    ],
    "photoAlt": {
     "en": "Folded mint HAY Duo throw with a darker green stripe and a fringe",
@@ -7247,10 +7253,12 @@
    },
    "photoAlts": {
     "en": [
-     "Folded mint HAY Duo throw with a darker green stripe and a fringe"
+     "Folded mint HAY Duo throw with a darker green stripe and a fringe",
+     "The mint HAY Duo throw draped on a sofa"
     ],
     "zh": [
-     "摺起的薄荷綠 HAY Duo 毯子，深綠色間條，有流蘇"
+     "摺起的薄荷綠 HAY Duo 毯子，深綠色間條，有流蘇",
+     "薄荷綠 HAY Duo 毯子搭在沙發上"
     ]
    },
    "dimensions": {
@@ -7259,6 +7267,10 @@
      "en": "W 130 × L 180 cm",
      "zh": "闊 130 × 長 180 cm"
     }
+   },
+   "material": {
+    "en": "100% wool",
+    "zh": "100% 羊毛"
    }
   },
   {
@@ -7311,16 +7323,16 @@
     "/assets/products/hay-outdoor-cushion-m-black-beige/2.jpg"
    ],
    "photoAlt": {
-    "en": "Black HAY outdoor cushion with a beige stripe, on white",
-    "zh": "黑色 HAY 戶外坐墊，米色幼間條，白底"
+    "en": "Black HAY outdoor cushion with a beige stripe",
+    "zh": "黑色 HAY 戶外坐墊，米色幼間條"
    },
    "photoAlts": {
     "en": [
-     "Black HAY outdoor cushion with a beige stripe, on white",
+     "Black HAY outdoor cushion with a beige stripe",
      "The same black cushion with a beige stripe, on a sofa, with the HAY tag"
     ],
     "zh": [
-     "黑色 HAY 戶外坐墊，米色幼間條，白底",
+     "黑色 HAY 戶外坐墊，米色幼間條",
      "同一件黑底米色間條坐墊，放在沙發上，可見 HAY 吊牌"
     ]
    }

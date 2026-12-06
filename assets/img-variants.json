@@ -2233,11 +2233,11 @@
   "jpg": "/assets/products/hay-dogs-leash-purple-green/r/1-400.jpg 400w, /assets/products/hay-dogs-leash-purple-green/r/1-800.jpg 800w, /assets/products/hay-dogs-leash-purple-green/r/1-1200.jpg 1200w, /assets/products/hay-dogs-leash-purple-green/1.jpg 1280w"
  },
  "/assets/products/hay-dogs-leash-blue-off-white/1.jpg": {
-  "w": 788,
-  "h": 360,
-  "avif": "/assets/products/hay-dogs-leash-blue-off-white/r/1-400.avif 400w, /assets/products/hay-dogs-leash-blue-off-white/r/1-788.avif 788w",
-  "webp": "/assets/products/hay-dogs-leash-blue-off-white/r/1-400.webp 400w, /assets/products/hay-dogs-leash-blue-off-white/r/1-788.webp 788w",
-  "jpg": "/assets/products/hay-dogs-leash-blue-off-white/r/1-400.jpg 400w, /assets/products/hay-dogs-leash-blue-off-white/1.jpg 788w"
+  "w": 666,
+  "h": 1000,
+  "avif": "/assets/products/hay-dogs-leash-blue-off-white/r/1-400.avif 400w, /assets/products/hay-dogs-leash-blue-off-white/r/1-666.avif 666w",
+  "webp": "/assets/products/hay-dogs-leash-blue-off-white/r/1-400.webp 400w, /assets/products/hay-dogs-leash-blue-off-white/r/1-666.webp 666w",
+  "jpg": "/assets/products/hay-dogs-leash-blue-off-white/r/1-400.jpg 400w, /assets/products/hay-dogs-leash-blue-off-white/1.jpg 666w"
  },
  "/assets/products/hay-tin-container-large-blue-white-check/1.jpg": {
   "w": 1200,
@@ -2261,11 +2261,11 @@
   "jpg": "/assets/products/hay-duo-throw-mint/r/1-400.jpg 400w, /assets/products/hay-duo-throw-mint/r/1-800.jpg 800w, /assets/products/hay-duo-throw-mint/r/1-1200.jpg 1200w, /assets/products/hay-duo-throw-mint/r/1-1600.jpg 1600w, /assets/products/hay-duo-throw-mint/1.jpg 2000w"
  },
  "/assets/products/hay-outdoor-cushion-m-black-beige/1.jpg": {
-  "w": 2000,
-  "h": 1394,
-  "avif": "/assets/products/hay-outdoor-cushion-m-black-beige/r/1-400.avif 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-800.avif 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1200.avif 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1600.avif 1600w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-2000.avif 2000w",
-  "webp": "/assets/products/hay-outdoor-cushion-m-black-beige/r/1-400.webp 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-800.webp 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1200.webp 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1600.webp 1600w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-2000.webp 2000w",
-  "jpg": "/assets/products/hay-outdoor-cushion-m-black-beige/r/1-400.jpg 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-800.jpg 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1200.jpg 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1600.jpg 1600w, /assets/products/hay-outdoor-cushion-m-black-beige/1.jpg 2000w"
+  "w": 1216,
+  "h": 1216,
+  "avif": "/assets/products/hay-outdoor-cushion-m-black-beige/r/1-400.avif 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-800.avif 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1200.avif 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1216.avif 1216w",
+  "webp": "/assets/products/hay-outdoor-cushion-m-black-beige/r/1-400.webp 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-800.webp 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1200.webp 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1216.webp 1216w",
+  "jpg": "/assets/products/hay-outdoor-cushion-m-black-beige/r/1-400.jpg 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-800.jpg 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1200.jpg 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/1.jpg 1216w"
  },
  "/assets/products/hay-outdoor-cushion-m-black-beige/2.jpg": {
   "w": 1500,
@@ -2280,5 +2280,19 @@
   "avif": "/assets/products/hay-pouf-set-sable/r/1-400.avif 400w, /assets/products/hay-pouf-set-sable/r/1-800.avif 800w, /assets/products/hay-pouf-set-sable/r/1-1200.avif 1200w",
   "webp": "/assets/products/hay-pouf-set-sable/r/1-400.webp 400w, /assets/products/hay-pouf-set-sable/r/1-800.webp 800w, /assets/products/hay-pouf-set-sable/r/1-1200.webp 1200w",
   "jpg": "/assets/products/hay-pouf-set-sable/r/1-400.jpg 400w, /assets/products/hay-pouf-set-sable/r/1-800.jpg 800w, /assets/products/hay-pouf-set-sable/1.jpg 1200w"
+ },
+ "/assets/products/hay-dogs-leash-blue-off-white/2.jpg": {
+  "w": 788,
+  "h": 360,
+  "avif": "/assets/products/hay-dogs-leash-blue-off-white/r/2-400.avif 400w, /assets/products/hay-dogs-leash-blue-off-white/r/2-788.avif 788w",
+  "webp": "/assets/products/hay-dogs-leash-blue-off-white/r/2-400.webp 400w, /assets/products/hay-dogs-leash-blue-off-white/r/2-788.webp 788w",
+  "jpg": "/assets/products/hay-dogs-leash-blue-off-white/r/2-400.jpg 400w, /assets/products/hay-dogs-leash-blue-off-white/2.jpg 788w"
+ },
+ "/assets/products/hay-duo-throw-mint/2.jpg": {
+  "w": 1500,
+  "h": 2000,
+  "avif": "/assets/products/hay-duo-throw-mint/r/2-400.avif 400w, /assets/products/hay-duo-throw-mint/r/2-800.avif 800w, /assets/products/hay-duo-throw-mint/r/2-1200.avif 1200w, /assets/products/hay-duo-throw-mint/r/2-1500.avif 1500w",
+  "webp": "/assets/products/hay-duo-throw-mint/r/2-400.webp 400w, /assets/products/hay-duo-throw-mint/r/2-800.webp 800w, /assets/products/hay-duo-throw-mint/r/2-1200.webp 1200w, /assets/products/hay-duo-throw-mint/r/2-1500.webp 1500w",
+  "jpg": "/assets/products/hay-duo-throw-mint/r/2-400.jpg 400w, /assets/products/hay-duo-throw-mint/r/2-800.jpg 800w, /assets/products/hay-duo-throw-mint/r/2-1200.jpg 1200w, /assets/products/hay-duo-throw-mint/2.jpg 1500w"
  }
 }
