@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "homepageDrop": [
   "akari-40dl",
   "akari-45a",
@@ -6685,6 +6685,717 @@
     ]
    },
    "newFrom": "2026-11-30"
+  },
+  {
+   "slug": "andtradition-shuffle-mh1-array",
+   "zhType": "邊桌",
+   "sku": "TT-ANT-0006",
+   "hidePublicSku": true,
+   "featured": false,
+   "dropDate": "2026-12-06",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "brand": "&Tradition",
+   "designer": "Mia Hamborg",
+   "name": {
+    "en": "&Tradition Shuffle Side Table MH1 · Array",
+    "zh": "&Tradition Shuffle 邊桌 MH1 · Array"
+   },
+   "model": "Shuffle MH1",
+   "colour": {
+    "en": "Array",
+    "zh": "Array"
+   },
+   "material": {
+    "en": "Lacquered pieces",
+    "zh": "漆面組件"
+   },
+   "description": {
+    "en": "Mia Hamborg designed the Shuffle MH1 side table for &Tradition. This one is the Array colourway. It is brand new, and it is not a complete set: the natural wood-lacquer cone is missing. The other Array pieces are here, including the wooden rod on the top piece. A complete Shuffle MH1 measures Ø45 × H 69 cm. Without that cone, this stack is shorter. The price is HK$2,610, half the new retail price of HK$5,220.",
+    "zh": "Mia Hamborg 為 &Tradition 設計的 Shuffle MH1 邊桌，Array 配色。全新，但不是完整一套：缺少原木漆面圓錐。其餘 Array 組件都在，頂部的木棒也在。完整的 Shuffle MH1 是 Ø45 × 高 69 cm。少了圓錐，這件疊起來會較矮。售價 HK$2,610，是全新參考價 HK$5,220 的一半。"
+   },
+   "details": {
+    "en": [
+     "Array colourway",
+     "The natural wood-lacquer cone is missing",
+     "The other Array pieces are included, including the wooden rod on top",
+     "A complete Shuffle MH1 is Ø45 × H 69 cm",
+     "Designed by Mia Hamborg",
+     "Brand new"
+    ],
+    "zh": [
+     "Array 配色",
+     "缺少原木漆面圓錐",
+     "其餘 Array 組件都在，包括頂部的木棒",
+     "完整的 Shuffle MH1 是 Ø45 × 高 69 cm",
+     "Mia Hamborg 設計",
+     "全新"
+    ]
+   },
+   "category": "tables",
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new and unused. The natural wood-lacquer cone is missing. Every other Array piece is here.",
+     "zh": "全新、未使用。缺少原木漆面圓錐。其餘 Array 組件都在。"
+    }
+   },
+   "price": 2610,
+   "retailPrice": 5220,
+   "photoFit": "contain",
+   "photos": [
+    "/assets/products/andtradition-shuffle-mh1-array/1.jpg",
+    "/assets/products/andtradition-shuffle-mh1-array/2.jpg",
+    "/assets/products/andtradition-shuffle-mh1-array/3.jpg",
+    "/assets/products/andtradition-shuffle-mh1-array/4.jpg"
+   ],
+   "photoAlt": {
+    "en": "Shuffle MH1 side table in Array, lilac base with red, orange and navy pieces and a cream top, in a room",
+    "zh": "Array 配色的 Shuffle MH1 邊桌，淺紫底座，紅色、橙色及海軍藍組件，奶油色桌面，放在室內"
+   },
+   "photoAlts": {
+    "en": [
+     "Shuffle MH1 side table in Array, lilac base with red, orange and navy pieces and a cream top, in a room",
+     "A closer view of the same Shuffle MH1, with no wooden cone in the stem",
+     "The same Shuffle MH1 on a plain background",
+     "Shuffle parts with the natural wood cone crossed out. That cone is the piece missing from this set"
+    ],
+    "zh": [
+     "Array 配色的 Shuffle MH1 邊桌，淺紫底座，紅色、橙色及海軍藍組件，奶油色桌面，放在室內",
+     "同一張 Shuffle MH1 的近看，柱身沒有木圓錐",
+     "同一張 Shuffle MH1，素色背景",
+     "Shuffle 組件，原木圓錐被劃掉。這件圓錐就是這套缺少的部分"
+    ]
+   },
+   "dimensions": {
+    "dia": 45,
+    "unit": "cm",
+    "display": {
+     "en": "Ø45 cm. A complete Shuffle MH1 is H 69 cm. This stack is shorter without the cone.",
+     "zh": "Ø45 cm。完整 Shuffle MH1 高 69 cm。少了圓錐，這件較矮。"
+    }
+   }
+  },
+  {
+   "slug": "hay-dogs-bowl-small",
+   "zhType": "碗",
+   "sku": "TT-HAY-0043",
+   "hidePublicSku": true,
+   "featured": false,
+   "dropDate": "2026-12-06",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "brand": "HAY",
+   "designer": "Holly Golightly",
+   "name": {
+    "en": "HAY Dogs Bowl, small",
+    "zh": "HAY Dogs 碗 · 小號"
+   },
+   "model": "Dogs Bowl",
+   "colour": {
+    "en": "Small · Dark blue / red",
+    "zh": "小號 · 深藍／紅"
+   },
+   "material": {
+    "en": "Enamel",
+    "zh": "搪瓷"
+   },
+   "description": {
+    "en": "A small HAY Dogs bowl by Holly Golightly. Dark blue outside, red inner bottom. Ø15.5 × H 7 cm. Enamel. Brand new. The photo shows this small bowl beside the large bowl, which has its own page.",
+    "zh": "HAY Dogs 小號碗，Holly Golightly 設計。外深藍，內底紅色。Ø15.5 × 高 7 cm。搪瓷。全新。相片裡旁邊那隻較大的碗另有頁面。"
+   },
+   "details": {
+    "en": [
+     "Small, Ø15.5 × H 7 cm",
+     "Dark blue outside, red inner bottom",
+     "Enamel",
+     "Designed by Holly Golightly",
+     "Brand new"
+    ],
+    "zh": [
+     "小號，Ø15.5 × 高 7 cm",
+     "外深藍，內底紅色",
+     "搪瓷",
+     "Holly Golightly 設計",
+     "全新"
+    ]
+   },
+   "category": "decor",
+   "condition": {
+    "grade": "brand-new"
+   },
+   "price": 280,
+   "variantGroup": "hay-dogs-bowl",
+   "variantOrder": 1,
+   "photoFit": "contain",
+   "photos": [
+    "/assets/products/hay-dogs-bowl-small/1.jpg"
+   ],
+   "photoAlt": {
+    "en": "Small dark-blue HAY Dogs bowl with a red inside, beside the larger cream bowl with a yellow rim",
+    "zh": "小號深藍 HAY Dogs 碗，內裡紅色，旁邊是較大的米白碗、黃邊"
+   },
+   "photoAlts": {
+    "en": [
+     "Small dark-blue HAY Dogs bowl with a red inside, beside the larger cream bowl with a yellow rim"
+    ],
+    "zh": [
+     "小號深藍 HAY Dogs 碗，內裡紅色，旁邊是較大的米白碗、黃邊"
+    ]
+   },
+   "dimensions": {
+    "dia": 15.5,
+    "h": 7,
+    "unit": "cm"
+   }
+  },
+  {
+   "slug": "hay-dogs-bowl-large",
+   "zhType": "碗",
+   "sku": "TT-HAY-0044",
+   "hidePublicSku": true,
+   "featured": false,
+   "dropDate": "2026-12-06",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "brand": "HAY",
+   "designer": "Holly Golightly",
+   "name": {
+    "en": "HAY Dogs Bowl, large",
+    "zh": "HAY Dogs 碗 · 大號"
+   },
+   "model": "Dogs Bowl",
+   "colour": {
+    "en": "Large · Cream / yellow",
+    "zh": "大號 · 米白／黃"
+   },
+   "material": {
+    "en": "Enamel",
+    "zh": "搪瓷"
+   },
+   "description": {
+    "en": "A large HAY Dogs bowl by Holly Golightly. Cream outside, yellow rim, dark inner bottom. Ø20.8 × H 7 cm. Enamel. Brand new. One photo is the bowl on its own. The others show it with the small bowl, which has its own page.",
+    "zh": "HAY Dogs 大號碗，Holly Golightly 設計。外米白，碗口黃色，內底深色。Ø20.8 × 高 7 cm。搪瓷。全新。其中一張是這隻碗的產品照，其餘相片同時有小號碗，小號另有頁面。"
+   },
+   "details": {
+    "en": [
+     "Large, Ø20.8 × H 7 cm",
+     "Cream outside, yellow rim, dark inner bottom",
+     "Enamel",
+     "Designed by Holly Golightly",
+     "Brand new"
+    ],
+    "zh": [
+     "大號，Ø20.8 × 高 7 cm",
+     "外米白，碗口黃色，內底深色",
+     "搪瓷",
+     "Holly Golightly 設計",
+     "全新"
+    ]
+   },
+   "category": "decor",
+   "condition": {
+    "grade": "brand-new"
+   },
+   "price": 380,
+   "variantGroup": "hay-dogs-bowl",
+   "variantOrder": 2,
+   "photoFit": "contain",
+   "photos": [
+    "/assets/products/hay-dogs-bowl-large/1.jpg",
+    "/assets/products/hay-dogs-bowl-large/2.jpg",
+    "/assets/products/hay-dogs-bowl-large/3.jpg"
+   ],
+   "photoAlt": {
+    "en": "Large HAY Dogs bowl, cream outside, yellow rim and a dark inner bottom",
+    "zh": "大號 HAY Dogs 碗，外米白，黃邊，內底深色"
+   },
+   "photoAlts": {
+    "en": [
+     "Large HAY Dogs bowl, cream outside, yellow rim and a dark inner bottom",
+     "The large cream HAY Dogs bowl beside the smaller dark-blue bowl",
+     "The large cream HAY Dogs bowl with a yellow rim, next to a French bulldog"
+    ],
+    "zh": [
+     "大號 HAY Dogs 碗，外米白，黃邊，內底深色",
+     "大號米白 HAY Dogs 碗，旁邊是較小的深藍碗",
+     "大號米白、黃邊的 HAY Dogs 碗，旁邊有一隻法國鬥牛犬"
+    ]
+   },
+   "dimensions": {
+    "dia": 20.8,
+    "h": 7,
+    "unit": "cm"
+   }
+  },
+  {
+   "slug": "hay-dogs-leash-purple-green",
+   "zhType": "家品",
+   "sku": "TT-HAY-0038",
+   "hidePublicSku": true,
+   "featured": false,
+   "dropDate": "2026-12-06",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "brand": "HAY",
+   "designer": "Holly Golightly",
+   "name": {
+    "en": "HAY Dogs Leash, braided · Purple / green",
+    "zh": "HAY Dogs 牽繩，編織 · 紫／綠"
+   },
+   "model": "Dogs Leash",
+   "colour": {
+    "en": "Purple / green",
+    "zh": "紫／綠"
+   },
+   "material": {
+    "en": "Braided cord",
+    "zh": "編織繩"
+   },
+   "description": {
+    "en": "A braided HAY Dogs leash in purple and green, by Holly Golightly. Brand new.",
+    "zh": "HAY Dogs 編織牽繩，紫／綠，Holly Golightly 設計。全新。"
+   },
+   "details": {
+    "en": [
+     "Braided",
+     "Purple / green",
+     "Designed by Holly Golightly",
+     "Brand new"
+    ],
+    "zh": [
+     "編織",
+     "紫／綠",
+     "Holly Golightly 設計",
+     "全新"
+    ]
+   },
+   "category": "decor",
+   "condition": {
+    "grade": "brand-new"
+   },
+   "price": 248,
+   "variantGroup": "hay-dogs-leash",
+   "variantOrder": 1,
+   "photoFit": "contain",
+   "photos": [
+    "/assets/products/hay-dogs-leash-purple-green/1.jpg"
+   ],
+   "photoAlt": {
+    "en": "Braided HAY Dogs leash in purple and green, with a black clip, on white",
+    "zh": "紫／綠編織 HAY Dogs 牽繩，黑色扣，白底"
+   },
+   "photoAlts": {
+    "en": [
+     "Braided HAY Dogs leash in purple and green, with a black clip, on white"
+    ],
+    "zh": [
+     "紫／綠編織 HAY Dogs 牽繩，黑色扣，白底"
+    ]
+   }
+  },
+  {
+   "slug": "hay-dogs-leash-blue-off-white",
+   "zhType": "家品",
+   "sku": "TT-HAY-0045",
+   "hidePublicSku": true,
+   "featured": false,
+   "dropDate": "2026-12-06",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "brand": "HAY",
+   "designer": "Holly Golightly",
+   "name": {
+    "en": "HAY Dogs Leash, braided · Blue / off-white",
+    "zh": "HAY Dogs 牽繩，編織 · 藍／米白"
+   },
+   "model": "Dogs Leash",
+   "colour": {
+    "en": "Blue / off-white",
+    "zh": "藍／米白"
+   },
+   "material": {
+    "en": "Braided cord",
+    "zh": "編織繩"
+   },
+   "description": {
+    "en": "A braided HAY Dogs leash in blue and off-white, by Holly Golightly. Brand new. The photo is a cutout on white, so the colours are easy to see.",
+    "zh": "HAY Dogs 編織牽繩，藍／米白，Holly Golightly 設計。全新。相片是白底去背，方便看清顏色。"
+   },
+   "details": {
+    "en": [
+     "Braided",
+     "Blue / off-white",
+     "Designed by Holly Golightly",
+     "Brand new"
+    ],
+    "zh": [
+     "編織",
+     "藍／米白",
+     "Holly Golightly 設計",
+     "全新"
+    ]
+   },
+   "category": "decor",
+   "condition": {
+    "grade": "brand-new"
+   },
+   "price": 248,
+   "variantGroup": "hay-dogs-leash",
+   "variantOrder": 2,
+   "photoFit": "contain",
+   "photos": [
+    "/assets/products/hay-dogs-leash-blue-off-white/1.jpg"
+   ],
+   "photoAlt": {
+    "en": "Braided HAY Dogs leash in blue and off-white, with a black clip, cutout on white",
+    "zh": "藍／米白編織 HAY Dogs 牽繩，黑色扣，白底去背"
+   },
+   "photoAlts": {
+    "en": [
+     "Braided HAY Dogs leash in blue and off-white, with a black clip, cutout on white"
+    ],
+    "zh": [
+     "藍／米白編織 HAY Dogs 牽繩，黑色扣，白底去背"
+    ]
+   }
+  },
+  {
+   "slug": "hay-tin-container-large-blue-white-check",
+   "zhType": "家品",
+   "sku": "TT-HAY-0041",
+   "hidePublicSku": true,
+   "featured": false,
+   "dropDate": "2026-12-06",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "brand": "HAY",
+   "name": {
+    "en": "HAY Tin Container Large · Blue/white check",
+    "zh": "HAY Tin Container 大號 · 藍白格"
+   },
+   "model": "Tin Container",
+   "colour": {
+    "en": "Blue/white check",
+    "zh": "藍白格"
+   },
+   "material": {
+    "en": "Powder-coated steel",
+    "zh": "粉末噴塗鋼"
+   },
+   "description": {
+    "en": "A large HAY Tin Container in a blue and white check. Powder-coated steel, with a lid. Brand new.",
+    "zh": "HAY Tin Container 大號，藍白格。粉末噴塗鋼，有蓋。全新。"
+   },
+   "details": {
+    "en": [
+     "Large",
+     "Blue/white check",
+     "Powder-coated steel, with a lid",
+     "Brand new"
+    ],
+    "zh": [
+     "大號",
+     "藍白格",
+     "粉末噴塗鋼，有蓋",
+     "全新"
+    ]
+   },
+   "category": "storage",
+   "condition": {
+    "grade": "brand-new"
+   },
+   "price": 168,
+   "variantGroup": "hay-tin-container",
+   "variantOrder": 1,
+   "photos": [
+    "/assets/products/hay-tin-container-large-blue-white-check/1.jpg"
+   ],
+   "photoAlt": {
+    "en": "Large HAY tin in a blue and white check, lid off, holding spaghetti",
+    "zh": "大號藍白格 HAY 鐵罐，蓋子打開，裡面有意粉"
+   },
+   "photoAlts": {
+    "en": [
+     "Large HAY tin in a blue and white check, lid off, holding spaghetti"
+    ],
+    "zh": [
+     "大號藍白格 HAY 鐵罐，蓋子打開，裡面有意粉"
+    ]
+   }
+  },
+  {
+   "slug": "hay-tin-container-xl-off-white-burgundy-green",
+   "zhType": "家品",
+   "sku": "TT-HAY-0042",
+   "hidePublicSku": true,
+   "featured": false,
+   "dropDate": "2026-12-06",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "brand": "HAY",
+   "name": {
+    "en": "HAY Tin Container X-Large · Off-white, burgundy and green",
+    "zh": "HAY Tin Container 特大號 · 米白、酒紅及綠色"
+   },
+   "model": "Tin Container",
+   "colour": {
+    "en": "Off-white, burgundy and green",
+    "zh": "米白、酒紅及綠色"
+   },
+   "material": {
+    "en": "Powder-coated steel",
+    "zh": "粉末噴塗鋼"
+   },
+   "description": {
+    "en": "An X-Large HAY Tin Container in off-white, with a burgundy lid and a green side. Powder-coated steel, with a lid. Brand new.",
+    "zh": "HAY Tin Container 特大號，米白罐身，酒紅蓋，一側綠色。粉末噴塗鋼，有蓋。全新。"
+   },
+   "details": {
+    "en": [
+     "X-Large",
+     "Off-white, burgundy lid, green side",
+     "Powder-coated steel, with a lid",
+     "Brand new"
+    ],
+    "zh": [
+     "特大號",
+     "米白罐身，酒紅蓋，一側綠色",
+     "粉末噴塗鋼，有蓋",
+     "全新"
+    ]
+   },
+   "category": "storage",
+   "condition": {
+    "grade": "brand-new"
+   },
+   "price": 168,
+   "variantGroup": "hay-tin-container",
+   "variantOrder": 2,
+   "photos": [
+    "/assets/products/hay-tin-container-xl-off-white-burgundy-green/1.jpg"
+   ],
+   "photoAlt": {
+    "en": "X-Large HAY tin, off-white front, green side and a burgundy lid",
+    "zh": "特大號 HAY 鐵罐，米白正面，綠色側面，酒紅蓋"
+   },
+   "photoAlts": {
+    "en": [
+     "X-Large HAY tin, off-white front, green side and a burgundy lid"
+    ],
+    "zh": [
+     "特大號 HAY 鐵罐，米白正面，綠色側面，酒紅蓋"
+    ]
+   }
+  },
+  {
+   "slug": "hay-duo-throw-mint",
+   "zhType": "家品",
+   "sku": "TT-HAY-0031",
+   "hidePublicSku": true,
+   "featured": false,
+   "dropDate": "2026-12-06",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "brand": "HAY",
+   "name": {
+    "en": "HAY Duo Throw · Mint",
+    "zh": "HAY Duo 毯子 · 薄荷綠"
+   },
+   "model": "Duo Throw",
+   "colour": {
+    "en": "Mint",
+    "zh": "薄荷綠"
+   },
+   "description": {
+    "en": "A HAY Duo throw in mint, with a darker green stripe and a fringe. W 130 × L 180 cm. Brand new.",
+    "zh": "HAY Duo 毯子，薄荷綠，夾深綠色間條，有流蘇。闊 130 × 長 180 cm。全新。"
+   },
+   "details": {
+    "en": [
+     "Mint, with a darker green stripe",
+     "Fringe along the edge",
+     "W 130 × L 180 cm",
+     "Brand new"
+    ],
+    "zh": [
+     "薄荷綠，夾深綠色間條",
+     "邊緣有流蘇",
+     "闊 130 × 長 180 cm",
+     "全新"
+    ]
+   },
+   "category": "decor",
+   "condition": {
+    "grade": "brand-new"
+   },
+   "price": 1098,
+   "photos": [
+    "/assets/products/hay-duo-throw-mint/1.jpg"
+   ],
+   "photoAlt": {
+    "en": "Folded mint HAY Duo throw with a darker green stripe and a fringe",
+    "zh": "摺起的薄荷綠 HAY Duo 毯子，深綠色間條，有流蘇"
+   },
+   "photoAlts": {
+    "en": [
+     "Folded mint HAY Duo throw with a darker green stripe and a fringe"
+    ],
+    "zh": [
+     "摺起的薄荷綠 HAY Duo 毯子，深綠色間條，有流蘇"
+    ]
+   },
+   "dimensions": {
+    "unit": "cm",
+    "display": {
+     "en": "W 130 × L 180 cm",
+     "zh": "闊 130 × 長 180 cm"
+    }
+   }
+  },
+  {
+   "slug": "hay-outdoor-cushion-m-black-beige",
+   "zhType": "家品",
+   "sku": "TT-HAY-0037",
+   "hidePublicSku": true,
+   "featured": false,
+   "dropDate": "2026-12-06",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "brand": "HAY",
+   "designer": "Jasper Morrison",
+   "name": {
+    "en": "HAY Outdoor Cushion M · Black with beige stripe",
+    "zh": "HAY Outdoor Cushion M · 黑底米色間條"
+   },
+   "model": "Outdoor Cushion M",
+   "colour": {
+    "en": "Black with beige stripe",
+    "zh": "黑底米色間條"
+   },
+   "description": {
+    "en": "A HAY Outdoor Cushion, size M, black with a beige stripe. Designed by Jasper Morrison. Brand new.",
+    "zh": "HAY Outdoor Cushion M，黑底米色幼間條。Jasper Morrison 設計。全新。"
+   },
+   "details": {
+    "en": [
+     "Size M",
+     "Black with a beige stripe",
+     "Designed by Jasper Morrison",
+     "Brand new"
+    ],
+    "zh": [
+     "M 碼",
+     "黑底米色幼間條",
+     "Jasper Morrison 設計",
+     "全新"
+    ]
+   },
+   "category": "decor",
+   "condition": {
+    "grade": "brand-new"
+   },
+   "price": 328,
+   "photoFit": "contain",
+   "photos": [
+    "/assets/products/hay-outdoor-cushion-m-black-beige/1.jpg",
+    "/assets/products/hay-outdoor-cushion-m-black-beige/2.jpg"
+   ],
+   "photoAlt": {
+    "en": "Black HAY outdoor cushion with a beige stripe, on white",
+    "zh": "黑色 HAY 戶外坐墊，米色幼間條，白底"
+   },
+   "photoAlts": {
+    "en": [
+     "Black HAY outdoor cushion with a beige stripe, on white",
+     "The same black cushion with a beige stripe, on a sofa, with the HAY tag"
+    ],
+    "zh": [
+     "黑色 HAY 戶外坐墊，米色幼間條，白底",
+     "同一件黑底米色間條坐墊，放在沙發上，可見 HAY 吊牌"
+    ]
+   }
+  },
+  {
+   "slug": "hay-pouf-set-sable",
+   "zhType": "家品",
+   "sku": "TT-HAY-0051",
+   "hidePublicSku": true,
+   "featured": false,
+   "dropDate": "2026-12-06",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "brand": "HAY",
+   "name": {
+    "en": "HAY Pouf set · Sable (cover + inner)",
+    "zh": "HAY Pouf 套裝 · Sable（外套連內芯）"
+   },
+   "model": "Pouf",
+   "colour": {
+    "en": "Sable",
+    "zh": "Sable"
+   },
+   "description": {
+    "en": "A HAY Pouf in Sable, sold as a set: the cover and the inner together. Cover W 57 × D 57 × H 38 cm. Inner W 59 × D 59 × H 40 cm. Brand new.",
+    "zh": "HAY Pouf，Sable，外套連內芯，以一套出售。外套闊 57 × 深 57 × 高 38 cm。內芯闊 59 × 深 59 × 高 40 cm。全新。"
+   },
+   "details": {
+    "en": [
+     "Sable",
+     "Cover and inner, sold together as one set",
+     "Cover W 57 × D 57 × H 38 cm",
+     "Inner W 59 × D 59 × H 40 cm",
+     "Brand new"
+    ],
+    "zh": [
+     "Sable",
+     "外套連內芯，以一套出售",
+     "外套闊 57 × 深 57 × 高 38 cm",
+     "內芯闊 59 × 深 59 × 高 40 cm",
+     "全新"
+    ]
+   },
+   "category": "seating",
+   "condition": {
+    "grade": "brand-new"
+   },
+   "price": 1580,
+   "photoFit": "contain",
+   "photos": [
+    "/assets/products/hay-pouf-set-sable/1.jpg"
+   ],
+   "photoAlt": {
+    "en": "HAY Pouf in Sable, a light warm-grey cube, studio photo",
+    "zh": "Sable 色 HAY Pouf，淺暖灰的方坐墩，產品照"
+   },
+   "photoAlts": {
+    "en": [
+     "HAY Pouf in Sable, a light warm-grey cube, studio photo"
+    ],
+    "zh": [
+     "Sable 色 HAY Pouf，淺暖灰的方坐墩，產品照"
+    ]
+   },
+   "dimensions": {
+    "w": 57,
+    "d": 57,
+    "h": 38,
+    "unit": "cm",
+    "display": {
+     "en": "Cover W 57 × D 57 × H 38 cm. Inner W 59 × D 59 × H 40 cm.",
+     "zh": "外套闊 57 × 深 57 × 高 38 cm。內芯闊 59 × 深 59 × 高 40 cm。"
+    }
+   }
   }
  ]
 }

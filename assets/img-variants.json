@@ -2168,5 +2168,117 @@
   "avif": "/assets/products/andtradition-flowerpot-vp9-matt-black/t/r/2-160.avif 160w",
   "webp": "/assets/products/andtradition-flowerpot-vp9-matt-black/t/r/2-160.webp 160w",
   "jpg": "/assets/products/andtradition-flowerpot-vp9-matt-black/t/2.jpg 160w"
+ },
+ "/assets/products/andtradition-shuffle-mh1-array/1.jpg": {
+  "w": 1600,
+  "h": 2000,
+  "avif": "/assets/products/andtradition-shuffle-mh1-array/r/1-400.avif 400w, /assets/products/andtradition-shuffle-mh1-array/r/1-800.avif 800w, /assets/products/andtradition-shuffle-mh1-array/r/1-1200.avif 1200w, /assets/products/andtradition-shuffle-mh1-array/r/1-1600.avif 1600w",
+  "webp": "/assets/products/andtradition-shuffle-mh1-array/r/1-400.webp 400w, /assets/products/andtradition-shuffle-mh1-array/r/1-800.webp 800w, /assets/products/andtradition-shuffle-mh1-array/r/1-1200.webp 1200w, /assets/products/andtradition-shuffle-mh1-array/r/1-1600.webp 1600w",
+  "jpg": "/assets/products/andtradition-shuffle-mh1-array/r/1-400.jpg 400w, /assets/products/andtradition-shuffle-mh1-array/r/1-800.jpg 800w, /assets/products/andtradition-shuffle-mh1-array/r/1-1200.jpg 1200w, /assets/products/andtradition-shuffle-mh1-array/1.jpg 1600w"
+ },
+ "/assets/products/andtradition-shuffle-mh1-array/2.jpg": {
+  "w": 1600,
+  "h": 2000,
+  "avif": "/assets/products/andtradition-shuffle-mh1-array/r/2-400.avif 400w, /assets/products/andtradition-shuffle-mh1-array/r/2-800.avif 800w, /assets/products/andtradition-shuffle-mh1-array/r/2-1200.avif 1200w, /assets/products/andtradition-shuffle-mh1-array/r/2-1600.avif 1600w",
+  "webp": "/assets/products/andtradition-shuffle-mh1-array/r/2-400.webp 400w, /assets/products/andtradition-shuffle-mh1-array/r/2-800.webp 800w, /assets/products/andtradition-shuffle-mh1-array/r/2-1200.webp 1200w, /assets/products/andtradition-shuffle-mh1-array/r/2-1600.webp 1600w",
+  "jpg": "/assets/products/andtradition-shuffle-mh1-array/r/2-400.jpg 400w, /assets/products/andtradition-shuffle-mh1-array/r/2-800.jpg 800w, /assets/products/andtradition-shuffle-mh1-array/r/2-1200.jpg 1200w, /assets/products/andtradition-shuffle-mh1-array/2.jpg 1600w"
+ },
+ "/assets/products/andtradition-shuffle-mh1-array/3.jpg": {
+  "w": 1600,
+  "h": 2000,
+  "avif": "/assets/products/andtradition-shuffle-mh1-array/r/3-400.avif 400w, /assets/products/andtradition-shuffle-mh1-array/r/3-800.avif 800w, /assets/products/andtradition-shuffle-mh1-array/r/3-1200.avif 1200w, /assets/products/andtradition-shuffle-mh1-array/r/3-1600.avif 1600w",
+  "webp": "/assets/products/andtradition-shuffle-mh1-array/r/3-400.webp 400w, /assets/products/andtradition-shuffle-mh1-array/r/3-800.webp 800w, /assets/products/andtradition-shuffle-mh1-array/r/3-1200.webp 1200w, /assets/products/andtradition-shuffle-mh1-array/r/3-1600.webp 1600w",
+  "jpg": "/assets/products/andtradition-shuffle-mh1-array/r/3-400.jpg 400w, /assets/products/andtradition-shuffle-mh1-array/r/3-800.jpg 800w, /assets/products/andtradition-shuffle-mh1-array/r/3-1200.jpg 1200w, /assets/products/andtradition-shuffle-mh1-array/3.jpg 1600w"
+ },
+ "/assets/products/andtradition-shuffle-mh1-array/4.jpg": {
+  "w": 1200,
+  "h": 1200,
+  "avif": "/assets/products/andtradition-shuffle-mh1-array/r/4-400.avif 400w, /assets/products/andtradition-shuffle-mh1-array/r/4-800.avif 800w, /assets/products/andtradition-shuffle-mh1-array/r/4-1200.avif 1200w",
+  "webp": "/assets/products/andtradition-shuffle-mh1-array/r/4-400.webp 400w, /assets/products/andtradition-shuffle-mh1-array/r/4-800.webp 800w, /assets/products/andtradition-shuffle-mh1-array/r/4-1200.webp 1200w",
+  "jpg": "/assets/products/andtradition-shuffle-mh1-array/r/4-400.jpg 400w, /assets/products/andtradition-shuffle-mh1-array/r/4-800.jpg 800w, /assets/products/andtradition-shuffle-mh1-array/4.jpg 1200w"
+ },
+ "/assets/products/hay-dogs-bowl-small/1.jpg": {
+  "w": 776,
+  "h": 776,
+  "avif": "/assets/products/hay-dogs-bowl-small/r/1-400.avif 400w, /assets/products/hay-dogs-bowl-small/r/1-776.avif 776w",
+  "webp": "/assets/products/hay-dogs-bowl-small/r/1-400.webp 400w, /assets/products/hay-dogs-bowl-small/r/1-776.webp 776w",
+  "jpg": "/assets/products/hay-dogs-bowl-small/r/1-400.jpg 400w, /assets/products/hay-dogs-bowl-small/1.jpg 776w"
+ },
+ "/assets/products/hay-dogs-bowl-large/1.jpg": {
+  "w": 1200,
+  "h": 1200,
+  "avif": "/assets/products/hay-dogs-bowl-large/r/1-400.avif 400w, /assets/products/hay-dogs-bowl-large/r/1-800.avif 800w, /assets/products/hay-dogs-bowl-large/r/1-1200.avif 1200w",
+  "webp": "/assets/products/hay-dogs-bowl-large/r/1-400.webp 400w, /assets/products/hay-dogs-bowl-large/r/1-800.webp 800w, /assets/products/hay-dogs-bowl-large/r/1-1200.webp 1200w",
+  "jpg": "/assets/products/hay-dogs-bowl-large/r/1-400.jpg 400w, /assets/products/hay-dogs-bowl-large/r/1-800.jpg 800w, /assets/products/hay-dogs-bowl-large/1.jpg 1200w"
+ },
+ "/assets/products/hay-dogs-bowl-large/2.jpg": {
+  "w": 776,
+  "h": 776,
+  "avif": "/assets/products/hay-dogs-bowl-large/r/2-400.avif 400w, /assets/products/hay-dogs-bowl-large/r/2-776.avif 776w",
+  "webp": "/assets/products/hay-dogs-bowl-large/r/2-400.webp 400w, /assets/products/hay-dogs-bowl-large/r/2-776.webp 776w",
+  "jpg": "/assets/products/hay-dogs-bowl-large/r/2-400.jpg 400w, /assets/products/hay-dogs-bowl-large/2.jpg 776w"
+ },
+ "/assets/products/hay-dogs-bowl-large/3.jpg": {
+  "w": 776,
+  "h": 776,
+  "avif": "/assets/products/hay-dogs-bowl-large/r/3-400.avif 400w, /assets/products/hay-dogs-bowl-large/r/3-776.avif 776w",
+  "webp": "/assets/products/hay-dogs-bowl-large/r/3-400.webp 400w, /assets/products/hay-dogs-bowl-large/r/3-776.webp 776w",
+  "jpg": "/assets/products/hay-dogs-bowl-large/r/3-400.jpg 400w, /assets/products/hay-dogs-bowl-large/3.jpg 776w"
+ },
+ "/assets/products/hay-dogs-leash-purple-green/1.jpg": {
+  "w": 1280,
+  "h": 826,
+  "avif": "/assets/products/hay-dogs-leash-purple-green/r/1-400.avif 400w, /assets/products/hay-dogs-leash-purple-green/r/1-800.avif 800w, /assets/products/hay-dogs-leash-purple-green/r/1-1200.avif 1200w, /assets/products/hay-dogs-leash-purple-green/r/1-1280.avif 1280w",
+  "webp": "/assets/products/hay-dogs-leash-purple-green/r/1-400.webp 400w, /assets/products/hay-dogs-leash-purple-green/r/1-800.webp 800w, /assets/products/hay-dogs-leash-purple-green/r/1-1200.webp 1200w, /assets/products/hay-dogs-leash-purple-green/r/1-1280.webp 1280w",
+  "jpg": "/assets/products/hay-dogs-leash-purple-green/r/1-400.jpg 400w, /assets/products/hay-dogs-leash-purple-green/r/1-800.jpg 800w, /assets/products/hay-dogs-leash-purple-green/r/1-1200.jpg 1200w, /assets/products/hay-dogs-leash-purple-green/1.jpg 1280w"
+ },
+ "/assets/products/hay-dogs-leash-blue-off-white/1.jpg": {
+  "w": 788,
+  "h": 360,
+  "avif": "/assets/products/hay-dogs-leash-blue-off-white/r/1-400.avif 400w, /assets/products/hay-dogs-leash-blue-off-white/r/1-788.avif 788w",
+  "webp": "/assets/products/hay-dogs-leash-blue-off-white/r/1-400.webp 400w, /assets/products/hay-dogs-leash-blue-off-white/r/1-788.webp 788w",
+  "jpg": "/assets/products/hay-dogs-leash-blue-off-white/r/1-400.jpg 400w, /assets/products/hay-dogs-leash-blue-off-white/1.jpg 788w"
+ },
+ "/assets/products/hay-tin-container-large-blue-white-check/1.jpg": {
+  "w": 1200,
+  "h": 1200,
+  "avif": "/assets/products/hay-tin-container-large-blue-white-check/r/1-400.avif 400w, /assets/products/hay-tin-container-large-blue-white-check/r/1-800.avif 800w, /assets/products/hay-tin-container-large-blue-white-check/r/1-1200.avif 1200w",
+  "webp": "/assets/products/hay-tin-container-large-blue-white-check/r/1-400.webp 400w, /assets/products/hay-tin-container-large-blue-white-check/r/1-800.webp 800w, /assets/products/hay-tin-container-large-blue-white-check/r/1-1200.webp 1200w",
+  "jpg": "/assets/products/hay-tin-container-large-blue-white-check/r/1-400.jpg 400w, /assets/products/hay-tin-container-large-blue-white-check/r/1-800.jpg 800w, /assets/products/hay-tin-container-large-blue-white-check/1.jpg 1200w"
+ },
+ "/assets/products/hay-tin-container-xl-off-white-burgundy-green/1.jpg": {
+  "w": 1200,
+  "h": 1598,
+  "avif": "/assets/products/hay-tin-container-xl-off-white-burgundy-green/r/1-400.avif 400w, /assets/products/hay-tin-container-xl-off-white-burgundy-green/r/1-800.avif 800w, /assets/products/hay-tin-container-xl-off-white-burgundy-green/r/1-1200.avif 1200w",
+  "webp": "/assets/products/hay-tin-container-xl-off-white-burgundy-green/r/1-400.webp 400w, /assets/products/hay-tin-container-xl-off-white-burgundy-green/r/1-800.webp 800w, /assets/products/hay-tin-container-xl-off-white-burgundy-green/r/1-1200.webp 1200w",
+  "jpg": "/assets/products/hay-tin-container-xl-off-white-burgundy-green/r/1-400.jpg 400w, /assets/products/hay-tin-container-xl-off-white-burgundy-green/r/1-800.jpg 800w, /assets/products/hay-tin-container-xl-off-white-burgundy-green/1.jpg 1200w"
+ },
+ "/assets/products/hay-duo-throw-mint/1.jpg": {
+  "w": 2000,
+  "h": 2000,
+  "avif": "/assets/products/hay-duo-throw-mint/r/1-400.avif 400w, /assets/products/hay-duo-throw-mint/r/1-800.avif 800w, /assets/products/hay-duo-throw-mint/r/1-1200.avif 1200w, /assets/products/hay-duo-throw-mint/r/1-1600.avif 1600w, /assets/products/hay-duo-throw-mint/r/1-2000.avif 2000w",
+  "webp": "/assets/products/hay-duo-throw-mint/r/1-400.webp 400w, /assets/products/hay-duo-throw-mint/r/1-800.webp 800w, /assets/products/hay-duo-throw-mint/r/1-1200.webp 1200w, /assets/products/hay-duo-throw-mint/r/1-1600.webp 1600w, /assets/products/hay-duo-throw-mint/r/1-2000.webp 2000w",
+  "jpg": "/assets/products/hay-duo-throw-mint/r/1-400.jpg 400w, /assets/products/hay-duo-throw-mint/r/1-800.jpg 800w, /assets/products/hay-duo-throw-mint/r/1-1200.jpg 1200w, /assets/products/hay-duo-throw-mint/r/1-1600.jpg 1600w, /assets/products/hay-duo-throw-mint/1.jpg 2000w"
+ },
+ "/assets/products/hay-outdoor-cushion-m-black-beige/1.jpg": {
+  "w": 2000,
+  "h": 1394,
+  "avif": "/assets/products/hay-outdoor-cushion-m-black-beige/r/1-400.avif 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-800.avif 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1200.avif 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1600.avif 1600w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-2000.avif 2000w",
+  "webp": "/assets/products/hay-outdoor-cushion-m-black-beige/r/1-400.webp 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-800.webp 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1200.webp 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1600.webp 1600w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-2000.webp 2000w",
+  "jpg": "/assets/products/hay-outdoor-cushion-m-black-beige/r/1-400.jpg 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-800.jpg 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1200.jpg 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/r/1-1600.jpg 1600w, /assets/products/hay-outdoor-cushion-m-black-beige/1.jpg 2000w"
+ },
+ "/assets/products/hay-outdoor-cushion-m-black-beige/2.jpg": {
+  "w": 1500,
+  "h": 2000,
+  "avif": "/assets/products/hay-outdoor-cushion-m-black-beige/r/2-400.avif 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/2-800.avif 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/2-1200.avif 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/r/2-1500.avif 1500w",
+  "webp": "/assets/products/hay-outdoor-cushion-m-black-beige/r/2-400.webp 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/2-800.webp 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/2-1200.webp 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/r/2-1500.webp 1500w",
+  "jpg": "/assets/products/hay-outdoor-cushion-m-black-beige/r/2-400.jpg 400w, /assets/products/hay-outdoor-cushion-m-black-beige/r/2-800.jpg 800w, /assets/products/hay-outdoor-cushion-m-black-beige/r/2-1200.jpg 1200w, /assets/products/hay-outdoor-cushion-m-black-beige/2.jpg 1500w"
+ },
+ "/assets/products/hay-pouf-set-sable/1.jpg": {
+  "w": 1200,
+  "h": 1200,
+  "avif": "/assets/products/hay-pouf-set-sable/r/1-400.avif 400w, /assets/products/hay-pouf-set-sable/r/1-800.avif 800w, /assets/products/hay-pouf-set-sable/r/1-1200.avif 1200w",
+  "webp": "/assets/products/hay-pouf-set-sable/r/1-400.webp 400w, /assets/products/hay-pouf-set-sable/r/1-800.webp 800w, /assets/products/hay-pouf-set-sable/r/1-1200.webp 1200w",
+  "jpg": "/assets/products/hay-pouf-set-sable/r/1-400.jpg 400w, /assets/products/hay-pouf-set-sable/r/1-800.jpg 800w, /assets/products/hay-pouf-set-sable/1.jpg 1200w"
  }
 }
