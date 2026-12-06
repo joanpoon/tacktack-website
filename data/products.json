@@ -6972,8 +6972,8 @@
     "zh": "編織繩"
    },
    "description": {
-    "en": "A braided HAY Dogs leash in purple and green, by Holly Golightly. Brand new.",
-    "zh": "HAY Dogs 編織牽繩，紫／綠，Holly Golightly 設計。全新。"
+    "en": "A braided HAY Dogs leash in purple and green, by Holly Golightly. Brand new. One photo is a pile of leashes in several colours. We sell the purple/green and the blue/off-white only.",
+    "zh": "HAY Dogs 編織牽繩，紫／綠，Holly Golightly 設計。全新。其中一張是多色牽繩放在一起。我們只出售紫／綠和藍／米白。"
    },
    "details": {
     "en": [
@@ -7009,13 +7009,13 @@
    "photoAlts": {
     "en": [
      "A purple and green braided HAY Dogs leash on a Pomeranian",
-     "Purple and green braided HAY Dogs leash on a pale background",
-     "Purple and green braided HAY Dogs leash on white"
+     "A pile of HAY Dogs leashes in several colours. We sell the purple/green and the blue/off-white only",
+     "Purple and green braided HAY Dogs leash on a pale background"
     ],
     "zh": [
      "博美犬身上的紫／綠編織 HAY Dogs 牽繩",
-     "紫／綠編織 HAY Dogs 牽繩，淺色背景",
-     "紫／綠編織 HAY Dogs 牽繩，白底"
+     "多色 HAY Dogs 牽繩放在一起。我們只出售紫／綠和藍／米白",
+     "紫／綠編織 HAY Dogs 牽繩，淺色背景"
     ]
    }
   },
@@ -7406,8 +7406,8 @@
     "zh": "Sable"
    },
    "description": {
-    "en": "A HAY Pouf in Sable, sold as a set: the cover and the inner together. Cover W 57 × D 57 × H 38 cm. Inner W 59 × D 59 × H 40 cm. Brand new. Other photos show other colourways. This set is Sable.",
-    "zh": "HAY Pouf，Sable，外套連內芯，以一套出售。外套闊 57 × 深 57 × 高 38 cm。內芯闊 59 × 深 59 × 高 40 cm。全新。其他照片是其他顏色。這套是 Sable。"
+    "en": "A HAY Pouf in Sable, sold as a set: the cover and the inner together. Cover W 57 × D 57 × H 38 cm. Inner W 59 × D 59 × H 40 cm. Brand new. The first photo shows several colourways. This set is Sable. The grey poufs in the other photos are not our Sable.",
+    "zh": "HAY Pouf，Sable，外套連內芯，以一套出售。外套闊 57 × 深 57 × 高 38 cm。內芯闊 59 × 深 59 × 高 40 cm。全新。首張照片有幾個顏色。這套是 Sable。其他照片裡的灰色 Pouf 不是這套 Sable。"
    },
    "details": {
     "en": [
@@ -7438,19 +7438,19 @@
     "/assets/products/hay-pouf-set-sable/4.jpg"
    ],
    "photoAlt": {
-    "en": "HAY Pouf in Sable, a light warm-grey cube, studio photo",
-    "zh": "Sable 色 HAY Pouf，淺暖灰的方坐墩，產品照"
+    "en": "Four HAY pouf colours stacked. This set is Sable, not the other colours in the stack",
+    "zh": "四個顏色的 HAY Pouf 疊在一起。這套是 Sable，不是其他顏色"
    },
    "photoAlts": {
     "en": [
+     "Four HAY pouf colours stacked. This set is Sable, not the other colours in the stack",
      "HAY Pouf in Sable, a light warm-grey cube, studio photo",
-     "Four HAY pouf colours stacked. Those colourways are not our Sable",
      "A grey HAY pouf on a navy sofa. That colourway is not our Sable",
      "A grey HAY pouf with a tray on top. That colourway is not our Sable"
     ],
     "zh": [
+     "四個顏色的 HAY Pouf 疊在一起。這套是 Sable，不是其他顏色",
      "Sable 色 HAY Pouf，淺暖灰的方坐墩，產品照",
-     "四個顏色的 HAY Pouf 疊在一起。那些不是這套 Sable",
      "灰色 HAY Pouf 放在深藍沙發上。那個顏色不是這套 Sable",
      "灰色 HAY Pouf，上面放著托盤。那個顏色不是這套 Sable"
     ]
