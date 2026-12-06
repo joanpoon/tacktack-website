@@ -6803,8 +6803,8 @@
     "zh": "搪瓷"
    },
    "description": {
-    "en": "A small HAY Dogs bowl by Holly Golightly. Dark blue outside, red inner bottom. Ø15.5 × H 7 cm. Enamel. Brand new. The photo shows this small bowl beside the large bowl, which has its own page.",
-    "zh": "HAY Dogs 小號碗，Holly Golightly 設計。外深藍，內底紅色。Ø15.5 × 高 7 cm。搪瓷。全新。相片裡旁邊那隻較大的碗另有頁面。"
+    "en": "A small HAY Dogs bowl by Holly Golightly. Dark blue outside, red inner bottom. Ø15.5 × H 7 cm. Enamel. Brand new. The first photo shows this bowl next to a cream bowl with a red interior. That cream bowl is not the large bowl we sell. Our large bowl is cream outside with a yellow rim, and it has its own page. It appears in the other photo.",
+    "zh": "HAY Dogs 小號碗，Holly Golightly 設計。外深藍，內底紅色。Ø15.5 × 高 7 cm。搪瓷。全新。第一張相片裡，這隻碗旁邊是一隻內裡全紅的米白碗。那隻米白碗不是我們出售的大號。我們的大號是外米白、黃邊，另有頁面，出現在另一張相片。"
    },
    "details": {
     "en": [
@@ -6831,18 +6831,21 @@
    "variantOrder": 1,
    "photoFit": "contain",
    "photos": [
-    "/assets/products/hay-dogs-bowl-small/1.jpg"
+    "/assets/products/hay-dogs-bowl-small/1.jpg",
+    "/assets/products/hay-dogs-bowl-small/2.jpg"
    ],
    "photoAlt": {
-    "en": "Small dark-blue HAY Dogs bowl with a red inside, beside the larger cream bowl with a yellow rim",
-    "zh": "小號深藍 HAY Dogs 碗，內裡紅色，旁邊是較大的米白碗、黃邊"
+    "en": "Small dark-blue HAY Dogs bowl with a red inside, next to a cream bowl with a red interior, on a wood floor",
+    "zh": "小號深藍 HAY Dogs 碗，內裡紅色，旁邊是內裡全紅的米白碗，放在木地板上"
    },
    "photoAlts": {
     "en": [
-     "Small dark-blue HAY Dogs bowl with a red inside, beside the larger cream bowl with a yellow rim"
+     "Small dark-blue HAY Dogs bowl with a red inside, next to a cream bowl with a red interior, on a wood floor",
+     "The small dark-blue HAY Dogs bowl beside the large cream bowl with a yellow rim"
     ],
     "zh": [
-     "小號深藍 HAY Dogs 碗，內裡紅色，旁邊是較大的米白碗、黃邊"
+     "小號深藍 HAY Dogs 碗，內裡紅色，旁邊是內裡全紅的米白碗，放在木地板上",
+     "小號深藍 HAY Dogs 碗，旁邊是米白黃邊的大號碗"
     ]
    },
    "dimensions": {
@@ -6877,8 +6880,8 @@
     "zh": "搪瓷"
    },
    "description": {
-    "en": "A large HAY Dogs bowl by Holly Golightly. Cream outside, yellow rim, dark inner bottom. Ø20.8 × H 7 cm. Enamel. Brand new. One photo is the bowl on its own. The others show it with the small bowl, which has its own page.",
-    "zh": "HAY Dogs 大號碗，Holly Golightly 設計。外米白，碗口黃色，內底深色。Ø20.8 × 高 7 cm。搪瓷。全新。其中一張是這隻碗的產品照，其餘相片同時有小號碗，小號另有頁面。"
+    "en": "A large HAY Dogs bowl by Holly Golightly. Cream outside, yellow rim, dark inner bottom. Ø20.8 × H 7 cm. Enamel. Brand new. The first photo shows it with the small bowl, which has its own page. The other photo is this large bowl on its own.",
+    "zh": "HAY Dogs 大號碗，Holly Golightly 設計。外米白，碗口黃色，內底深色。Ø20.8 × 高 7 cm。搪瓷。全新。第一張同時有小號碗，小號另有頁面。另一張是這隻大號碗的產品照。"
    },
    "details": {
     "en": [
@@ -6906,23 +6909,20 @@
    "photoFit": "contain",
    "photos": [
     "/assets/products/hay-dogs-bowl-large/1.jpg",
-    "/assets/products/hay-dogs-bowl-large/2.jpg",
-    "/assets/products/hay-dogs-bowl-large/3.jpg"
+    "/assets/products/hay-dogs-bowl-large/2.jpg"
    ],
    "photoAlt": {
-    "en": "Large HAY Dogs bowl, cream outside, yellow rim and a dark inner bottom",
-    "zh": "大號 HAY Dogs 碗，外米白，黃邊，內底深色"
+    "en": "A French bulldog beside the small dark-blue HAY Dogs bowl and the large cream bowl with a yellow rim",
+    "zh": "法國鬥牛犬旁邊，是小號深藍 HAY Dogs 碗和米白黃邊的大號碗"
    },
    "photoAlts": {
     "en": [
-     "Large HAY Dogs bowl, cream outside, yellow rim and a dark inner bottom",
-     "The large cream HAY Dogs bowl beside the smaller dark-blue bowl",
-     "The large cream HAY Dogs bowl with a yellow rim, next to a French bulldog"
+     "A French bulldog beside the small dark-blue HAY Dogs bowl and the large cream bowl with a yellow rim",
+     "Large HAY Dogs bowl, cream outside, yellow rim and a dark inner bottom"
     ],
     "zh": [
-     "大號 HAY Dogs 碗，外米白，黃邊，內底深色",
-     "大號米白 HAY Dogs 碗，旁邊是較小的深藍碗",
-     "大號米白、黃邊的 HAY Dogs 碗，旁邊有一隻法國鬥牛犬"
+     "法國鬥牛犬旁邊，是小號深藍 HAY Dogs 碗和米白黃邊的大號碗",
+     "大號 HAY Dogs 碗，外米白，黃邊，內底深色"
     ]
    },
    "dimensions": {
@@ -6983,17 +6983,23 @@
    "variantOrder": 1,
    "photoFit": "contain",
    "photos": [
-    "/assets/products/hay-dogs-leash-purple-green/1.jpg"
+    "/assets/products/hay-dogs-leash-purple-green/1.jpg",
+    "/assets/products/hay-dogs-leash-purple-green/2.jpg",
+    "/assets/products/hay-dogs-leash-purple-green/3.jpg"
    ],
    "photoAlt": {
-    "en": "Braided HAY Dogs leash in purple and green, with a black clip, on white",
-    "zh": "紫／綠編織 HAY Dogs 牽繩，黑色扣，白底"
+    "en": "A purple and green braided HAY Dogs leash on a Pomeranian",
+    "zh": "博美犬身上的紫／綠編織 HAY Dogs 牽繩"
    },
    "photoAlts": {
     "en": [
-     "Braided HAY Dogs leash in purple and green, with a black clip, on white"
+     "A purple and green braided HAY Dogs leash on a Pomeranian",
+     "Purple and green braided HAY Dogs leash on a pale background",
+     "Purple and green braided HAY Dogs leash with a black clip, on white"
     ],
     "zh": [
+     "博美犬身上的紫／綠編織 HAY Dogs 牽繩",
+     "紫／綠編織 HAY Dogs 牽繩，淺色背景",
      "紫／綠編織 HAY Dogs 牽繩，黑色扣，白底"
     ]
    }
@@ -7060,11 +7066,11 @@
    "photoAlts": {
     "en": [
      "A blue and off-white braided HAY Dogs leash on a dachshund",
-     "The blue and off-white braided leash laid flat, so the colours are clear"
+     "Blue and off-white braided HAY Dogs leash on a pale background"
     ],
     "zh": [
      "臘腸犬身上的藍／米白編織 HAY Dogs 牽繩",
-     "藍／米白編織牽繩平放，方便看清顏色"
+     "藍／米白編織 HAY Dogs 牽繩，淺色背景"
     ]
    }
   },
@@ -7248,17 +7254,17 @@
     "/assets/products/hay-duo-throw-mint/2.jpg"
    ],
    "photoAlt": {
-    "en": "Folded mint HAY Duo throw with a darker green stripe and a fringe",
-    "zh": "摺起的薄荷綠 HAY Duo 毯子，深綠色間條，有流蘇"
+    "en": "The mint HAY Duo throw draped on a sofa",
+    "zh": "薄荷綠 HAY Duo 毯子搭在沙發上"
    },
    "photoAlts": {
     "en": [
-     "Folded mint HAY Duo throw with a darker green stripe and a fringe",
-     "The mint HAY Duo throw draped on a sofa"
+     "The mint HAY Duo throw draped on a sofa",
+     "Folded mint HAY Duo throw with a darker green stripe and a fringe"
     ],
     "zh": [
-     "摺起的薄荷綠 HAY Duo 毯子，深綠色間條，有流蘇",
-     "薄荷綠 HAY Duo 毯子搭在沙發上"
+     "薄荷綠 HAY Duo 毯子搭在沙發上",
+     "摺起的薄荷綠 HAY Duo 毯子，深綠色間條，有流蘇"
     ]
    },
    "dimensions": {
@@ -7323,17 +7329,17 @@
     "/assets/products/hay-outdoor-cushion-m-black-beige/2.jpg"
    ],
    "photoAlt": {
-    "en": "Black HAY outdoor cushion with a beige stripe",
-    "zh": "黑色 HAY 戶外坐墊，米色幼間條"
+    "en": "The same black cushion with a beige stripe, on a sofa, with the HAY tag",
+    "zh": "同一件黑底米色間條坐墊，放在沙發上，可見 HAY 吊牌"
    },
    "photoAlts": {
     "en": [
-     "Black HAY outdoor cushion with a beige stripe",
-     "The same black cushion with a beige stripe, on a sofa, with the HAY tag"
+     "The same black cushion with a beige stripe, on a sofa, with the HAY tag",
+     "Black HAY outdoor cushion with a beige stripe"
     ],
     "zh": [
-     "黑色 HAY 戶外坐墊，米色幼間條",
-     "同一件黑底米色間條坐墊，放在沙發上，可見 HAY 吊牌"
+     "同一件黑底米色間條坐墊，放在沙發上，可見 HAY 吊牌",
+     "黑色 HAY 戶外坐墊，米色幼間條"
     ]
    }
   },
