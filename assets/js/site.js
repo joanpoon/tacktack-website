@@ -492,7 +492,7 @@
       return '<li><a href="' + url(x) + '">' + esc(L(x.name)) + "</a></li>";
     }).join("") + "</ul></section>";
   }
-  var AKARI_FAMILY = ["akari-40dl", "akari-45a", "akari-45d", "akari-1ad", "akari-1ag", "akari-55d", "akari-1at", "akari-1at-unused", "akari-30a", "akari-45d-sold", "akari-55d-sold", "akari-30a-sold"];
+  var AKARI_FAMILY = ["akari-40dl", "akari-45a", "akari-45d", "akari-1ad", "akari-1ag", "akari-55d", "akari-1at", "akari-1at-unused", "akari-30a", "akari-45d-sold", "akari-55d-sold", "akari-30a-sold", "akari-26a", "akari-22n"];
   function related(p) {
     if (AKARI_FAMILY.indexOf(p.slug) >= 0) {
       var mates = AKARI_FAMILY.filter(function (s) { return s !== p.slug; }).map(function (s) {
