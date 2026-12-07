@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "homepageDrop": [
   "akari-40dl",
   "akari-45a",
@@ -120,6 +120,138 @@
   }
  },
  "products": [
+  {
+   "slug": "akari-26a",
+   "zhType": "和紙吊燈",
+   "featured": false,
+   "dropDate": "2026-12-07",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "name": {
+    "en": "AKARI 26A Pendant",
+    "zh": "AKARI 26A 吊燈"
+   },
+   "model": "26A",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "description": {
+    "en": "A washi pendant on bamboo ribbing, handmade in Gifu. This AKARI 26A has found a new home. WhatsApp us for something similar.",
+    "zh": "和紙配竹骨的吊燈，日本岐阜人手製作。這盞 AKARI 26A 已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Brand new"
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "全新"
+    ]
+   },
+   "category": "lighting",
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "status": "sold",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "hidePublicSku": true,
+   "variantGroup": "akari-shop",
+   "variantOrder": 9,
+   "variantLabel": {
+    "en": "26A pendant",
+    "zh": "26A 吊燈"
+   },
+   "photos": [
+    "/assets/products/akari-26a/1.jpg"
+   ],
+   "photoAlt": {
+    "en": "Isamu Noguchi AKARI 26A pendant, lit, hanging under a wood beam: a washi shade on bamboo ribbing",
+    "zh": "野口勇 AKARI 26A 和紙吊燈亮燈，掛在木樑下：和紙配竹骨燈罩"
+   }
+  },
+  {
+   "slug": "akari-22n",
+   "zhType": "和紙桌燈",
+   "featured": false,
+   "dropDate": "2026-12-06",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "name": {
+    "en": "AKARI 22N Table lamp",
+    "zh": "AKARI 22N 桌燈"
+   },
+   "model": "22N",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "description": {
+    "en": "A washi table lamp on bamboo ribbing, handmade in Gifu. This AKARI 22N has found a new home. WhatsApp us for something similar.",
+    "zh": "和紙配竹骨的桌燈，日本岐阜人手製作。這盞 AKARI 22N 已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Brand new"
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "全新"
+    ]
+   },
+   "category": "lighting",
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "status": "sold",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "hidePublicSku": true,
+   "variantGroup": "akari-shop",
+   "variantOrder": 10,
+   "variantLabel": {
+    "en": "22N table lamp",
+    "zh": "22N 桌燈"
+   },
+   "photos": [
+    "/assets/products/akari-22n/1.jpg"
+   ],
+   "photoAlt": {
+    "en": "Isamu Noguchi AKARI 22N table lamp, lit, on a wood table with books and candles: a washi shade on bamboo ribbing",
+    "zh": "野口勇 AKARI 22N 和紙桌燈亮燈，放在木桌上，旁邊有書和蠟燭：和紙配竹骨燈罩"
+   }
+  },
   {
    "slug": "rental-friendly-wall-hook",
    "zhType": "掛鈎",
