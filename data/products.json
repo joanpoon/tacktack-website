@@ -121,6 +121,194 @@
  },
  "products": [
   {
+   "slug": "akari-1a",
+   "zhType": "和紙桌燈",
+   "featured": false,
+   "dropDate": "2026-12-07",
+   "newFrom": "2026-12-07",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "variantOrder": 11,
+   "variantLabel": {
+    "en": "1A table lamp",
+    "zh": "1A 桌燈"
+   },
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "name": {
+    "en": "AKARI 1A Table lamp",
+    "zh": "AKARI 1A 桌燈"
+   },
+   "model": "1A",
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "description": {
+    "en": "AKARI 1A table lamp, washi paper over bamboo ribbing, handmade in Gifu. Brand new.",
+    "zh": "AKARI 1A 桌燈，和紙配竹骨，日本岐阜人手製作。全新。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Brand new."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "全新。"
+    ]
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 2800,
+   "photos": [
+    "/assets/products/akari-1a/1.jpg",
+    "/assets/products/akari-1a/2.jpg",
+    "/assets/products/akari-1a/3.jpg"
+   ],
+   "photoAlt": {
+    "en": "AKARI 1A table lamp, lit, on a wood cabinet",
+    "zh": "AKARI 1A 桌燈亮燈，放在木櫃上"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 1A table lamp, lit, on a wood cabinet",
+     "AKARI 1A table lamp in daylight on a wood stool beside a plant",
+     "AKARI 1A table lamp, lit, on a dark floor"
+    ],
+    "zh": [
+     "AKARI 1A 桌燈亮燈，放在木櫃上",
+     "AKARI 1A 桌燈在日光下，放在木凳上，旁邊有植物",
+     "AKARI 1A 桌燈亮燈，立在深色地面上"
+    ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Overall: Width 10\" / 25.4 cm; Height 17\" / 43.2 cm",
+     "zh": "整體尺寸：闊 10\" / 25.4 cm；高 17\" / 43.2 cm"
+    }
+   }
+  },
+  {
+   "slug": "akari-1n",
+   "zhType": "和紙桌燈",
+   "featured": false,
+   "dropDate": "2026-12-07",
+   "newFrom": "2026-12-07",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "variantOrder": 12,
+   "variantLabel": {
+    "en": "1N table lamp",
+    "zh": "1N 桌燈"
+   },
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "name": {
+    "en": "AKARI 1N Table lamp",
+    "zh": "AKARI 1N 桌燈"
+   },
+   "model": "1N",
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "description": {
+    "en": "AKARI 1N table lamp, washi paper over bamboo ribbing, handmade in Gifu. Brand new.",
+    "zh": "AKARI 1N 桌燈，和紙配竹骨，日本岐阜人手製作。全新。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Brand new."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "全新。"
+    ]
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 2700,
+   "photos": [
+    "/assets/products/akari-1n/1.jpg",
+    "/assets/products/akari-1n/2.jpg",
+    "/assets/products/akari-1n/3.jpg"
+   ],
+   "photoAlt": {
+    "en": "AKARI 1N table lamp, lit, on the floor beside a bed",
+    "zh": "AKARI 1N 桌燈亮燈，放在床邊地上"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 1N table lamp, lit, on the floor beside a bed",
+     "AKARI 1N table lamp on a cabinet against a wood wall",
+     "AKARI 1N table lamp, lit, on a side table beside a plant"
+    ],
+    "zh": [
+     "AKARI 1N 桌燈亮燈，放在床邊地上",
+     "AKARI 1N 桌燈放在木牆前的櫃子上",
+     "AKARI 1N 桌燈亮燈，放在植物旁的邊几上"
+    ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Overall: Width 9.3\" / 23.5 cm; Height 16\" / 40.6 cm",
+     "zh": "整體尺寸：闊 9.3\" / 23.5 cm；高 16\" / 40.6 cm"
+    }
+   }
+  },
+  {
    "slug": "akari-26a",
    "zhType": "和紙吊燈",
    "featured": false,
