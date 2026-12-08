@@ -143,7 +143,18 @@
     else if (isNew(p)) out.push(["new", B.neu]);
     return '<div class="badges">' + out.map(function (b) { return '<span class="badge badge-' + b[0] + '">' + esc(b[1]) + "</span>"; }).join("") + "</div>";
   }
-  function kicker(p) { return [p.brand, p.designer].filter(function (x, i, arr) { return x && arr.indexOf(x) === i; }).join(" · "); }
+  function brandLabel(key) {
+    var info = DATA && DATA.brands && DATA.brands[key];
+    var n = info && info.name;
+    return (n && L(n)) || key || "";
+  }
+  function kicker(p) {
+    var label = brandLabel(p.brand), designer = p.designer || "";
+    // Display names that already name the designer (Isamu Noguchi AKARI) stay one line.
+    if (label && designer && label.toLowerCase().indexOf(designer.toLowerCase()) < 0) return label + " · " + designer;
+    return label || designer;
+  }
+  function cardNote(p) { return L(p.cardNote); }
   function dealerNote(p) {   // brands[name].officialDealer in products.json; every status, including sold
     var info = DATA && DATA.brands && p.brand && DATA.brands[p.brand];
     var text = L(info && info.officialDealer);
@@ -169,17 +180,28 @@
   }
   function heroPhoto(p) { var ph = p.photos || [], n = p.heroPhoto || 1; return n > 0 && n <= ph.length ? ph[n - 1] : photo(p); }   // same as hero_photo()
   function sizeCm(p) { var d = p.dimensions || {}; return p.category === "lighting" ? (d.dia || d.w || 0) : 0; }   // round shades only, same as size_cm()
-  function sizeRow(p, current) {   // same as size_row() in build-pages.py
+  // Homepage size-guide set, copied from #size-guide (shapes to scale). No selling status.
+  // TT_AKARI_SIZE_ROW is assigned at the bottom of this file, before chrome() runs.
+  function sizeRow(p, current) {   // same as size_row() in build-pages.py, plus the locked AKARI set
+    var AKARI_SIZE_ROW = window.TT_AKARI_SIZE_ROW || { en: "", zh: "" };
+    if (p.brand === "AKARI" && AKARI_SIZE_ROW[lang]) {
+      var row = AKARI_SIZE_ROW[lang].replace(/ aria-current="page"/g, "");
+      var href = current ? url(current) : "";
+      if (href && row.indexOf('href="' + href + '"') >= 0)
+        row = row.replace('href="' + href + '"', 'href="' + href + '" aria-current="page"');
+      return row;
+    }
     if (p.sizeGuide === false) return "";   // different models under one brand are not a size range
-    // Shop sizes, including a sold size such as AKARI 30A. Archive slugs (-sold) stay off this row so a size is not listed twice.
+    // Archive slugs (-sold) stay off this row so a size is not listed twice. Chips never say Sold.
     var same = PRODUCTS.filter(function (x) { return x.brand === p.brand && x.model && x.sizeGuide !== false && sizeCm(x) && !/-sold$/.test(x.slug); })
       .sort(function (a, b) { return sizeCm(a) - sizeCm(b) || (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0); });
     var uniq = same.map(sizeCm).filter(function (v, i, arr) { return arr.indexOf(v) === i; });
     if (uniq.length < 2) return "";
     var big = Math.max.apply(null, uniq);
     return '<div class="sg-row">' + same.map(function (x) {
+      var price = state(x).st === "sold" ? "" : (inquire(x) && !hasPublicPrice(x) ? T().inquire : money(x.price));
       return '<a class="sg-item" href="' + url(x) + '"' + (current && x.slug === current.slug ? ' aria-current="page"' : "") + '><span class="sg-shade" style="width:' + Math.round(100 * sizeCm(x) / big) + '%" aria-hidden="true"></span>' +
-        "<strong>" + esc(x.model) + "</strong><span>Ø" + sizeCm(x) + ' cm</span><span class="sg-price">' + esc(state(x).st === "sold" ? T().badge.sold : (inquire(x) && !hasPublicPrice(x) ? T().inquire : money(x.price))) + "</span></a>";
+        "<strong>" + esc(x.model) + "</strong><span>Ø" + sizeCm(x) + " cm</span>" + (price ? '<span class="sg-price">' + esc(price) + "</span>" : "") + "</a>";
     }).join("") + "</div>";
   }
   function pdpTrust(p) {   // same as pdp_trust() in build-pages.py
@@ -214,10 +236,11 @@
   }
   function brandUrl(b) { var info = DATA && DATA.brands && DATA.brands[b]; return lp("/brand/" + ((info && info.slug) || slugify(b)) + "/"); }
   function card(p, eager) {
-    var s = state(p);
+    var s = state(p), note = cardNote(p);
     return '<article class="card' + (s.st === "sold" ? " is-sold" : "") + '"><a href="' + url(p) + '">' +
       '<div class="card-media">' + picture(photo(p), CARD_SIZES, fitAttr(p) + ' alt="' + esc(alt(p)) + '"' + photoBox(p) + (eager ? "" : ' loading="lazy"') + ' decoding="async"') + badges(p) + "</div>" +
-      '<div class="card-body">' + (kicker(p) ? '<p class="card-kicker">' + esc(kicker(p)) + "</p>" : "") + '<h3 class="card-title">' + esc(L(p.name)) + "</h3>" + (dims(p) ? '<p class="card-meta">' + esc(dims(p)) + "</p>" : "") +
+      '<div class="card-body">' + (kicker(p) ? '<p class="card-kicker">' + esc(kicker(p)) + "</p>" : "") + '<h3 class="card-title">' + esc(L(p.name)) + "</h3>" +
+      (note ? '<p class="card-condition">' + esc(note) + "</p>" : "") +
       '<p class="card-price">' + priceHtml(p) + "</p></div></a></article>";
   }
   /* sig(): a fingerprint of what a grid shows. The build writes the same value into data-sig, so a pre-rendered grid is
@@ -245,7 +268,7 @@
     var t = T(), zh = lang === "zh";
     var brands = [
       ["&Tradition", "andtradition", "&Tradition"],
-      ["Isamu Noguchi AKARI", "isamu-noguchi-akari", "野口勇 AKARI"],
+      ["Isamu Noguchi AKARI", "isamu-noguchi-akari", "野口勇 Isamu Noguchi AKARI"],
       ["NouNou", "nounou", "NouNou"],
       ["DULTON", "dulton", "DULTON"],
       ["Heller", "heller", "Heller"],
@@ -266,7 +289,7 @@
   }
   function finalNote(p) { var g = gradeOf(p); return g && g !== "brand-new" ? '<p class="final-note">' + esc(T().finalNote) + "</p>" : ""; }
   function sig(list) {
-    return hash(list.map(function (p) { var s = state(p); var sold = s.st === "sold"; var unpriced = inquire(p) && !hasPublicPrice(p); return [p.slug, s.st, isNew(p) ? 1 : 0, sold ? 0 : (unpriced ? "inquire" : (p.price || 0)), p.retailPrice && !sold ? p.retailPrice : "", L(p.name), photo(p)].join(":"); }).join("|"));
+    return hash(list.map(function (p) { var s = state(p); var sold = s.st === "sold"; var unpriced = inquire(p) && !hasPublicPrice(p); return [p.slug, s.st, isNew(p) ? 1 : 0, sold ? 0 : (unpriced ? "inquire" : (p.price || 0)), p.retailPrice && !sold ? p.retailPrice : "", L(p.name), cardNote(p), photo(p)].join(":"); }).join("|"));
   }
   function grid(el, list, eager) {
     if (!el) return;
@@ -315,10 +338,10 @@
 
     $$("[data-cat-count]").forEach(function (el) {
       var k = el.getAttribute("data-cat-count"), n = active.filter(function (p) { return p.category === k; }).length;
-      var txt = T().pieces(n);
-      if (el.textContent !== txt) el.textContent = txt;
       // Storage shows from the first listed piece. Other categories wait for MIN_CATEGORY_PIECES. Sofas at 0 stay hidden.
-      var tile = el.closest(".cat"), on = n >= (k === "storage" ? 1 : MIN_CAT); if (tile && tile.hidden === on) tile.hidden = !on;
+      // The count itself stays off the public tile (no stock quantity).
+      var tile = el.classList.contains("cat") ? el : el.closest(".cat");
+      var on = n >= (k === "storage" ? 1 : MIN_CAT); if (tile && tile.hidden === on) tile.hidden = !on;
     });
     var cs = $("#cat-section"); if (cs) { var anyCat = $$("[data-cat-count]").some(function (el) { return !el.closest(".cat").hidden; }); if (cs.hidden === anyCat) cs.hidden = !anyCat; }
     var sg = $("#size-section"), sp = active.filter(function (p) { return sizeRow(p); })[0];   // show the homepage guide once the lamps are live
@@ -330,15 +353,14 @@
     var brands = {};
     PRODUCTS.forEach(function (p) { if (state(p).st === "sold" || !p.brand) return; var k = p.brand; if (!brands[k]) brands[k] = { brand: k, designers: [], n: 0 }; brands[k].n++; if (p.designer && brands[k].designers.indexOf(p.designer) < 0) brands[k].designers.push(p.designer); });
     // Locked strip order. Counts still come from listed (not sold) pieces. Ring-a-Date sits next to Heller.
-    var BRAND_ORDER = ["&Tradition", "AKARI", "NouNou", "DULTON", "Heller", "Ring-a-Date", "Herman Miller", "HAY", "Yoshitomo Nara"];
+    var BRAND_ORDER = ["&Tradition", "AKARI", "NouNou", "DULTON", "Heller", "Ring-a-Date", "Herman Miller", "HAY", "Yoshitomo Nara", "ferm LIVING", "Miyoshi", "Vitra Design Museum"];
     setHTML($("#brand-row"), Object.keys(brands).sort(function (a, b) {
       var ia = BRAND_ORDER.indexOf(a), ib = BRAND_ORDER.indexOf(b);
       if (ia < 0) ia = BRAND_ORDER.length;
       if (ib < 0) ib = BRAND_ORDER.length;
       return ia - ib || a.localeCompare(b);
     }).map(function (k) {
-      var b = brands[k];
-      return '<a class="brand-pill" href="' + brandUrl(k) + '"><strong>' + esc(k) + "</strong><span>" + esc(b.designers.join(", ") || T().pieces(b.n)) + "</span></a>";
+      return '<a class="brand-line" href="' + brandUrl(k) + '"><strong>' + esc(brandLabel(k)) + "</strong></a>";
     }).join(""));
 
     var sold = PRODUCTS.filter(function (p) { return state(p).st === "sold"; }).sort(byNewest);
@@ -407,18 +429,17 @@
     var cats = ["lighting", "seating", "sofas", "storage", "tables", "decor"];
     var counts = {}; PRODUCTS.forEach(function (p) { if (state(p).st !== "sold") counts[p.category] = (counts[p.category] || 0) + 1; });
     setHTML($("#cat-chips"), [["", t.all]].concat(cats.filter(function (c) { return (counts[c] || 0) >= MIN_CAT || c === f.category; }).map(function (c) { return [c, t.cat[c]]; })).map(function (c) {
-      var n = c[0] ? counts[c[0]] || 0 : PRODUCTS.filter(function (p) { return state(p).st !== "sold"; }).length;
-      return '<button type="button" class="chip-btn" data-cat="' + c[0] + '" aria-pressed="' + (f.category === c[0]) + '">' + esc(c[1]) + '<span class="n">' + n + "</span></button>";
+      return '<button type="button" class="chip-btn" data-cat="' + c[0] + '" aria-pressed="' + (f.category === c[0]) + '">' + esc(c[1]) + "</button>";
     }).join(""));
     var names = {}; PRODUCTS.forEach(function (p) { if (p.brand) names[p.brand] = 1; if (p.designer) names[p.designer] = 1; });
-    options($("#f-brand"), [["", t.all]].concat(Object.keys(names).sort().map(function (n) { return [n, n]; })), f.brand);
+    options($("#f-brand"), [["", t.all]].concat(Object.keys(names).sort().map(function (n) { return [n, (DATA.brands && DATA.brands[n]) ? brandLabel(n) : n]; })), f.brand);
     options($("#f-status"), ["active", "available", "pre-order", "on-hold", "sold", "all"].map(function (k) { return [k, t.status[k]]; }), f.status);
     options($("#f-price"), ["any", "u500", "500-1500", "1500-5000", "o5000"].map(function (k) { return [k, t.price[k]]; }), f.price);
     options($("#f-sort"), ["newest", "price-asc", "price-desc", "brand"].map(function (k) { return [k, t.sort[k]]; }), f.sort);
     var list = applyFilters(PRODUCTS, f);
     // Default shop view leads with the pinned New this week rail, then everything else.
     if (f.sort === "newest" && !f.category && !f.brand && f.price === "any" && f.status === "active") list = pinDrop(list);
-    var rc = $("#result-count"), rtx = t.results(list.length); if (rc.textContent !== rtx) rc.textContent = rtx;
+    var rc = $("#result-count"); if (rc && rc.textContent) rc.textContent = "";
     var dirty = f.category || f.brand || f.status !== "active" || f.price !== "any";
     $("#reset").hidden = !dirty;
     var g = $("#shop-grid");
@@ -513,7 +534,7 @@
     var stockKey = s.st === "sold" ? "sold" : inquire(p) ? "inquire" : preorderOpen(p) ? "onHoldPreorder" : s.st === "on-hold" ? "onHold" : s.st === "pre-order" ? "preorder" : "available";
     var stockLine = L(p.stockNote) || t.stock[stockKey];
     var specs = [
-      [t.labels.designer, p.designer], [t.labels.brand, p.brand, p.brand && DATA.brands && DATA.brands[p.brand] ? brandUrl(p.brand) : ""], [t.labels.model, p.model], [t.labels.year, L(p.year)],
+      [t.labels.designer, p.designer], [t.labels.brand, p.brand ? brandLabel(p.brand) : "", p.brand && DATA.brands && DATA.brands[p.brand] ? brandUrl(p.brand) : ""], [t.labels.model, p.model], [t.labels.year, L(p.year)],
       [t.labels.colour, L(p.colour)], [t.labels.material, L(p.material)], [t.labels.origin, L(p.origin)], [t.labels.dims, specDims(p)],
       [t.labels.weight, p.dimensions && p.dimensions.weightKg ? "≈ " + p.dimensions.weightKg + " kg" : ""],
       [t.labels.sku, waSku(p)]
@@ -549,13 +570,13 @@
           '<section class="block"><h2>' + esc(t.labels.specs) + '</h2><dl class="specs">' + specs.map(function (r) { return "<dt>" + esc(r[0]) + "</dt><dd>" + (r[2] ? '<a href="' + r[2] + '">' + esc(r[1]) + "</a>" : esc(r[1])) + "</dd>"; }).join("") + "</dl></section>" +
           (details.length ? '<section class="block"><h2>' + esc(t.labels.details) + '</h2><ul class="ticks">' + details.map(function (d) { return "<li>" + esc(d) + "</li>"; }).join("") + "</ul></section>" : "") +
           addonBlock(p) +
-          (sizeRow(p, p) && state(p).st !== "sold" ? '<section class="block size-block"><h2>' + esc(t.sizeTitle(p.brand || "")) + "</h2>" + sizeRow(p, p) + '<p class="fine">' + esc(t.sizeNote) + "</p></section>" : "") +
+          (sizeRow(p, p) ? '<section class="block size-block"><h2>' + esc(p.brand === "AKARI" ? (lang === "zh" ? "選哪個 AKARI 尺寸？" : "Which AKARI size?") : t.sizeTitle(p.brand || "")) + "</h2>" + sizeRow(p, p) + '<p class="fine">' + esc(t.sizeNote) + "</p></section>" : "") +
           '<section class="block"><h2>' + esc(t.labels.fulfilment) + "</h2><p>" + esc(inquire(p) ? t.fulfil.inquire : (s.st === "pre-order" || preorderOpen(p) ? (p.stockNote && t.fulfil.preorderNoted ? t.fulfil.preorderNoted : t.fulfil.preorder) : (t.fulfil[p.fulfilment] || t.fulfil.both))) + ' <a href="' + lp("/delivery/") + '">' + esc(t.fulfilMore) + '</a></p><p class="install-note">' + esc(t.install) + "</p></section>" +
           '<section class="block"><h2>' + esc(t.labels.policy) + '</h2><p id="policy-text">' + esc(policyText(p)) + '</p><p><a class="text-link" href="' + lp("/how-to-buy/") + '">' + esc(t.policy.more) + " →</a></p></section>" +
         "</div>" +
       "</div>" +
       (story ? '<section class="section-tight"><div class="story"><div><p class="eyebrow">' + esc(t.labels.story) + "</p><h2>" + esc(L(story.title)) + "</h2></div><p>" + esc(L(story.body)) + "</p></div></section>" : "") +
-      '<section class="section-tight" id="more"><div class="section-head"><h2>' + esc(rel.same.length >= 4 && p.brand ? t.more(p.brand) : t.alsoLike) + '</h2><span>' + (p.brand && DATA.brands && DATA.brands[p.brand] ? '<a class="text-link" href="' + brandUrl(p.brand) + '">' + esc(t.more(p.brand)) + " →</a> · " : "") + '<a class="text-link" href="' + lp("/shop/") + '">' + esc(t.shopAll) + " →</a></span></div><div class=\"grid grid-4\">" + rel.more.map(function (x) { return card(x); }).join("") + "</div></section>" +
+      '<section class="section-tight" id="more"><div class="section-head"><h2>' + esc(rel.same.length >= 4 && p.brand ? t.more(brandLabel(p.brand)) : t.alsoLike) + '</h2><span>' + (p.brand && DATA.brands && DATA.brands[p.brand] ? '<a class="text-link" href="' + brandUrl(p.brand) + '">' + esc(t.more(brandLabel(p.brand))) + " →</a> · " : "") + '<a class="text-link" href="' + lp("/shop/") + '">' + esc(t.shopAll) + " →</a></span></div><div class=\"grid grid-4\">" + rel.more.map(function (x) { return card(x); }).join("") + "</div></section>" +
       discoverLinks(p) +
       '<div class="sticky-cta" id="sticky-cta"><div class="p">' + (s.st === "sold" ? esc(t.badge.sold) : (inquire(p) && !hasPublicPrice(p) ? esc(t.inquire) : money(p.price))) + "<small>" + esc(name) + '</small></div><a class="btn" href="' + cta.href + '" target="_blank" rel="noopener">' + WA_ICON + "WhatsApp</a></div>";
   }
@@ -644,6 +665,7 @@
     waStatic();
   }
 
+  window.TT_AKARI_SIZE_ROW = {"en":"<div class=\"sg-row\"><a class=\"sg-item\" href=\"/brand/isamu-noguchi-akari/\"><span class=\"sg-shade sg-table\" style=\"width:46.2%\" aria-hidden=\"true\"><svg viewBox=\"0 0 254 432\" focusable=\"false\"><defs><radialGradient id=\"sg-paper-table\" cx=\"40%\" cy=\"34%\" r=\"72%\"><stop offset=\"0\" stop-color=\"#fffaf0\"/><stop offset=\".4\" stop-color=\"#fffaf0\"/><stop offset=\".74\" stop-color=\"#f4e6c8\"/><stop offset=\"1\" stop-color=\"#e8d3a8\"/></radialGradient><clipPath id=\"sg-clip-table\"><path d=\"M 127.0 36.0 L 129.7 36.2 L 132.4 36.8 L 135.1 37.6 L 137.8 38.7 L 140.5 39.8 L 143.2 41.0 L 145.9 42.2 L 148.7 43.5 L 151.4 44.9 L 154.1 46.4 L 156.8 48.1 L 159.5 49.9 L 162.2 51.8 L 164.8 53.9 L 167.5 56.0 L 170.1 58.4 L 172.9 60.9 L 175.7 63.8 L 178.7 67.0 L 181.7 70.4 L 184.9 74.1 L 188.0 77.9 L 191.2 81.9 L 194.3 86.0 L 197.4 90.3 L 200.6 94.7 L 203.7 99.2 L 206.8 104.0 L 209.9 108.8 L 212.8 113.8 L 215.7 119.1 L 218.6 124.5 L 221.4 130.2 L 224.1 135.9 L 226.7 141.6 L 229.1 147.2 L 231.4 152.8 L 233.6 158.3 L 235.8 163.9 L 237.7 169.4 L 239.3 175.0 L 240.7 180.6 L 241.7 186.1 L 242.4 191.7 L 242.9 197.2 L 243.1 202.8 L 243.1 208.4 L 243.0 213.9 L 242.7 219.5 L 242.3 225.2 L 241.7 230.9 L 240.9 236.6 L 239.8 242.0 L 238.4 247.3 L 236.8 252.3 L 235.0 257.2 L 233.0 261.9 L 230.6 266.4 L 227.8 270.8 L 224.4 275.1 L 220.4 279.2 L 215.8 283.3 L 210.8 287.2 L 205.5 290.8 L 199.9 294.2 L 194.3 297.3 L 188.4 300.1 L 182.2 302.5 L 175.7 304.7 L 169.3 306.6 L 163.0 308.3 L 157.2 309.8 L 151.7 311.1 L 146.6 312.1 L 141.6 313.0 L 136.8 313.5 L 131.9 313.9 L 127.0 314.0 L 122.1 313.9 L 117.2 313.5 L 112.4 313.0 L 107.4 312.1 L 102.3 311.1 L 96.8 309.8 L 91.0 308.3 L 84.7 306.6 L 78.3 304.7 L 71.8 302.5 L 65.6 300.1 L 59.7 297.3 L 54.1 294.2 L 48.5 290.8 L 43.2 287.2 L 38.2 283.3 L 33.6 279.2 L 29.6 275.1 L 26.2 270.8 L 23.4 266.4 L 21.0 261.9 L 19.0 257.2 L 17.2 252.3 L 15.6 247.3 L 14.2 242.0 L 13.1 236.6 L 12.3 230.9 L 11.7 225.2 L 11.3 219.5 L 11.0 213.9 L 10.9 208.4 L 10.9 202.8 L 11.1 197.2 L 11.6 191.7 L 12.3 186.1 L 13.3 180.6 L 14.7 175.0 L 16.3 169.4 L 18.3 163.9 L 20.4 158.3 L 22.6 152.8 L 24.9 147.2 L 27.3 141.6 L 29.9 135.9 L 32.6 130.2 L 35.4 124.5 L 38.3 119.1 L 41.2 113.8 L 44.1 108.8 L 47.2 104.0 L 50.3 99.2 L 53.4 94.7 L 56.6 90.3 L 59.7 86.0 L 62.8 81.9 L 66.0 77.9 L 69.1 74.1 L 72.3 70.4 L 75.3 67.0 L 78.3 63.8 L 81.1 60.9 L 83.9 58.4 L 86.5 56.0 L 89.2 53.9 L 91.8 51.8 L 94.5 49.9 L 97.2 48.1 L 99.9 46.4 L 102.6 44.9 L 105.3 43.5 L 108.1 42.2 L 110.8 41.0 L 113.5 39.8 L 116.2 38.7 L 118.9 37.6 L 121.6 36.8 L 124.3 36.2 Z\"/></clipPath></defs><path d=\"M 127.0 36.0 L 129.7 36.2 L 132.4 36.8 L 135.1 37.6 L 137.8 38.7 L 140.5 39.8 L 143.2 41.0 L 145.9 42.2 L 148.7 43.5 L 151.4 44.9 L 154.1 46.4 L 156.8 48.1 L 159.5 49.9 L 162.2 51.8 L 164.8 53.9 L 167.5 56.0 L 170.1 58.4 L 172.9 60.9 L 175.7 63.8 L 178.7 67.0 L 181.7 70.4 L 184.9 74.1 L 188.0 77.9 L 191.2 81.9 L 194.3 86.0 L 197.4 90.3 L 200.6 94.7 L 203.7 99.2 L 206.8 104.0 L 209.9 108.8 L 212.8 113.8 L 215.7 119.1 L 218.6 124.5 L 221.4 130.2 L 224.1 135.9 L 226.7 141.6 L 229.1 147.2 L 231.4 152.8 L 233.6 158.3 L 235.8 163.9 L 237.7 169.4 L 239.3 175.0 L 240.7 180.6 L 241.7 186.1 L 242.4 191.7 L 242.9 197.2 L 243.1 202.8 L 243.1 208.4 L 243.0 213.9 L 242.7 219.5 L 242.3 225.2 L 241.7 230.9 L 240.9 236.6 L 239.8 242.0 L 238.4 247.3 L 236.8 252.3 L 235.0 257.2 L 233.0 261.9 L 230.6 266.4 L 227.8 270.8 L 224.4 275.1 L 220.4 279.2 L 215.8 283.3 L 210.8 287.2 L 205.5 290.8 L 199.9 294.2 L 194.3 297.3 L 188.4 300.1 L 182.2 302.5 L 175.7 304.7 L 169.3 306.6 L 163.0 308.3 L 157.2 309.8 L 151.7 311.1 L 146.6 312.1 L 141.6 313.0 L 136.8 313.5 L 131.9 313.9 L 127.0 314.0 L 122.1 313.9 L 117.2 313.5 L 112.4 313.0 L 107.4 312.1 L 102.3 311.1 L 96.8 309.8 L 91.0 308.3 L 84.7 306.6 L 78.3 304.7 L 71.8 302.5 L 65.6 300.1 L 59.7 297.3 L 54.1 294.2 L 48.5 290.8 L 43.2 287.2 L 38.2 283.3 L 33.6 279.2 L 29.6 275.1 L 26.2 270.8 L 23.4 266.4 L 21.0 261.9 L 19.0 257.2 L 17.2 252.3 L 15.6 247.3 L 14.2 242.0 L 13.1 236.6 L 12.3 230.9 L 11.7 225.2 L 11.3 219.5 L 11.0 213.9 L 10.9 208.4 L 10.9 202.8 L 11.1 197.2 L 11.6 191.7 L 12.3 186.1 L 13.3 180.6 L 14.7 175.0 L 16.3 169.4 L 18.3 163.9 L 20.4 158.3 L 22.6 152.8 L 24.9 147.2 L 27.3 141.6 L 29.9 135.9 L 32.6 130.2 L 35.4 124.5 L 38.3 119.1 L 41.2 113.8 L 44.1 108.8 L 47.2 104.0 L 50.3 99.2 L 53.4 94.7 L 56.6 90.3 L 59.7 86.0 L 62.8 81.9 L 66.0 77.9 L 69.1 74.1 L 72.3 70.4 L 75.3 67.0 L 78.3 63.8 L 81.1 60.9 L 83.9 58.4 L 86.5 56.0 L 89.2 53.9 L 91.8 51.8 L 94.5 49.9 L 97.2 48.1 L 99.9 46.4 L 102.6 44.9 L 105.3 43.5 L 108.1 42.2 L 110.8 41.0 L 113.5 39.8 L 116.2 38.7 L 118.9 37.6 L 121.6 36.8 L 124.3 36.2 Z\" fill=\"url(#sg-paper-table)\" stroke=\"#4B2E21\" stroke-opacity=\".3\" stroke-width=\"2.2\"/><g clip-path=\"url(#sg-clip-table)\" fill=\"none\" stroke=\"#4B2E21\" stroke-opacity=\".18\" stroke-width=\"1.2\"><path d=\"M30 110Q127 104 224 110\"/><path d=\"M14 164Q127 156 240 164\"/><path d=\"M10 216Q127 206 244 216\"/><path d=\"M16 266Q127 258 238 266\"/></g><path d=\"M115 42C115 16 139 16 139 42\" fill=\"none\" stroke=\"#2A211C\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"#2A211C\" stroke-width=\"3.1\" stroke-linecap=\"round\"><path d=\"M127 306L50 422\"/><path d=\"M127 306L204 422\"/><path d=\"M127 302L127 422\"/></g><g fill=\"#2A211C\"><circle cx=\"50\" cy=\"424\" r=\"3.8\"/><circle cx=\"204\" cy=\"424\" r=\"3.8\"/><circle cx=\"127\" cy=\"424\" r=\"3.8\"/></g></svg></span><strong>Table lamps</strong><span>25.4 × 43.2 cm</span></a><a class=\"sg-item\" href=\"/item/akari-30a/\"><span class=\"sg-shade\" style=\"width:54.5%\" aria-hidden=\"true\"></span><strong>30A</strong><span>Ø30 cm</span></a><a class=\"sg-item\" href=\"/item/akari-40dl/\"><span class=\"sg-shade sg-drum\" style=\"width:69.3%\" aria-hidden=\"true\"><svg viewBox=\"0 0 381 419\" focusable=\"false\"><defs><radialGradient id=\"sg-paper-drum\" cx=\"42%\" cy=\"38%\" r=\"68%\"><stop offset=\"0\" stop-color=\"#fffaf0\"/><stop offset=\".38\" stop-color=\"#fffaf0\"/><stop offset=\".72\" stop-color=\"#f4e6c8\"/><stop offset=\"1\" stop-color=\"#e8d3a8\"/></radialGradient><clipPath id=\"sg-clip-drum\"><ellipse cx=\"190.5\" cy=\"209.5\" rx=\"184\" ry=\"202.3\"/></clipPath></defs><ellipse cx=\"190.5\" cy=\"209.5\" rx=\"184\" ry=\"202.3\" fill=\"url(#sg-paper-drum)\" stroke=\"#4B2E21\" stroke-opacity=\".3\" stroke-width=\"2.4\"/><g clip-path=\"url(#sg-clip-drum)\" fill=\"none\" stroke=\"#4B2E21\" stroke-opacity=\".2\" stroke-width=\"1.3\"><path d=\"M29.1 112.4Q190.5 105.4 351.9 112.4\"/><path d=\"M11.9 160.9Q190.5 153.9 369.1 160.9\"/><path d=\"M6.5 209.5Q190.5 202.5 374.5 209.5\"/><path d=\"M11.9 258.1Q190.5 251.1 369.1 258.1\"/><path d=\"M29.1 306.6Q190.5 299.6 351.9 306.6\"/></g></svg></span><strong>40DL</strong><span>Ø38.1 × 41.9 cm</span></a><a class=\"sg-item\" href=\"/item/akari-45a/\"><span class=\"sg-shade\" style=\"width:81.8%\" aria-hidden=\"true\"></span><strong>45A</strong><span>Ø45 cm</span></a><a class=\"sg-item\" href=\"/item/akari-55d/\"><span class=\"sg-shade\" style=\"width:100%\" aria-hidden=\"true\"></span><strong>55D</strong><span>Ø55 cm</span></a></div>","zh":"<div class=\"sg-row\"><a class=\"sg-item\" href=\"/zh/brand/isamu-noguchi-akari/\"><span class=\"sg-shade sg-table\" style=\"width:46.2%\" aria-hidden=\"true\"><svg viewBox=\"0 0 254 432\" focusable=\"false\"><defs><radialGradient id=\"sg-paper-table\" cx=\"40%\" cy=\"34%\" r=\"72%\"><stop offset=\"0\" stop-color=\"#fffaf0\"/><stop offset=\".4\" stop-color=\"#fffaf0\"/><stop offset=\".74\" stop-color=\"#f4e6c8\"/><stop offset=\"1\" stop-color=\"#e8d3a8\"/></radialGradient><clipPath id=\"sg-clip-table\"><path d=\"M 127.0 36.0 L 129.7 36.2 L 132.4 36.8 L 135.1 37.6 L 137.8 38.7 L 140.5 39.8 L 143.2 41.0 L 145.9 42.2 L 148.7 43.5 L 151.4 44.9 L 154.1 46.4 L 156.8 48.1 L 159.5 49.9 L 162.2 51.8 L 164.8 53.9 L 167.5 56.0 L 170.1 58.4 L 172.9 60.9 L 175.7 63.8 L 178.7 67.0 L 181.7 70.4 L 184.9 74.1 L 188.0 77.9 L 191.2 81.9 L 194.3 86.0 L 197.4 90.3 L 200.6 94.7 L 203.7 99.2 L 206.8 104.0 L 209.9 108.8 L 212.8 113.8 L 215.7 119.1 L 218.6 124.5 L 221.4 130.2 L 224.1 135.9 L 226.7 141.6 L 229.1 147.2 L 231.4 152.8 L 233.6 158.3 L 235.8 163.9 L 237.7 169.4 L 239.3 175.0 L 240.7 180.6 L 241.7 186.1 L 242.4 191.7 L 242.9 197.2 L 243.1 202.8 L 243.1 208.4 L 243.0 213.9 L 242.7 219.5 L 242.3 225.2 L 241.7 230.9 L 240.9 236.6 L 239.8 242.0 L 238.4 247.3 L 236.8 252.3 L 235.0 257.2 L 233.0 261.9 L 230.6 266.4 L 227.8 270.8 L 224.4 275.1 L 220.4 279.2 L 215.8 283.3 L 210.8 287.2 L 205.5 290.8 L 199.9 294.2 L 194.3 297.3 L 188.4 300.1 L 182.2 302.5 L 175.7 304.7 L 169.3 306.6 L 163.0 308.3 L 157.2 309.8 L 151.7 311.1 L 146.6 312.1 L 141.6 313.0 L 136.8 313.5 L 131.9 313.9 L 127.0 314.0 L 122.1 313.9 L 117.2 313.5 L 112.4 313.0 L 107.4 312.1 L 102.3 311.1 L 96.8 309.8 L 91.0 308.3 L 84.7 306.6 L 78.3 304.7 L 71.8 302.5 L 65.6 300.1 L 59.7 297.3 L 54.1 294.2 L 48.5 290.8 L 43.2 287.2 L 38.2 283.3 L 33.6 279.2 L 29.6 275.1 L 26.2 270.8 L 23.4 266.4 L 21.0 261.9 L 19.0 257.2 L 17.2 252.3 L 15.6 247.3 L 14.2 242.0 L 13.1 236.6 L 12.3 230.9 L 11.7 225.2 L 11.3 219.5 L 11.0 213.9 L 10.9 208.4 L 10.9 202.8 L 11.1 197.2 L 11.6 191.7 L 12.3 186.1 L 13.3 180.6 L 14.7 175.0 L 16.3 169.4 L 18.3 163.9 L 20.4 158.3 L 22.6 152.8 L 24.9 147.2 L 27.3 141.6 L 29.9 135.9 L 32.6 130.2 L 35.4 124.5 L 38.3 119.1 L 41.2 113.8 L 44.1 108.8 L 47.2 104.0 L 50.3 99.2 L 53.4 94.7 L 56.6 90.3 L 59.7 86.0 L 62.8 81.9 L 66.0 77.9 L 69.1 74.1 L 72.3 70.4 L 75.3 67.0 L 78.3 63.8 L 81.1 60.9 L 83.9 58.4 L 86.5 56.0 L 89.2 53.9 L 91.8 51.8 L 94.5 49.9 L 97.2 48.1 L 99.9 46.4 L 102.6 44.9 L 105.3 43.5 L 108.1 42.2 L 110.8 41.0 L 113.5 39.8 L 116.2 38.7 L 118.9 37.6 L 121.6 36.8 L 124.3 36.2 Z\"/></clipPath></defs><path d=\"M 127.0 36.0 L 129.7 36.2 L 132.4 36.8 L 135.1 37.6 L 137.8 38.7 L 140.5 39.8 L 143.2 41.0 L 145.9 42.2 L 148.7 43.5 L 151.4 44.9 L 154.1 46.4 L 156.8 48.1 L 159.5 49.9 L 162.2 51.8 L 164.8 53.9 L 167.5 56.0 L 170.1 58.4 L 172.9 60.9 L 175.7 63.8 L 178.7 67.0 L 181.7 70.4 L 184.9 74.1 L 188.0 77.9 L 191.2 81.9 L 194.3 86.0 L 197.4 90.3 L 200.6 94.7 L 203.7 99.2 L 206.8 104.0 L 209.9 108.8 L 212.8 113.8 L 215.7 119.1 L 218.6 124.5 L 221.4 130.2 L 224.1 135.9 L 226.7 141.6 L 229.1 147.2 L 231.4 152.8 L 233.6 158.3 L 235.8 163.9 L 237.7 169.4 L 239.3 175.0 L 240.7 180.6 L 241.7 186.1 L 242.4 191.7 L 242.9 197.2 L 243.1 202.8 L 243.1 208.4 L 243.0 213.9 L 242.7 219.5 L 242.3 225.2 L 241.7 230.9 L 240.9 236.6 L 239.8 242.0 L 238.4 247.3 L 236.8 252.3 L 235.0 257.2 L 233.0 261.9 L 230.6 266.4 L 227.8 270.8 L 224.4 275.1 L 220.4 279.2 L 215.8 283.3 L 210.8 287.2 L 205.5 290.8 L 199.9 294.2 L 194.3 297.3 L 188.4 300.1 L 182.2 302.5 L 175.7 304.7 L 169.3 306.6 L 163.0 308.3 L 157.2 309.8 L 151.7 311.1 L 146.6 312.1 L 141.6 313.0 L 136.8 313.5 L 131.9 313.9 L 127.0 314.0 L 122.1 313.9 L 117.2 313.5 L 112.4 313.0 L 107.4 312.1 L 102.3 311.1 L 96.8 309.8 L 91.0 308.3 L 84.7 306.6 L 78.3 304.7 L 71.8 302.5 L 65.6 300.1 L 59.7 297.3 L 54.1 294.2 L 48.5 290.8 L 43.2 287.2 L 38.2 283.3 L 33.6 279.2 L 29.6 275.1 L 26.2 270.8 L 23.4 266.4 L 21.0 261.9 L 19.0 257.2 L 17.2 252.3 L 15.6 247.3 L 14.2 242.0 L 13.1 236.6 L 12.3 230.9 L 11.7 225.2 L 11.3 219.5 L 11.0 213.9 L 10.9 208.4 L 10.9 202.8 L 11.1 197.2 L 11.6 191.7 L 12.3 186.1 L 13.3 180.6 L 14.7 175.0 L 16.3 169.4 L 18.3 163.9 L 20.4 158.3 L 22.6 152.8 L 24.9 147.2 L 27.3 141.6 L 29.9 135.9 L 32.6 130.2 L 35.4 124.5 L 38.3 119.1 L 41.2 113.8 L 44.1 108.8 L 47.2 104.0 L 50.3 99.2 L 53.4 94.7 L 56.6 90.3 L 59.7 86.0 L 62.8 81.9 L 66.0 77.9 L 69.1 74.1 L 72.3 70.4 L 75.3 67.0 L 78.3 63.8 L 81.1 60.9 L 83.9 58.4 L 86.5 56.0 L 89.2 53.9 L 91.8 51.8 L 94.5 49.9 L 97.2 48.1 L 99.9 46.4 L 102.6 44.9 L 105.3 43.5 L 108.1 42.2 L 110.8 41.0 L 113.5 39.8 L 116.2 38.7 L 118.9 37.6 L 121.6 36.8 L 124.3 36.2 Z\" fill=\"url(#sg-paper-table)\" stroke=\"#4B2E21\" stroke-opacity=\".3\" stroke-width=\"2.2\"/><g clip-path=\"url(#sg-clip-table)\" fill=\"none\" stroke=\"#4B2E21\" stroke-opacity=\".18\" stroke-width=\"1.2\"><path d=\"M30 110Q127 104 224 110\"/><path d=\"M14 164Q127 156 240 164\"/><path d=\"M10 216Q127 206 244 216\"/><path d=\"M16 266Q127 258 238 266\"/></g><path d=\"M115 42C115 16 139 16 139 42\" fill=\"none\" stroke=\"#2A211C\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"#2A211C\" stroke-width=\"3.1\" stroke-linecap=\"round\"><path d=\"M127 306L50 422\"/><path d=\"M127 306L204 422\"/><path d=\"M127 302L127 422\"/></g><g fill=\"#2A211C\"><circle cx=\"50\" cy=\"424\" r=\"3.8\"/><circle cx=\"204\" cy=\"424\" r=\"3.8\"/><circle cx=\"127\" cy=\"424\" r=\"3.8\"/></g></svg></span><strong>檯燈</strong><span>25.4 × 43.2 cm</span></a><a class=\"sg-item\" href=\"/zh/item/akari-30a/\"><span class=\"sg-shade\" style=\"width:54.5%\" aria-hidden=\"true\"></span><strong>30A</strong><span>Ø30 cm</span></a><a class=\"sg-item\" href=\"/zh/item/akari-40dl/\"><span class=\"sg-shade sg-drum\" style=\"width:69.3%\" aria-hidden=\"true\"><svg viewBox=\"0 0 381 419\" focusable=\"false\"><defs><radialGradient id=\"sg-paper-drum\" cx=\"42%\" cy=\"38%\" r=\"68%\"><stop offset=\"0\" stop-color=\"#fffaf0\"/><stop offset=\".38\" stop-color=\"#fffaf0\"/><stop offset=\".72\" stop-color=\"#f4e6c8\"/><stop offset=\"1\" stop-color=\"#e8d3a8\"/></radialGradient><clipPath id=\"sg-clip-drum\"><ellipse cx=\"190.5\" cy=\"209.5\" rx=\"184\" ry=\"202.3\"/></clipPath></defs><ellipse cx=\"190.5\" cy=\"209.5\" rx=\"184\" ry=\"202.3\" fill=\"url(#sg-paper-drum)\" stroke=\"#4B2E21\" stroke-opacity=\".3\" stroke-width=\"2.4\"/><g clip-path=\"url(#sg-clip-drum)\" fill=\"none\" stroke=\"#4B2E21\" stroke-opacity=\".2\" stroke-width=\"1.3\"><path d=\"M29.1 112.4Q190.5 105.4 351.9 112.4\"/><path d=\"M11.9 160.9Q190.5 153.9 369.1 160.9\"/><path d=\"M6.5 209.5Q190.5 202.5 374.5 209.5\"/><path d=\"M11.9 258.1Q190.5 251.1 369.1 258.1\"/><path d=\"M29.1 306.6Q190.5 299.6 351.9 306.6\"/></g></svg></span><strong>40DL</strong><span>Ø38.1 × 41.9 cm</span></a><a class=\"sg-item\" href=\"/zh/item/akari-45a/\"><span class=\"sg-shade\" style=\"width:81.8%\" aria-hidden=\"true\"></span><strong>45A</strong><span>Ø45 cm</span></a><a class=\"sg-item\" href=\"/zh/item/akari-55d/\"><span class=\"sg-shade\" style=\"width:100%\" aria-hidden=\"true\"></span><strong>55D</strong><span>Ø55 cm</span></a></div>"};
   chrome();
   var needs = { home: renderHome, shop: renderShop, sold: renderSold, product: renderProduct, list: renderList };
   if (needs[page] || $("[data-cat-link]")) {
