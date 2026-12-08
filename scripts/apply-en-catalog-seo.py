@@ -75,6 +75,14 @@ PAGES = {
         "&Tradition Mist AP15 pendant, Hong Kong | Tack, tack!",
         None,
     ),
+    "item/heller-swell-mini-blue/index.html": (
+        "Sold: Heller Swell Mini · Blue | Tack, tack!",
+        "Heller Swell Mini in Blue has found a new home. WhatsApp us for something similar.",
+    ),
+    "item/heller-swell-mini-red-orange/index.html": (
+        "Sold: Heller Swell Mini · Red Orange | Tack, tack!",
+        "Heller Swell Mini in Red Orange has found a new home. WhatsApp us for something similar.",
+    ),
     "item/hay-tint-wineglass-clear/index.html": (
         None,
         "HAY Tint wine glasses, set of two, clear. Brand new, with the original box. Sold at Tack, tack! in Hong Kong. No price is shown. WhatsApp +852 6507 0791.",

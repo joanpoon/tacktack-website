@@ -2260,7 +2260,7 @@
     }
    },
    "price": 280,
-   "status": "available",
+   "status": "sold",
    "fulfilment": "both",
    "notices": [
     "moreColours"
@@ -2440,7 +2440,7 @@
     }
    },
    "price": 280,
-   "status": "available",
+   "status": "sold",
    "fulfilment": "both",
    "notices": [
     "moreColours"
