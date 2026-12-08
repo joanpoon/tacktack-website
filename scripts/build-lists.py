@@ -140,12 +140,24 @@ def dims(p):
     return " × ".join(parts) + " " + (d.get("unit") or "cm") if parts else ""
 
 
-def kicker(p):
-    out = []
-    for x in (p.get("brand"), p.get("designer")):
-        if x and x not in out:
-            out.append(x)
-    return " · ".join(out)
+def brand_name(key, lang):
+    """Public brand line. Catalog keys stay (slugs, filters); display names do not."""
+    info = (CATALOG.get("brands") or {}).get(key or "") or {}
+    return L(info.get("name"), lang) or (key or "")
+
+
+def kicker(p, lang):
+    label = brand_name(p.get("brand"), lang)
+    designer = p.get("designer") or ""
+    # A display name that already includes the designer (Isamu Noguchi AKARI) is the whole kicker.
+    if label and designer and designer.lower() not in label.lower():
+        return f"{label} · {designer}"
+    return label or designer
+
+
+def card_note(p, lang):
+    """Locked card condition line (AKARI 1AT). Empty for every other piece."""
+    return L(p.get("cardNote"), lang)
 
 
 def badges(p, lang):
@@ -184,11 +196,12 @@ def card(p, lang, eager):
     v = IMG.get(photo(p)) or {}
     box = (f' width="{v["w"]}" height="{v["h"]}"' if v.get("w") else ' width="1400" height="1400"') if contain else ' width="800" height="1000"'
     attrs = f' alt="{esc(alt(p, lang))}"' + box + ("" if eager else ' loading="lazy"') + ' decoding="async"'
-    k, dm = kicker(p), dims(p)
+    k, note = kicker(p, lang), card_note(p, lang)
     return (f'<article class="card{" is-sold" if st(p) == "sold" else ""}"><a href="{item_path(p, lang)}">'
             f'<div class="card-media">{picture(photo(p), CARD_SIZES, attrs, fit)}{badges(p, lang)}</div>'
             f'<div class="card-body">' + (f'<p class="card-kicker">{esc(k)}</p>' if k else "") +
-            f'<h3 class="card-title">{esc(L(p.get("name"), lang))}</h3>' + (f'<p class="card-meta">{esc(dm)}</p>' if dm else "") +
+            f'<h3 class="card-title">{esc(L(p.get("name"), lang))}</h3>' +
+            (f'<p class="card-condition">{esc(note)}</p>' if note else "") +
             f'<p class="card-price">{price_html(p, lang)}</p></div></a></article>')
 
 
@@ -216,7 +229,7 @@ def sig(lst, lang):
         price_bit = "0" if sold else ("inquire" if unpriced else js_str(p.get("price") or 0))
         rows.append(":".join([p["slug"], st(p), "1" if is_new(p) else "0", price_bit,
                               js_str(p.get("retailPrice")) if p.get("retailPrice") and not sold else "",
-                              L(p.get("name"), lang), photo(p)]))
+                              L(p.get("name"), lang), card_note(p, lang), photo(p)]))
     return js_hash("|".join(rows))
 
 

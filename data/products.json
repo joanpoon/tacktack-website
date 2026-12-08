@@ -79,7 +79,11 @@
  },
  "brands": {
   "AKARI": {
-   "slug": "isamu-noguchi-akari"
+   "slug": "isamu-noguchi-akari",
+   "name": {
+    "en": "Isamu Noguchi AKARI",
+    "zh": "野口勇 Isamu Noguchi AKARI"
+   }
   },
   "Heller": {
    "slug": "heller",
@@ -116,7 +120,11 @@
    "slug": "miyoshi"
   },
   "Vitra Design Museum": {
-   "slug": "vitra-design-museum"
+   "slug": "vitra-design-museum",
+   "name": {
+    "en": "Vitra",
+    "zh": "Vitra"
+   }
   }
  },
  "products": [
@@ -6342,8 +6350,12 @@
    "zhType": "和紙燈",
    "sku": "TT-NOG-0005",
    "name": {
-    "en": "AKARI 1AT · brand new, with box and original bulb",
-    "zh": "AKARI 1AT · 全新，連盒，附原裝燈泡"
+    "en": "AKARI 1AT",
+    "zh": "AKARI 1AT"
+   },
+   "cardNote": {
+    "en": "brand new, with box and original bulb",
+    "zh": "全新，連盒，附原裝燈泡"
    },
    "model": "1AT",
    "colour": {
@@ -6440,8 +6452,12 @@
    "zhType": "和紙燈",
    "sku": "TT-NOG-0015",
    "name": {
-    "en": "AKARI 1AT · unused, with box, no original bulb",
-    "zh": "AKARI 1AT · 未使用，連盒，不附原裝燈泡"
+    "en": "AKARI 1AT",
+    "zh": "AKARI 1AT"
+   },
+   "cardNote": {
+    "en": "unused, with box, no original bulb",
+    "zh": "未使用，連盒，不附原裝燈泡"
    },
    "model": "1AT",
    "colour": {
