@@ -2441,5 +2441,117 @@
   "avif": "/assets/products/akari-22n/r/1-400.avif 400w, /assets/products/akari-22n/r/1-800.avif 800w, /assets/products/akari-22n/r/1-1200.avif 1200w",
   "webp": "/assets/products/akari-22n/r/1-400.webp 400w, /assets/products/akari-22n/r/1-800.webp 800w, /assets/products/akari-22n/r/1-1200.webp 1200w",
   "jpg": "/assets/products/akari-22n/r/1-400.jpg 400w, /assets/products/akari-22n/r/1-800.jpg 800w, /assets/products/akari-22n/1.jpg 1200w"
+ },
+ "/assets/products/hay-door-mat-trio-blue/t/2.jpg": {
+  "w": 160,
+  "h": 160,
+  "avif": "/assets/products/hay-door-mat-trio-blue/t/r/2-160.avif 160w",
+  "webp": "/assets/products/hay-door-mat-trio-blue/t/r/2-160.webp 160w",
+  "jpg": "/assets/products/hay-door-mat-trio-blue/t/2.jpg 160w"
+ },
+ "/assets/products/hay-door-mat-trio-blue/t/1.jpg": {
+  "w": 160,
+  "h": 213,
+  "avif": "/assets/products/hay-door-mat-trio-blue/t/r/1-160.avif 160w",
+  "webp": "/assets/products/hay-door-mat-trio-blue/t/r/1-160.webp 160w",
+  "jpg": "/assets/products/hay-door-mat-trio-blue/t/1.jpg 160w"
+ },
+ "/assets/products/hay-door-mat-trio-blue/2.jpg": {
+  "w": 1200,
+  "h": 1200,
+  "avif": "/assets/products/hay-door-mat-trio-blue/r/2-400.avif 400w, /assets/products/hay-door-mat-trio-blue/r/2-800.avif 800w, /assets/products/hay-door-mat-trio-blue/r/2-1200.avif 1200w",
+  "webp": "/assets/products/hay-door-mat-trio-blue/r/2-400.webp 400w, /assets/products/hay-door-mat-trio-blue/r/2-800.webp 800w, /assets/products/hay-door-mat-trio-blue/r/2-1200.webp 1200w",
+  "jpg": "/assets/products/hay-door-mat-trio-blue/r/2-400.jpg 400w, /assets/products/hay-door-mat-trio-blue/r/2-800.jpg 800w, /assets/products/hay-door-mat-trio-blue/2.jpg 1200w"
+ },
+ "/assets/products/aytm-curva-magazine-holder/4.png": {
+  "w": 1080,
+  "h": 1350,
+  "avif": "/assets/products/aytm-curva-magazine-holder/r/4-400.avif 400w, /assets/products/aytm-curva-magazine-holder/r/4-800.avif 800w, /assets/products/aytm-curva-magazine-holder/r/4-1080.avif 1080w",
+  "webp": "/assets/products/aytm-curva-magazine-holder/r/4-400.webp 400w, /assets/products/aytm-curva-magazine-holder/r/4-800.webp 800w, /assets/products/aytm-curva-magazine-holder/r/4-1080.webp 1080w",
+  "jpg": "/assets/products/aytm-curva-magazine-holder/r/4-400.jpg 400w, /assets/products/aytm-curva-magazine-holder/r/4-800.jpg 800w, /assets/products/aytm-curva-magazine-holder/4.png 1080w"
+ },
+ "/assets/products/hay-door-mat-trio-blue/1.jpg": {
+  "w": 1200,
+  "h": 1599,
+  "avif": "/assets/products/hay-door-mat-trio-blue/r/1-400.avif 400w, /assets/products/hay-door-mat-trio-blue/r/1-800.avif 800w, /assets/products/hay-door-mat-trio-blue/r/1-1200.avif 1200w",
+  "webp": "/assets/products/hay-door-mat-trio-blue/r/1-400.webp 400w, /assets/products/hay-door-mat-trio-blue/r/1-800.webp 800w, /assets/products/hay-door-mat-trio-blue/r/1-1200.webp 1200w",
+  "jpg": "/assets/products/hay-door-mat-trio-blue/r/1-400.jpg 400w, /assets/products/hay-door-mat-trio-blue/r/1-800.jpg 800w, /assets/products/hay-door-mat-trio-blue/1.jpg 1200w"
+ },
+ "/assets/products/aytm-curva-magazine-holder/3.png": {
+  "w": 974,
+  "h": 1200,
+  "avif": "/assets/products/aytm-curva-magazine-holder/r/3-400.avif 400w, /assets/products/aytm-curva-magazine-holder/r/3-800.avif 800w, /assets/products/aytm-curva-magazine-holder/r/3-974.avif 974w",
+  "webp": "/assets/products/aytm-curva-magazine-holder/r/3-400.webp 400w, /assets/products/aytm-curva-magazine-holder/r/3-800.webp 800w, /assets/products/aytm-curva-magazine-holder/r/3-974.webp 974w",
+  "jpg": "/assets/products/aytm-curva-magazine-holder/r/3-400.jpg 400w, /assets/products/aytm-curva-magazine-holder/r/3-800.jpg 800w, /assets/products/aytm-curva-magazine-holder/3.png 974w"
+ },
+ "/assets/products/aytm-curva-magazine-holder/2.png": {
+  "w": 736,
+  "h": 943,
+  "avif": "/assets/products/aytm-curva-magazine-holder/r/2-400.avif 400w, /assets/products/aytm-curva-magazine-holder/r/2-736.avif 736w",
+  "webp": "/assets/products/aytm-curva-magazine-holder/r/2-400.webp 400w, /assets/products/aytm-curva-magazine-holder/r/2-736.webp 736w",
+  "jpg": "/assets/products/aytm-curva-magazine-holder/r/2-400.jpg 400w, /assets/products/aytm-curva-magazine-holder/2.png 736w"
+ },
+ "/assets/products/aytm-speculum-candle-holder/t/3.jpg": {
+  "w": 160,
+  "h": 213,
+  "avif": "/assets/products/aytm-speculum-candle-holder/t/r/3-160.avif 160w",
+  "webp": "/assets/products/aytm-speculum-candle-holder/t/r/3-160.webp 160w",
+  "jpg": "/assets/products/aytm-speculum-candle-holder/t/3.jpg 160w"
+ },
+ "/assets/products/aytm-speculum-candle-holder/t/2.jpg": {
+  "w": 160,
+  "h": 213,
+  "avif": "/assets/products/aytm-speculum-candle-holder/t/r/2-160.avif 160w",
+  "webp": "/assets/products/aytm-speculum-candle-holder/t/r/2-160.webp 160w",
+  "jpg": "/assets/products/aytm-speculum-candle-holder/t/2.jpg 160w"
+ },
+ "/assets/products/aytm-curva-magazine-holder/1.png": {
+  "w": 736,
+  "h": 889,
+  "avif": "/assets/products/aytm-curva-magazine-holder/r/1-400.avif 400w, /assets/products/aytm-curva-magazine-holder/r/1-736.avif 736w",
+  "webp": "/assets/products/aytm-curva-magazine-holder/r/1-400.webp 400w, /assets/products/aytm-curva-magazine-holder/r/1-736.webp 736w",
+  "jpg": "/assets/products/aytm-curva-magazine-holder/r/1-400.jpg 400w, /assets/products/aytm-curva-magazine-holder/1.png 736w"
+ },
+ "/assets/products/aytm-speculum-candle-holder/1.png": {
+  "w": 1200,
+  "h": 1100,
+  "avif": "/assets/products/aytm-speculum-candle-holder/r/1-400.avif 400w, /assets/products/aytm-speculum-candle-holder/r/1-800.avif 800w, /assets/products/aytm-speculum-candle-holder/r/1-1200.avif 1200w",
+  "webp": "/assets/products/aytm-speculum-candle-holder/r/1-400.webp 400w, /assets/products/aytm-speculum-candle-holder/r/1-800.webp 800w, /assets/products/aytm-speculum-candle-holder/r/1-1200.webp 1200w",
+  "jpg": "/assets/products/aytm-speculum-candle-holder/r/1-400.jpg 400w, /assets/products/aytm-speculum-candle-holder/r/1-800.jpg 800w, /assets/products/aytm-speculum-candle-holder/1.png 1200w"
+ },
+ "/assets/products/aytm-gutta-jewellery-box-rose/1.png": {
+  "w": 616,
+  "h": 700,
+  "avif": "/assets/products/aytm-gutta-jewellery-box-rose/r/1-400.avif 400w, /assets/products/aytm-gutta-jewellery-box-rose/r/1-616.avif 616w",
+  "webp": "/assets/products/aytm-gutta-jewellery-box-rose/r/1-400.webp 400w, /assets/products/aytm-gutta-jewellery-box-rose/r/1-616.webp 616w",
+  "jpg": "/assets/products/aytm-gutta-jewellery-box-rose/r/1-400.jpg 400w, /assets/products/aytm-gutta-jewellery-box-rose/1.png 616w"
+ },
+ "/assets/products/aytm-vitta-tray-small/2.png": {
+  "w": 428,
+  "h": 645,
+  "avif": "/assets/products/aytm-vitta-tray-small/r/2-400.avif 400w, /assets/products/aytm-vitta-tray-small/r/2-428.avif 428w",
+  "webp": "/assets/products/aytm-vitta-tray-small/r/2-400.webp 400w, /assets/products/aytm-vitta-tray-small/r/2-428.webp 428w",
+  "jpg": "/assets/products/aytm-vitta-tray-small/r/2-400.jpg 400w, /assets/products/aytm-vitta-tray-small/2.png 428w"
+ },
+ "/assets/products/aytm-vitta-tray-small/1.png": {
+  "w": 428,
+  "h": 645,
+  "avif": "/assets/products/aytm-vitta-tray-small/r/1-400.avif 400w, /assets/products/aytm-vitta-tray-small/r/1-428.avif 428w",
+  "webp": "/assets/products/aytm-vitta-tray-small/r/1-400.webp 400w, /assets/products/aytm-vitta-tray-small/r/1-428.webp 428w",
+  "jpg": "/assets/products/aytm-vitta-tray-small/r/1-400.jpg 400w, /assets/products/aytm-vitta-tray-small/1.png 428w"
+ },
+ "/assets/products/aytm-speculum-candle-holder/3.jpg": {
+  "w": 3024,
+  "h": 4032,
+  "avif": "/assets/products/aytm-speculum-candle-holder/r/3-400.avif 400w, /assets/products/aytm-speculum-candle-holder/r/3-800.avif 800w, /assets/products/aytm-speculum-candle-holder/r/3-1200.avif 1200w, /assets/products/aytm-speculum-candle-holder/r/3-1600.avif 1600w, /assets/products/aytm-speculum-candle-holder/r/3-3024.avif 3024w",
+  "webp": "/assets/products/aytm-speculum-candle-holder/r/3-400.webp 400w, /assets/products/aytm-speculum-candle-holder/r/3-800.webp 800w, /assets/products/aytm-speculum-candle-holder/r/3-1200.webp 1200w, /assets/products/aytm-speculum-candle-holder/r/3-1600.webp 1600w, /assets/products/aytm-speculum-candle-holder/r/3-3024.webp 3024w",
+  "jpg": "/assets/products/aytm-speculum-candle-holder/r/3-400.jpg 400w, /assets/products/aytm-speculum-candle-holder/r/3-800.jpg 800w, /assets/products/aytm-speculum-candle-holder/r/3-1200.jpg 1200w, /assets/products/aytm-speculum-candle-holder/r/3-1600.jpg 1600w, /assets/products/aytm-speculum-candle-holder/3.jpg 3024w"
+ },
+ "/assets/products/aytm-speculum-candle-holder/2.jpg": {
+  "w": 3024,
+  "h": 4032,
+  "avif": "/assets/products/aytm-speculum-candle-holder/r/2-400.avif 400w, /assets/products/aytm-speculum-candle-holder/r/2-800.avif 800w, /assets/products/aytm-speculum-candle-holder/r/2-1200.avif 1200w, /assets/products/aytm-speculum-candle-holder/r/2-1600.avif 1600w, /assets/products/aytm-speculum-candle-holder/r/2-3024.avif 3024w",
+  "webp": "/assets/products/aytm-speculum-candle-holder/r/2-400.webp 400w, /assets/products/aytm-speculum-candle-holder/r/2-800.webp 800w, /assets/products/aytm-speculum-candle-holder/r/2-1200.webp 1200w, /assets/products/aytm-speculum-candle-holder/r/2-1600.webp 1600w, /assets/products/aytm-speculum-candle-holder/r/2-3024.webp 3024w",
+  "jpg": "/assets/products/aytm-speculum-candle-holder/r/2-400.jpg 400w, /assets/products/aytm-speculum-candle-holder/r/2-800.jpg 800w, /assets/products/aytm-speculum-candle-holder/r/2-1200.jpg 1200w, /assets/products/aytm-speculum-candle-holder/r/2-1600.jpg 1600w, /assets/products/aytm-speculum-candle-holder/2.jpg 3024w"
  }
 }
