@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-11",
  "homepageDrop": [
   "akari-40dl",
   "akari-45a",
@@ -7608,6 +7608,294 @@
      "en": "Cover W 57 × D 57 × H 38 cm. Inner W 59 × D 59 × H 40 cm.",
      "zh": "外套闊 57 × 深 57 × 高 38 cm。內芯闊 59 × 深 59 × 高 40 cm。"
     }
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-11",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "category": "decor",
+   "slug": "aytm-vitta-tray-small",
+   "zhType": "托盤",
+   "brand": "AYTM",
+   "name": {
+    "en": "AYTM Vitta Tray · Small",
+    "zh": "AYTM Vitta 托盤 · 小"
+   },
+   "model": "Vitta",
+   "material": {
+    "en": "80% walnut wood, 20% brass",
+    "zh": "80% 胡桃木、20% 黃銅"
+   },
+   "dimensions": {
+    "dia": 26,
+    "unit": "cm"
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "",
+     "zh": ""
+    }
+   },
+   "price": 798,
+   "photos": [
+    "/assets/products/aytm-vitta-tray-small/1.png",
+    "/assets/products/aytm-vitta-tray-small/2.png"
+   ],
+   "photoAlt": {
+    "en": "Top view of the small AYTM Vitta tray",
+    "zh": "AYTM Vitta 小托盤俯視"
+   },
+   "photoAlts": {
+    "en": [
+     "Top view of the small AYTM Vitta tray",
+     "Underside of the small AYTM Vitta tray"
+    ],
+    "zh": [
+     "AYTM Vitta 小托盤俯視",
+     "AYTM Vitta 小托盤底部"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-11",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "category": "decor",
+   "slug": "aytm-gutta-jewellery-box-rose",
+   "zhType": "首飾盒",
+   "brand": "AYTM",
+   "name": {
+    "en": "AYTM Gutta Jewellery Box · Large, Rose",
+    "zh": "AYTM Gutta 首飾盒 · 大，玫瑰"
+   },
+   "model": "Gutta",
+   "colour": {
+    "en": "Rose",
+    "zh": "玫瑰"
+   },
+   "description": {
+    "en": "The AYTM Gutta jewellery box is a round box in painted metal, with a mirror lid that stands up on its own. Inside, three velvet-lined compartments hold jewellery and small accessories. It suits a dressing table or a bedside table.",
+    "zh": "AYTM Gutta 首飾盒是圓形彩繪金屬盒，鏡面蓋可以自行立起。裡面分成三格，鋪了絨布，可以放首飾和小配件，放在梳妝枱或床頭櫃都合適。"
+   },
+   "dimensions": {
+    "unit": "cm",
+    "display": {
+     "en": "L 18 × P 22 × H 5 cm",
+     "zh": "L 18 × P 22 × H 5 cm"
+    }
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new. Very minor scratch on the mirror.",
+     "zh": "全新。鏡面有一處很輕微的刮痕。"
+    }
+   },
+   "price": 480,
+   "photos": [
+    "/assets/products/aytm-gutta-jewellery-box-rose/1.png"
+   ],
+   "photoAlt": {
+    "en": "AYTM Gutta jewellery box in rose, large, with the lid open",
+    "zh": "AYTM Gutta 玫瑰首飾盒，大型，盒蓋打開"
+   },
+   "photoAlts": {
+    "en": [
+     "AYTM Gutta jewellery box in rose, large, with the lid open"
+    ],
+    "zh": [
+     "AYTM Gutta 玫瑰首飾盒，大型，盒蓋打開"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-11",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "category": "decor",
+   "slug": "aytm-speculum-candle-holder",
+   "zhType": "蠟燭座",
+   "brand": "AYTM",
+   "name": {
+    "en": "AYTM Speculum Candle Holder",
+    "zh": "AYTM Speculum 蠟燭座"
+   },
+   "model": "Speculum",
+   "material": {
+    "en": "glass and mirror",
+    "zh": "玻璃及鏡面"
+   },
+   "description": {
+    "en": "A cube of coloured mirrored glass. When a candle is lit, the mirrors catch the light and make the space feel larger.",
+    "zh": "由玻璃製成的有色鏡面方塊設計，點燃蠟燭時能透過鏡面折射出光影與空間延伸感"
+   },
+   "dimensions": {
+    "unit": "cm",
+    "display": {
+     "en": "6 × 6 × 6 cm",
+     "zh": "6 × 6 × 6 cm"
+    }
+   },
+   "condition": {
+    "grade": "fair",
+    "notes": {
+     "en": "Fair. Chip on the rim of the opening.",
+     "zh": "一般。開口邊緣有一處缺口。"
+    }
+   },
+   "price": 98,
+   "photos": [
+    "/assets/products/aytm-speculum-candle-holder/1.png",
+    "/assets/products/aytm-speculum-candle-holder/2.jpg",
+    "/assets/products/aytm-speculum-candle-holder/3.jpg"
+   ],
+   "photoAlt": {
+    "en": "AYTM Speculum candle holder, a cube of coloured mirrored glass, official packshot with a candle",
+    "zh": "AYTM Speculum 蠟燭座，有色鏡面玻璃方塊，官方產品照，旁邊有蠟燭"
+   },
+   "photoAlts": {
+    "en": [
+     "AYTM Speculum candle holder, a cube of coloured mirrored glass, official packshot with a candle",
+     "AYTM Speculum candle holder, top view of the opening",
+     "AYTM Speculum candle holder, side view of the opening"
+    ],
+    "zh": [
+     "AYTM Speculum 蠟燭座，有色鏡面玻璃方塊，官方產品照，旁邊有蠟燭",
+     "AYTM Speculum 蠟燭座，開口俯視",
+     "AYTM Speculum 蠟燭座，開口側面"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-11",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "category": "decor",
+   "slug": "aytm-curva-magazine-holder",
+   "zhType": "雜誌架",
+   "brand": "AYTM",
+   "name": {
+    "en": "AYTM Curva Magazine Holder · Silver",
+    "zh": "AYTM Curva 雜誌架 · 銀色"
+   },
+   "model": "Curva",
+   "colour": {
+    "en": "Silver",
+    "zh": "銀色"
+   },
+   "material": {
+    "en": "Steel",
+    "zh": "鋼"
+   },
+   "description": {
+    "en": "Designed by AYTM, the CURVA magazine holder stands out as an instant icon in the realm of interior design. Its success derives from a harmonious blend of form and functionality, boasting a timeless expression that complements any modern living space. The CURVA's organic shapes and elegant curves not only enhance aesthetic appeal but also offer practical storage for your magazines and newspapers.",
+    "zh": "CURVA 雜誌架由 AYTM 設計，外形鮮明，放在家裡很容易成為焦點。形態和實用配合得宜，線條耐看，跟現代家居也很相襯。有機的弧線既好看，也能放置雜誌和報紙。"
+   },
+   "dimensions": {
+    "unit": "cm",
+    "display": {
+     "en": "L 40.5 × W 30.3 × H 30.3 cm",
+     "zh": "L 40.5 × W 30.3 × H 30.3 cm"
+    }
+   },
+   "condition": {
+    "grade": "excellent",
+    "notes": {
+     "en": "Excellent.",
+     "zh": "極佳。"
+    }
+   },
+   "price": 1380,
+   "photos": [
+    "/assets/products/aytm-curva-magazine-holder/1.png",
+    "/assets/products/aytm-curva-magazine-holder/2.png",
+    "/assets/products/aytm-curva-magazine-holder/3.png",
+    "/assets/products/aytm-curva-magazine-holder/4.png"
+   ],
+   "photoAlt": {
+    "en": "AYTM Curva magazine holder in silver, beside a sofa",
+    "zh": "銀色 AYTM Curva 雜誌架，放在沙發旁"
+   },
+   "photoAlts": {
+    "en": [
+     "AYTM Curva magazine holder in silver, beside a sofa",
+     "AYTM Curva magazine holder in silver, by a pair of doors",
+     "AYTM Curva magazine holder in silver, beside a Wassily chair",
+     "Close view of the silver AYTM Curva magazine holder"
+    ],
+    "zh": [
+     "銀色 AYTM Curva 雜誌架，放在沙發旁",
+     "銀色 AYTM Curva 雜誌架，放在一對門旁",
+     "銀色 AYTM Curva 雜誌架，放在 Wassily 椅旁",
+     "銀色 AYTM Curva 雜誌架近看"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-11",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "category": "decor",
+   "slug": "hay-door-mat-trio-blue",
+   "zhType": "門墊",
+   "brand": "HAY",
+   "name": {
+    "en": "HAY Door Mat (Trio) · Blue",
+    "zh": "HAY Door Mat（Trio）· 藍色"
+   },
+   "model": "Door Mat (Trio)",
+   "colour": {
+    "en": "Blue, blue and red weave, beige edge",
+    "zh": "藍色，藍紅編織，米色包邊"
+   },
+   "description": {
+    "en": "HAY Door Mat (Trio) in blue, with a blue and red weave and a beige edge.",
+    "zh": "HAY Door Mat（Trio），藍色，藍紅編織，米色包邊。"
+   },
+   "dimensions": {
+    "unit": "cm",
+    "display": {
+     "en": "50 × 70 cm",
+     "zh": "50 × 70 cm"
+    }
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "",
+     "zh": ""
+    }
+   },
+   "price": 458,
+   "photos": [
+    "/assets/products/hay-door-mat-trio-blue/1.jpg",
+    "/assets/products/hay-door-mat-trio-blue/2.jpg"
+   ],
+   "photoAlt": {
+    "en": "HAY Door Mat (Trio) in blue, in a doorway",
+    "zh": "HAY Door Mat（Trio）藍色，放在門口"
+   },
+   "photoAlts": {
+    "en": [
+     "HAY Door Mat (Trio) in blue, in a doorway",
+     "HAY Door Mat (Trio) in blue, official packshot, blue and red weave with a beige edge"
+    ],
+    "zh": [
+     "HAY Door Mat（Trio）藍色，放在門口",
+     "HAY Door Mat（Trio）藍色官方產品照，藍紅編織，米色包邊"
+    ]
    }
   }
  ]
