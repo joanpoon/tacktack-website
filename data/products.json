@@ -1775,7 +1775,7 @@
     }
    },
    "price": 1380,
-   "status": "pre-order",
+   "status": "available",
    "fulfilment": "both",
    "photos": [
     "/assets/products/dulton-double-face-clock-black-preorder/1.png",
@@ -1799,10 +1799,6 @@
     ]
    },
    "storyKey": "dulton",
-   "stockNote": {
-    "en": "Next batch arriving soon. Pre-order available.",
-    "zh": "下一批即將到貨。仍可預購。"
-   },
    "variantGroup": "dulton-double-face"
   },
   {
@@ -3542,8 +3538,8 @@
     "zh": "黑色"
    },
    "description": {
-    "en": "A station-style two-sided clock in black, redrawn by DULTON as a long, low rectangle for the home. This one has found a new home. WhatsApp us for something similar. The black clock is still open to pre-order.",
-    "zh": "DULTON 雙面掛鐘（長方形）· 黑色，車站風格、矮身長方形，適合家居。這隻已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。黑色那隻仍可預購。"
+    "en": "A station-style two-sided clock in black, redrawn by DULTON as a long, low rectangle for the home. This one has found a new home. WhatsApp us for something similar. The black clock is still available.",
+    "zh": "DULTON 雙面掛鐘（長方形）· 黑色，車站風格、矮身長方形，適合家居。這隻已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。黑色那隻仍有現貨。"
    },
    "category": "decor",
    "status": "sold",
