@@ -40,4 +40,4 @@ To scan only files you changed against `origin/main`:
 python3 scripts/check-public-copy.py
 ```
 
-The check fails on unit-comparison lines, site-mechanics hedges, “previously on display”, “no original box”, `花盆燈`, the Japanese middle-dot `・`, raw SKU / 貨號 in body copy, hold end dates (`hold until`, `up to N days`, `保留至`, `最長 N 天`), any public deposit other than a flat 30%, exclusive-dealer claims, and private cost / source / qty / showroom-address lines.
+The check fails on unit-comparison lines, site-mechanics hedges, “previously on display”, “no original box”, `花盆燈`, the Japanese middle-dot `・`, raw SKU / 貨號 in body copy, hold end dates (`hold until`, `up to N days`, `保留至`, `最長 N 天`), any public deposit other than a flat 30%, exclusive-dealer claims, private cost / source / qty / showroom-address lines, internal review labels (`announce-label`, `Current line`, `現時這句`, and Draft / Option / New line used as a label), and drop wording locked to Thursday. A homepage line may name Thursday when that week’s drop is a Thursday.
