@@ -7925,7 +7925,7 @@
   {
    "featured": false,
    "dropDate": "2026-12-12",
-   "newFrom": "2026-12-01",
+   "newFrom": "2026-12-11",
    "status": "available",
    "fulfilment": "both",
    "sizeGuide": false,
@@ -7988,7 +7988,7 @@
   {
    "featured": false,
    "dropDate": "2026-12-12",
-   "newFrom": "2026-12-01",
+   "newFrom": "2026-12-11",
    "status": "available",
    "fulfilment": "both",
    "sizeGuide": false,
@@ -8000,10 +8000,10 @@
    "hidePublicSku": true,
    "brand": "HAY",
    "name": {
-    "en": "HAY Weekend Bag (Organic) Small · Dark green",
-    "zh": "HAY Weekend Bag（Organic）Small · 深綠色"
+    "en": "HAY Weekend Bag Small · Dark green",
+    "zh": "HAY Weekend Bag Small · 深綠色"
    },
-   "model": "Weekend Bag (Organic) Small",
+   "model": "Weekend Bag Small",
    "colour": {
     "en": "Dark green",
     "zh": "深綠色"
@@ -8032,26 +8032,26 @@
     "/assets/products/hay-weekend-bag-organic-small-dark-green/3.jpg"
    ],
    "photoAlt": {
-    "en": "HAY Weekend Bag (Organic) Small in dark green and cream, standing among tennis balls",
-    "zh": "HAY Weekend Bag（Organic）Small，深綠色配米色，放在網球中間"
+    "en": "HAY Weekend Bag Small in dark green and cream, standing among tennis balls",
+    "zh": "HAY Weekend Bag Small，深綠色配米色，放在網球中間"
    },
    "photoAlts": {
     "en": [
-     "HAY Weekend Bag (Organic) Small in dark green and cream, standing among tennis balls",
+     "HAY Weekend Bag Small in dark green and cream, standing among tennis balls",
      "Four HAY Weekend Bags stacked. This one is the dark green and cream bag at the back, not the other colours.",
-     "HAY Weekend Bag (Organic) Small in dark green and cream, hanging on a white wall"
+     "HAY Weekend Bag Small in dark green and cream, hanging on a white wall"
     ],
     "zh": [
-     "HAY Weekend Bag（Organic）Small，深綠色配米色，放在網球中間",
+     "HAY Weekend Bag Small，深綠色配米色，放在網球中間",
      "四個 HAY Weekend Bag 疊在一起。這件是最後面深綠色配米色的袋子，不是其他顏色。",
-     "HAY Weekend Bag（Organic）Small，深綠色配米色，掛在白牆上"
+     "HAY Weekend Bag Small，深綠色配米色，掛在白牆上"
     ]
    }
   },
   {
    "featured": false,
    "dropDate": "2026-12-12",
-   "newFrom": "2026-12-01",
+   "newFrom": "2026-12-11",
    "status": "available",
    "fulfilment": "both",
    "sizeGuide": false,
@@ -8063,10 +8063,10 @@
    "hidePublicSku": true,
    "brand": "HAY",
    "name": {
-    "en": "HAY Weekend Bag (Organic) Medium · Dark green",
-    "zh": "HAY Weekend Bag（Organic）Medium · 深綠色"
+    "en": "HAY Weekend Bag Medium · Dark green",
+    "zh": "HAY Weekend Bag Medium · 深綠色"
    },
-   "model": "Weekend Bag (Organic) Medium",
+   "model": "Weekend Bag Medium",
    "colour": {
     "en": "Dark green",
     "zh": "深綠色"
@@ -8097,21 +8097,21 @@
     "/assets/products/hay-weekend-bag-organic-medium-dark-green/5.jpg"
    ],
    "photoAlt": {
-    "en": "HAY Weekend Bag (Organic) Medium in dark green and cream, on a sofa",
-    "zh": "HAY Weekend Bag（Organic）Medium，深綠色配米色，放在沙發上"
+    "en": "HAY Weekend Bag Medium in dark green and cream, on a sofa",
+    "zh": "HAY Weekend Bag Medium，深綠色配米色，放在沙發上"
    },
    "photoAlts": {
     "en": [
-     "HAY Weekend Bag (Organic) Medium in dark green and cream, on a sofa",
-     "Close-up of the HAY logo on the cream panel of the Weekend Bag (Organic) Medium",
-     "Close-up of the snap on the dark green and cream Weekend Bag (Organic) Medium",
+     "HAY Weekend Bag Medium in dark green and cream, on a sofa",
+     "Close-up of the HAY logo on the cream panel of the Weekend Bag Medium",
+     "Close-up of the snap on the dark green and cream Weekend Bag Medium",
      "Three HAY Weekend Bags stacked, front view. This one is the dark green and cream bag on top, not the other colours.",
      "Three HAY Weekend Bags stacked, back view. This one is the dark green and cream bag in the middle, not the other colours."
     ],
     "zh": [
-     "HAY Weekend Bag（Organic）Medium，深綠色配米色，放在沙發上",
-     "HAY Weekend Bag（Organic）Medium 米色布面上的 HAY 標誌近看",
-     "HAY Weekend Bag（Organic）Medium 深綠色配米色，鈕扣近看",
+     "HAY Weekend Bag Medium，深綠色配米色，放在沙發上",
+     "HAY Weekend Bag Medium 米色布面上的 HAY 標誌近看",
+     "HAY Weekend Bag Medium 深綠色配米色，鈕扣近看",
      "三個 HAY Weekend Bag 疊在一起，正面。這件是最上面深綠色配米色的袋子，不是其他顏色。",
      "三個 HAY Weekend Bag 疊在一起，背面。這件是中間深綠色配米色的袋子，不是其他顏色。"
     ]
@@ -8120,7 +8120,7 @@
   {
    "featured": false,
    "dropDate": "2026-12-12",
-   "newFrom": "2026-12-01",
+   "newFrom": "2026-12-11",
    "status": "available",
    "fulfilment": "both",
    "sizeGuide": false,
@@ -8132,10 +8132,10 @@
    "hidePublicSku": true,
    "brand": "HAY",
    "name": {
-    "en": "HAY Weekend Bag (Organic) Large · Burgundy",
-    "zh": "HAY Weekend Bag（Organic）Large · 酒紅色"
+    "en": "HAY Weekend Bag Large · Burgundy",
+    "zh": "HAY Weekend Bag Large · 酒紅色"
    },
-   "model": "Weekend Bag (Organic) Large",
+   "model": "Weekend Bag Large",
    "colour": {
     "en": "Burgundy",
     "zh": "酒紅色"
@@ -8164,26 +8164,26 @@
     "/assets/products/hay-weekend-bag-organic-large-burgundy/3.jpg"
    ],
    "photoAlt": {
-    "en": "HAY Weekend Bag (Organic) Large in burgundy, on a wooden stool. This one is the bag on the stool, not the bag beside it.",
-    "zh": "HAY Weekend Bag（Organic）Large，酒紅色，放在木凳上。這件是凳上的袋子，不是旁邊那件。"
+    "en": "HAY Weekend Bag Large in burgundy, on a wooden stool. This one is the bag on the stool, not the bag beside it.",
+    "zh": "HAY Weekend Bag Large，酒紅色，放在木凳上。這件是凳上的袋子，不是旁邊那件。"
    },
    "photoAlts": {
     "en": [
-     "HAY Weekend Bag (Organic) Large in burgundy, on a wooden stool. This one is the bag on the stool, not the bag beside it.",
-     "HAY Weekend Bag (Organic) Large in burgundy, hanging on a white wall",
-     "Close-up of the HAY logo and cream handle on the burgundy Weekend Bag (Organic) Large"
+     "HAY Weekend Bag Large in burgundy, on a wooden stool. This one is the bag on the stool, not the bag beside it.",
+     "HAY Weekend Bag Large in burgundy, hanging on a white wall",
+     "Close-up of the HAY logo and cream handle on the burgundy Weekend Bag Large"
     ],
     "zh": [
-     "HAY Weekend Bag（Organic）Large，酒紅色，放在木凳上。這件是凳上的袋子，不是旁邊那件。",
-     "HAY Weekend Bag（Organic）Large，酒紅色，掛在白牆上",
-     "酒紅色 HAY Weekend Bag（Organic）Large 的標誌及米色手挽近看"
+     "HAY Weekend Bag Large，酒紅色，放在木凳上。這件是凳上的袋子，不是旁邊那件。",
+     "HAY Weekend Bag Large，酒紅色，掛在白牆上",
+     "酒紅色 HAY Weekend Bag Large 的標誌及米色手挽近看"
     ]
    }
   },
   {
    "featured": false,
    "dropDate": "2026-12-12",
-   "newFrom": "2026-12-01",
+   "newFrom": "2026-12-11",
    "status": "available",
    "fulfilment": "both",
    "sizeGuide": false,
@@ -8231,23 +8231,23 @@
     "/assets/products/ilkw-lighting-docking-station-04-pendant-snowman-8/7.jpg"
    ],
    "photoAlt": {
-    "en": "ILKW 04 Pendant with a silver Snowman 8 and white shade, on a light grey background",
-    "zh": "ILKW 04 Pendant，銀色 Snowman 8 配白色燈罩，淺灰背景"
+    "en": "ILKW pendant with a silver Snowman 8 and glowing shade, beside a wavy mirror",
+    "zh": "ILKW 吊燈，銀色 Snowman 8 配亮著的燈罩，旁邊是波浪鏡"
    },
    "photoAlts": {
     "en": [
+     "ILKW pendant with a silver Snowman 8 and glowing shade, beside a wavy mirror",
      "ILKW 04 Pendant with a silver Snowman 8 and white shade, on a light grey background",
      "ILKW 04 Pendant docking station, a small silver dome on a black cable",
-     "ILKW pendant with a silver Snowman 8 and glowing shade, beside a wavy mirror",
      "ILKW pendant with a tangerine Snowman 8 and glowing white shade, against a grey wall",
      "ILKW pendant with a silver Snowman 8 and glowing shade, above a bedside table",
      "Hands attaching a Snowman 8 to the magnetic ILKW docking station",
      "Close-up of the magnetic ILKW docking station above a cream Snowman 8"
     ],
     "zh": [
+     "ILKW 吊燈，銀色 Snowman 8 配亮著的燈罩，旁邊是波浪鏡",
      "ILKW 04 Pendant，銀色 Snowman 8 配白色燈罩，淺灰背景",
      "ILKW 04 Pendant 充電座，黑色電線上的銀色小圓頂",
-     "ILKW 吊燈，銀色 Snowman 8 配亮著的燈罩，旁邊是波浪鏡",
      "ILKW 吊燈，橘色 Snowman 8 配亮著的白色燈罩，靠在灰牆上",
      "ILKW 吊燈，銀色 Snowman 8 配亮著的燈罩，掛在床頭櫃上方",
      "雙手把 Snowman 8 接到 ILKW 磁力充電座上",
@@ -8258,7 +8258,7 @@
   {
    "featured": false,
    "dropDate": "2026-12-12",
-   "newFrom": "2026-12-01",
+   "newFrom": "2026-12-11",
    "status": "available",
    "fulfilment": "both",
    "sizeGuide": false,
