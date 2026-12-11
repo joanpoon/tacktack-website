@@ -2559,6 +2559,8 @@
   {
    "slug": "heller-swell-yellow",
    "zhType": "波浪掛牆收納",
+   "sku": "TT-SWE-0018",
+   "hidePublicSku": true,
    "featured": false,
    "dropDate": "2026-10-24",
    "brand": "Heller",
@@ -2646,6 +2648,8 @@
   {
    "slug": "heller-swell-black",
    "zhType": "波浪掛牆收納",
+   "sku": "TT-SWE-0013",
+   "hidePublicSku": true,
    "featured": false,
    "dropDate": "2026-10-25",
    "brand": "Heller",
@@ -5948,6 +5952,7 @@
    "storyKey": "isamu-noguchi",
    "slug": "akari-40dl",
    "zhType": "和紙吊燈",
+   "sku": "TT-NOG-0006",
    "name": {
     "en": "AKARI 40DL Pendant",
     "zh": "AKARI 40DL 吊燈"
@@ -6557,6 +6562,7 @@
    },
    "price": 480,
    "status": "available",
+   "sku": "TT-NOU-0001",
    "hidePublicSku": true,
    "sizeGuide": false,
    "variantGroup": "nounou",
@@ -6622,6 +6628,7 @@
    },
    "price": 980,
    "status": "available",
+   "sku": "TT-NOU-0002",
    "hidePublicSku": true,
    "sizeGuide": false,
    "variantGroup": "nounou",
@@ -6653,6 +6660,7 @@
   {
    "slug": "ferm-living-pond-mirror-preorder",
    "zhType": "掛牆鏡",
+   "sku": "TT-FLV-0001",
    "featured": false,
    "brand": "ferm LIVING",
    "name": {
@@ -6716,6 +6724,7 @@
   {
    "slug": "miyoshi-rug-white",
    "zhType": "地毯",
+   "sku": "TT-MIY-0001",
    "featured": false,
    "brand": "Miyoshi",
    "name": {
@@ -6771,6 +6780,7 @@
   {
    "slug": "vitra-the-chair-collection-poster",
    "zhType": "海報",
+   "sku": "TT-VIT-0001",
    "featured": false,
    "brand": "Vitra Design Museum",
    "name": {
@@ -7619,10 +7629,16 @@
    "category": "decor",
    "slug": "aytm-vitta-tray-small",
    "zhType": "托盤",
+   "sku": "TT-AYTM-0001",
+   "hidePublicSku": true,
    "brand": "AYTM",
    "name": {
     "en": "AYTM Vitta Tray · Small",
     "zh": "AYTM Vitta 托盤 · 小"
+   },
+   "description": {
+    "en": "AYTM Vitta tray, small. 80% walnut wood, 20% brass, Ø26 cm. Brand new.",
+    "zh": "AYTM Vitta 小托盤，80% 胡桃木、20% 黃銅，Ø26 cm。全新。"
    },
    "model": "Vitta",
    "material": {
@@ -7669,6 +7685,8 @@
    "category": "decor",
    "slug": "aytm-gutta-jewellery-box-rose",
    "zhType": "首飾盒",
+   "sku": "TT-AYTM-0002",
+   "hidePublicSku": true,
    "brand": "AYTM",
    "name": {
     "en": "AYTM Gutta Jewellery Box · Large, Rose",
@@ -7723,6 +7741,8 @@
    "category": "decor",
    "slug": "aytm-speculum-candle-holder",
    "zhType": "蠟燭座",
+   "sku": "TT-AYTM-0004",
+   "hidePublicSku": true,
    "brand": "AYTM",
    "name": {
     "en": "AYTM Speculum Candle Holder",
@@ -7783,6 +7803,8 @@
    "category": "decor",
    "slug": "aytm-curva-magazine-holder",
    "zhType": "雜誌架",
+   "sku": "TT-AYTM-0003",
+   "hidePublicSku": true,
    "brand": "AYTM",
    "name": {
     "en": "AYTM Curva Magazine Holder · Silver",
@@ -7850,6 +7872,8 @@
    "category": "decor",
    "slug": "hay-door-mat-trio-blue",
    "zhType": "門墊",
+   "sku": "TT-HAY-0032",
+   "hidePublicSku": true,
    "brand": "HAY",
    "name": {
     "en": "HAY Door Mat (Trio) · Blue",
