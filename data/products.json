@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "homepageDrop": [
   "akari-40dl",
   "akari-45a",
@@ -7919,6 +7919,402 @@
     "zh": [
      "HAY Door Mat（Trio）藍色，放在門口",
      "HAY Door Mat（Trio）藍色官方產品照，藍紅編織，米色包邊"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-12",
+   "newFrom": "2026-12-01",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "photoFit": "contain",
+   "category": "decor",
+   "slug": "hay-weekend-bag-no-2-toffee",
+   "zhType": "週末袋",
+   "sku": "TT-HAY-0052",
+   "hidePublicSku": true,
+   "brand": "HAY",
+   "name": {
+    "en": "HAY Weekend Bag No.2 · Toffee",
+    "zh": "HAY Weekend Bag No.2 · 太妃糖色"
+   },
+   "model": "Weekend Bag No.2",
+   "colour": {
+    "en": "Toffee",
+    "zh": "太妃糖色"
+   },
+   "description": {
+    "en": "Open top. Tote shape, flat top handle, external slip pockets at sides, logo text print at front.",
+    "zh": "開口。Tote 形，平頂手挽，兩側有外貼袋，正面印有標誌文字。"
+   },
+   "dimensions": {
+    "display": {
+     "en": "Height 38cm, width 90cm, length 54cm",
+     "zh": "Height 38cm, width 90cm, length 54cm"
+    }
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 398,
+   "photos": [
+    "/assets/products/hay-weekend-bag-no-2-toffee/1.jpg",
+    "/assets/products/hay-weekend-bag-no-2-toffee/2.jpg",
+    "/assets/products/hay-weekend-bag-no-2-toffee/3.jpg"
+   ],
+   "photoAlt": {
+    "en": "HAY Weekend Bag No.2 in toffee, among palm leaves",
+    "zh": "HAY Weekend Bag No.2，太妃糖色，放在棕櫚葉之間"
+   },
+   "photoAlts": {
+    "en": [
+     "HAY Weekend Bag No.2 in toffee, among palm leaves",
+     "HAY Weekend Bag No.2 in toffee, lying on a ledge",
+     "HAY Weekend Bag No.2 in toffee, hanging on a white wall"
+    ],
+    "zh": [
+     "HAY Weekend Bag No.2，太妃糖色，放在棕櫚葉之間",
+     "HAY Weekend Bag No.2，太妃糖色，平放在石台上",
+     "HAY Weekend Bag No.2，太妃糖色，掛在白牆上"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-12",
+   "newFrom": "2026-12-01",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "photoFit": "contain",
+   "category": "decor",
+   "slug": "hay-weekend-bag-organic-small-dark-green",
+   "zhType": "週末袋",
+   "sku": "TT-HAY-0053",
+   "hidePublicSku": true,
+   "brand": "HAY",
+   "name": {
+    "en": "HAY Weekend Bag (Organic) Small · Dark green",
+    "zh": "HAY Weekend Bag（Organic）Small · 深綠色"
+   },
+   "model": "Weekend Bag (Organic) Small",
+   "colour": {
+    "en": "Dark green",
+    "zh": "深綠色"
+   },
+   "description": {
+    "en": "Brand new. Dark green. L. 35,5 cm - P. 20 cm - H. 26 cm.",
+    "zh": "全新。深綠色。尺寸 L. 35,5 cm - P. 20 cm - H. 26 cm。"
+   },
+   "dimensions": {
+    "display": {
+     "en": "L. 35,5 cm - P. 20 cm - H. 26 cm",
+     "zh": "L. 35,5 cm - P. 20 cm - H. 26 cm"
+    }
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 328,
+   "photos": [
+    "/assets/products/hay-weekend-bag-organic-small-dark-green/1.jpg",
+    "/assets/products/hay-weekend-bag-organic-small-dark-green/2.jpg",
+    "/assets/products/hay-weekend-bag-organic-small-dark-green/3.jpg"
+   ],
+   "photoAlt": {
+    "en": "HAY Weekend Bag (Organic) Small in dark green and cream, standing among tennis balls",
+    "zh": "HAY Weekend Bag（Organic）Small，深綠色配米色，放在網球中間"
+   },
+   "photoAlts": {
+    "en": [
+     "HAY Weekend Bag (Organic) Small in dark green and cream, standing among tennis balls",
+     "Four HAY Weekend Bags stacked. This one is the dark green and cream bag at the back, not the other colours.",
+     "HAY Weekend Bag (Organic) Small in dark green and cream, hanging on a white wall"
+    ],
+    "zh": [
+     "HAY Weekend Bag（Organic）Small，深綠色配米色，放在網球中間",
+     "四個 HAY Weekend Bag 疊在一起。這件是最後面深綠色配米色的袋子，不是其他顏色。",
+     "HAY Weekend Bag（Organic）Small，深綠色配米色，掛在白牆上"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-12",
+   "newFrom": "2026-12-01",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "photoFit": "contain",
+   "category": "decor",
+   "slug": "hay-weekend-bag-organic-medium-dark-green",
+   "zhType": "週末袋",
+   "sku": "TT-HAY-0054",
+   "hidePublicSku": true,
+   "brand": "HAY",
+   "name": {
+    "en": "HAY Weekend Bag (Organic) Medium · Dark green",
+    "zh": "HAY Weekend Bag（Organic）Medium · 深綠色"
+   },
+   "model": "Weekend Bag (Organic) Medium",
+   "colour": {
+    "en": "Dark green",
+    "zh": "深綠色"
+   },
+   "description": {
+    "en": "Brand new. Dark green. 44.5 x 25x34cm.",
+    "zh": "全新。深綠色。尺寸 44.5 x 25x34cm。"
+   },
+   "dimensions": {
+    "display": {
+     "en": "44.5 x 25x34cm",
+     "zh": "44.5 x 25x34cm"
+    }
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 398,
+   "photos": [
+    "/assets/products/hay-weekend-bag-organic-medium-dark-green/1.jpg",
+    "/assets/products/hay-weekend-bag-organic-medium-dark-green/2.jpg",
+    "/assets/products/hay-weekend-bag-organic-medium-dark-green/3.jpg",
+    "/assets/products/hay-weekend-bag-organic-medium-dark-green/4.jpg",
+    "/assets/products/hay-weekend-bag-organic-medium-dark-green/5.jpg"
+   ],
+   "photoAlt": {
+    "en": "HAY Weekend Bag (Organic) Medium in dark green and cream, on a sofa",
+    "zh": "HAY Weekend Bag（Organic）Medium，深綠色配米色，放在沙發上"
+   },
+   "photoAlts": {
+    "en": [
+     "HAY Weekend Bag (Organic) Medium in dark green and cream, on a sofa",
+     "Close-up of the HAY logo on the cream panel of the Weekend Bag (Organic) Medium",
+     "Close-up of the snap on the dark green and cream Weekend Bag (Organic) Medium",
+     "Three HAY Weekend Bags stacked, front view. This one is the dark green and cream bag on top, not the other colours.",
+     "Three HAY Weekend Bags stacked, back view. This one is the dark green and cream bag in the middle, not the other colours."
+    ],
+    "zh": [
+     "HAY Weekend Bag（Organic）Medium，深綠色配米色，放在沙發上",
+     "HAY Weekend Bag（Organic）Medium 米色布面上的 HAY 標誌近看",
+     "HAY Weekend Bag（Organic）Medium 深綠色配米色，鈕扣近看",
+     "三個 HAY Weekend Bag 疊在一起，正面。這件是最上面深綠色配米色的袋子，不是其他顏色。",
+     "三個 HAY Weekend Bag 疊在一起，背面。這件是中間深綠色配米色的袋子，不是其他顏色。"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-12",
+   "newFrom": "2026-12-01",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "photoFit": "contain",
+   "category": "decor",
+   "slug": "hay-weekend-bag-organic-large-burgundy",
+   "zhType": "週末袋",
+   "sku": "TT-HAY-0055",
+   "hidePublicSku": true,
+   "brand": "HAY",
+   "name": {
+    "en": "HAY Weekend Bag (Organic) Large · Burgundy",
+    "zh": "HAY Weekend Bag（Organic）Large · 酒紅色"
+   },
+   "model": "Weekend Bag (Organic) Large",
+   "colour": {
+    "en": "Burgundy",
+    "zh": "酒紅色"
+   },
+   "description": {
+    "en": "Brand new. Burgundy. Height 38cm, width 90cm, length 54cm.",
+    "zh": "全新。酒紅色。尺寸 Height 38cm, width 90cm, length 54cm。"
+   },
+   "dimensions": {
+    "display": {
+     "en": "Height 38cm, width 90cm, length 54cm",
+     "zh": "Height 38cm, width 90cm, length 54cm"
+    }
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 398,
+   "photos": [
+    "/assets/products/hay-weekend-bag-organic-large-burgundy/1.jpg",
+    "/assets/products/hay-weekend-bag-organic-large-burgundy/2.jpg",
+    "/assets/products/hay-weekend-bag-organic-large-burgundy/3.jpg"
+   ],
+   "photoAlt": {
+    "en": "HAY Weekend Bag (Organic) Large in burgundy, on a wooden stool. This one is the bag on the stool, not the bag beside it.",
+    "zh": "HAY Weekend Bag（Organic）Large，酒紅色，放在木凳上。這件是凳上的袋子，不是旁邊那件。"
+   },
+   "photoAlts": {
+    "en": [
+     "HAY Weekend Bag (Organic) Large in burgundy, on a wooden stool. This one is the bag on the stool, not the bag beside it.",
+     "HAY Weekend Bag (Organic) Large in burgundy, hanging on a white wall",
+     "Close-up of the HAY logo and cream handle on the burgundy Weekend Bag (Organic) Large"
+    ],
+    "zh": [
+     "HAY Weekend Bag（Organic）Large，酒紅色，放在木凳上。這件是凳上的袋子，不是旁邊那件。",
+     "HAY Weekend Bag（Organic）Large，酒紅色，掛在白牆上",
+     "酒紅色 HAY Weekend Bag（Organic）Large 的標誌及米色手挽近看"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-12",
+   "newFrom": "2026-12-01",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "photoFit": "contain",
+   "category": "lighting",
+   "slug": "ilkw-lighting-docking-station-04-pendant-snowman-8",
+   "zhType": "吊燈",
+   "sku": "TT-ILK-0001",
+   "hidePublicSku": true,
+   "brand": "ILKW",
+   "name": {
+    "en": "ILKW Lighting Docking Station 04 Pendant set with a Snowman 8",
+    "zh": "ILKW Lighting Docking Station 04 Pendant 套裝，連 Snowman 8"
+   },
+   "model": "Lighting Docking Station 04 Pendant",
+   "material": {
+    "en": "Aluminum + Polyester Fiber + Magnet",
+    "zh": "鋁 + 聚酯纖維 + 磁石"
+   },
+   "description": {
+    "en": "Brand new with box. Contents: Pendant, Bracket, Screw Anchor x2, Screw x2, Cable. Size 35 x 35 x 18mm (Cable: 2m). Weight 58g. Material Aluminum + Polyester Fiber + Magnet. Made in Korea. Snowman 8: Silver with butter shade, or tangerine with white shade.",
+    "zh": "全新連盒。內容：吊燈、支架、螺絲錨 ×2、螺絲 ×2、電線。尺寸 35 x 35 x 18mm (Cable: 2m)。重量 58g。物料：鋁 + 聚酯纖維 + 磁石。韓國製造。Snowman 8：銀色配奶油色燈罩，或橘色配白色燈罩。"
+   },
+   "dimensions": {
+    "display": {
+     "en": "35 x 35 x 18mm (Cable: 2m)",
+     "zh": "35 x 35 x 18mm (Cable: 2m)"
+    }
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new with box.",
+     "zh": "全新連盒。"
+    }
+   },
+   "price": 880,
+   "photos": [
+    "/assets/products/ilkw-lighting-docking-station-04-pendant-snowman-8/1.jpg",
+    "/assets/products/ilkw-lighting-docking-station-04-pendant-snowman-8/2.jpg",
+    "/assets/products/ilkw-lighting-docking-station-04-pendant-snowman-8/3.jpg",
+    "/assets/products/ilkw-lighting-docking-station-04-pendant-snowman-8/4.jpg",
+    "/assets/products/ilkw-lighting-docking-station-04-pendant-snowman-8/5.jpg",
+    "/assets/products/ilkw-lighting-docking-station-04-pendant-snowman-8/6.jpg",
+    "/assets/products/ilkw-lighting-docking-station-04-pendant-snowman-8/7.jpg"
+   ],
+   "photoAlt": {
+    "en": "ILKW 04 Pendant with a silver Snowman 8 and white shade, on a light grey background",
+    "zh": "ILKW 04 Pendant，銀色 Snowman 8 配白色燈罩，淺灰背景"
+   },
+   "photoAlts": {
+    "en": [
+     "ILKW 04 Pendant with a silver Snowman 8 and white shade, on a light grey background",
+     "ILKW 04 Pendant docking station, a small silver dome on a black cable",
+     "ILKW pendant with a silver Snowman 8 and glowing shade, beside a wavy mirror",
+     "ILKW pendant with a tangerine Snowman 8 and glowing white shade, against a grey wall",
+     "ILKW pendant with a silver Snowman 8 and glowing shade, above a bedside table",
+     "Hands attaching a Snowman 8 to the magnetic ILKW docking station",
+     "Close-up of the magnetic ILKW docking station above a cream Snowman 8"
+    ],
+    "zh": [
+     "ILKW 04 Pendant，銀色 Snowman 8 配白色燈罩，淺灰背景",
+     "ILKW 04 Pendant 充電座，黑色電線上的銀色小圓頂",
+     "ILKW 吊燈，銀色 Snowman 8 配亮著的燈罩，旁邊是波浪鏡",
+     "ILKW 吊燈，橘色 Snowman 8 配亮著的白色燈罩，靠在灰牆上",
+     "ILKW 吊燈，銀色 Snowman 8 配亮著的燈罩，掛在床頭櫃上方",
+     "雙手把 Snowman 8 接到 ILKW 磁力充電座上",
+     "ILKW 磁力充電座近看，下方是奶油色 Snowman 8"
+    ]
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-12",
+   "newFrom": "2026-12-01",
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "photoFit": "contain",
+   "category": "lighting",
+   "slug": "ilkw-lighting-docking-station-08-mirror-snowman-8",
+   "zhType": "掛牆鏡",
+   "sku": "TT-ILK-0002",
+   "hidePublicSku": true,
+   "brand": "ILKW",
+   "name": {
+    "en": "ILKW Lighting Docking Station 08 Mirror set with a Snowman 8",
+    "zh": "ILKW Lighting Docking Station 08 Mirror 套裝，連 Snowman 8"
+   },
+   "model": "Lighting Docking Station 08 Mirror",
+   "material": {
+    "en": "Acyrlic + Silicone + Steel",
+    "zh": "Acyrlic + 矽膠 + 鋼"
+   },
+   "description": {
+    "en": "Brand new with box. Size 155 x 335 x 10mm. Weight 220g. Material Acyrlic + Silicone + Steel. Made in Korea. Snowman 8: Silver with butter shade, or tangerine with white shade.",
+    "zh": "全新連盒。尺寸 155 x 335 x 10mm。重量 220g。物料：Acyrlic + 矽膠 + 鋼。韓國製造。Snowman 8：銀色配奶油色燈罩，或橘色配白色燈罩。"
+   },
+   "dimensions": {
+    "display": {
+     "en": "155 x 335 x 10mm",
+     "zh": "155 x 335 x 10mm"
+    }
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new with box.",
+     "zh": "全新連盒。"
+    }
+   },
+   "price": 980,
+   "photos": [
+    "/assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/1.jpg",
+    "/assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/2.jpg",
+    "/assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/3.jpg"
+   ],
+   "photoAlt": {
+    "en": "Hand holding a white Snowman 8 beside the oval ILKW 08 Mirror with an orange frame",
+    "zh": "手持白色 Snowman 8，旁邊是橙色框的橢圓 ILKW 08 Mirror"
+   },
+   "photoAlts": {
+    "en": [
+     "Hand holding a white Snowman 8 beside the oval ILKW 08 Mirror with an orange frame",
+     "ILKW 08 Mirror with an orange frame and docking station, on a pale wall",
+     "Close-up of a white Snowman 8 docked on the ILKW 08 Mirror"
+    ],
+    "zh": [
+     "手持白色 Snowman 8，旁邊是橙色框的橢圓 ILKW 08 Mirror",
+     "ILKW 08 Mirror，橙色框連充電座，裝在淺色牆上",
+     "白色 Snowman 8 接在 ILKW 08 Mirror 上的近看"
     ]
    }
   }
