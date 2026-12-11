@@ -149,6 +149,58 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>TT-AYTM-0001</g:id>
+      <title>AYTM Vitta 托盤 · 小</title>
+      <description>AYTM Vitta 小托盤，80% 胡桃木、20% 黃銅，Ø26 cm。全新。</description>
+      <link>https://tacktackstudio.com/zh/item/aytm-vitta-tray-small/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/aytm-vitta-tray-small/1.png</g:image_link>
+      <g:price>798 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>AYTM</g:brand>
+      <g:google_product_category>4009</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-AYTM-0002</g:id>
+      <title>AYTM Gutta 首飾盒 · 大，玫瑰</title>
+      <description>AYTM Gutta 首飾盒是圓形彩繪金屬盒，鏡面蓋可以自行立起。裡面分成三格，鋪了絨布，可以放首飾和小配件，放在梳妝枱或床頭櫃都合適。</description>
+      <link>https://tacktackstudio.com/zh/item/aytm-gutta-jewellery-box-rose/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/aytm-gutta-jewellery-box-rose/1.png</g:image_link>
+      <g:price>480 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>AYTM</g:brand>
+      <g:google_product_category>5974</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-AYTM-0003</g:id>
+      <title>AYTM Curva 雜誌架 · 銀色</title>
+      <description>CURVA 雜誌架由 AYTM 設計，外形鮮明，放在家裡很容易成為焦點。形態和實用配合得宜，線條耐看，跟現代家居也很相襯。有機的弧線既好看，也能放置雜誌和報紙。</description>
+      <link>https://tacktackstudio.com/zh/item/aytm-curva-magazine-holder/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/aytm-curva-magazine-holder/1.png</g:image_link>
+      <g:price>1380 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>used</g:condition>
+      <g:brand>AYTM</g:brand>
+      <g:google_product_category>6539</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-AYTM-0004</g:id>
+      <title>AYTM Speculum 蠟燭座</title>
+      <description>由玻璃製成的有色鏡面方塊設計，點燃蠟燭時能透過鏡面折射出光影與空間延伸感</description>
+      <link>https://tacktackstudio.com/zh/item/aytm-speculum-candle-holder/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/aytm-speculum-candle-holder/1.png</g:image_link>
+      <g:price>98 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>used</g:condition>
+      <g:brand>AYTM</g:brand>
+      <g:google_product_category>2784</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>TT-DUL-0001</g:id>
       <title>雙面掛鐘（長方形）· 灰色</title>
       <description>靈感來自火車站月台那種雙面鐘，DULTON 把它改成適合家居的長方形，矮身設計，香港樓底也能輕鬆懸掛。樹脂機身帶浮雕細節，配玻璃面。灰色偏向工業風，最接近它參考的車站鐘，配水泥、金屬或黑白灰色調的空間都很搭配。</description>
@@ -185,6 +237,19 @@
       <g:condition>new</g:condition>
       <g:brand>DULTON</g:brand>
       <g:google_product_category>3890</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-FLV-0001</g:id>
+      <title>ferm LIVING Pond 掛牆鏡</title>
+      <description>ferm LIVING 的不規則波浪形掛牆鏡，63.5 × 110 × 1.5 cm。全新。預購。</description>
+      <link>https://tacktackstudio.com/zh/item/ferm-living-pond-mirror-preorder/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/ferm-living-pond-mirror-preorder/1.jpg</g:image_link>
+      <g:price>3850 HKD</g:price>
+      <g:availability>preorder</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>ferm LIVING</g:brand>
+      <g:google_product_category>595</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -409,6 +474,19 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>TT-HAY-0032</g:id>
+      <title>HAY Door Mat（Trio）· 藍色</title>
+      <description>HAY Door Mat（Trio），藍色，藍紅編織，米色包邊。</description>
+      <link>https://tacktackstudio.com/zh/item/hay-door-mat-trio-blue/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/hay-door-mat-trio-blue/1.jpg</g:image_link>
+      <g:price>458 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>HAY</g:brand>
+      <g:google_product_category>2675</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>TT-HAY-0037</g:id>
       <title>HAY Outdoor Cushion M · 黑底米色間條</title>
       <description>HAY Outdoor Cushion M，黑底米色幼間條。Jasper Morrison 設計。全新。其他照片有其他顏色。我們只出售黑底米色間條。</description>
@@ -539,6 +617,19 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>TT-MIY-0001</g:id>
+      <title>Miyoshi 地毯 · 白色</title>
+      <description>白色 Miyoshi 地毯，80 × 40 cm。全新。</description>
+      <link>https://tacktackstudio.com/zh/item/miyoshi-rug-white/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/miyoshi-rug-white/1.jpg</g:image_link>
+      <g:price>880 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Miyoshi</g:brand>
+      <g:google_product_category>598</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>TT-NAR-0001</g:id>
       <title>Green Eyes 海報</title>
       <description>奈良美智筆下的小孩直望着你：一雙綠眼、兩貼膠布、紅色衣領，背景是藍天。這張 Green Eyes（2002）海報為 28 × 36 cm。全新、不連相框——可以靠在層架上，或者加購白色實木掛牆相框。</description>
@@ -575,6 +666,19 @@
       <g:condition>new</g:condition>
       <g:brand>AKARI</g:brand>
       <g:google_product_category>4636</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-NOG-0006</g:id>
+      <title>AKARI 40DL 吊燈</title>
+      <description>球形 AKARI 吊燈。和紙配竹骨，日本岐阜人手製作。全新。</description>
+      <link>https://tacktackstudio.com/zh/item/akari-40dl/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/akari-40dl/1.webp</g:image_link>
+      <g:price>2280 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>AKARI</g:brand>
+      <g:google_product_category>2524</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -653,6 +757,32 @@
       <g:condition>new</g:condition>
       <g:brand>AKARI</g:brand>
       <g:google_product_category>2524</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-NOU-0001</g:id>
+      <title>NouNou PotPot · 藍色</title>
+      <description>NouNou PotPot，藍色。全新，香港現貨。</description>
+      <link>https://tacktackstudio.com/zh/item/nounou-potpot-blue/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/nounou-potpot-blue/2.jpg</g:image_link>
+      <g:price>480 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>NouNou</g:brand>
+      <g:google_product_category>3875</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-NOU-0002</g:id>
+      <title>NouNou Blue Giant 地毯</title>
+      <description>NouNou Blue Giant 地毯。全新，香港現貨。</description>
+      <link>https://tacktackstudio.com/zh/item/nounou-blue-giant-rug/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/nounou-blue-giant-rug/2.jpg</g:image_link>
+      <g:price>980 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>NouNou</g:brand>
+      <g:google_product_category>598</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -809,6 +939,45 @@
       <g:condition>new</g:condition>
       <g:brand>Heller</g:brand>
       <g:google_product_category>5708</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-SWE-0013</g:id>
+      <title>Swell 波浪掛牆收納 · 黑色</title>
+      <description>設計師 Anna Dawson 是加州的衝浪愛好者，Swell 的線條就是海浪的起伏。浪尖可以掛外套、袋和帽，浪谷可以放鎖匙和太陽眼鏡。小單位玄關的收納救星，掛上牆又像一件雕塑。黑色是線條感最強的一款：俐落鮮明的一道浪，在白色或淺色牆面上格外突出。</description>
+      <link>https://tacktackstudio.com/zh/item/heller-swell-black/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/heller-swell-black/1.jpg</g:image_link>
+      <g:price>1150 HKD</g:price>
+      <g:availability>preorder</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Heller</g:brand>
+      <g:google_product_category>5708</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-SWE-0018</g:id>
+      <title>Swell 波浪掛牆收納 · 黃色</title>
+      <description>設計師 Anna Dawson 是加州的衝浪愛好者，Swell 的線條就是海浪的起伏。浪尖可以掛外套、袋和帽，浪谷可以放鎖匙和太陽眼鏡。小單位玄關的收納救星，掛上牆又像一件雕塑。黃色是最明亮的一款：一道愉快的浪，令玄關或淺色牆面更添朝氣。</description>
+      <link>https://tacktackstudio.com/zh/item/heller-swell-yellow/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/heller-swell-yellow/1.jpg</g:image_link>
+      <g:price>1150 HKD</g:price>
+      <g:availability>preorder</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Heller</g:brand>
+      <g:google_product_category>5708</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-VIT-0001</g:id>
+      <title>Vitra Design Museum The Chair Collection 海報</title>
+      <description>Vitra Design Museum 的 The Chair Collection 海報。84 × 119 cm（A0），250 g/m² 霧面塗布紙。全新。以紙筒捲裝。</description>
+      <link>https://tacktackstudio.com/zh/item/vitra-the-chair-collection-poster/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/vitra-the-chair-collection-poster/1.jpg</g:image_link>
+      <g:price>598 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Vitra Design Museum</g:brand>
+      <g:google_product_category>500044</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
   </channel>
