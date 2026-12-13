@@ -68,8 +68,16 @@ PAGES = {
         None,
     ),
     "item/andtradition-journey-wall-lamp-shy2/index.html": (
-        "&Tradition Journey SHY2 wall lamp, Hong Kong | Tack, tack!",
-        None,
+        "Sold: &Tradition Journey SHY2 wall lamp | Tack, tack!",
+        "&Tradition Journey SHY2 wall lamp has found a new home. WhatsApp us for something similar.",
+    ),
+    "item/hay-barro-bowl-natural/index.html": (
+        "Sold: HAY Barro Bowl Set of 2 · Natural | Tack, tack!",
+        "HAY Barro Bowl Set of 2 · Natural has found a new home. WhatsApp us for something similar.",
+    ),
+    "item/hay-barro-plate-18-off-white/index.html": (
+        "Sold: HAY Barro Plate Set of 2 Φ18 · Off-white | Tack, tack!",
+        "HAY Barro Plate Set of 2 Φ18 · Off-white has found a new home. WhatsApp us for something similar.",
     ),
     "item/andtradition-mist-pendant-ap15/index.html": (
         "&Tradition Mist AP15 pendant, Hong Kong | Tack, tack!",
