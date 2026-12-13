@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "homepageDrop": [
   "akari-40dl",
   "akari-45a",
   "akari-45d",
   "akari-1ad",
   "akari-1ag",
+  "akari-1a",
+  "akari-1n",
   "akari-55d",
   "akari-1at",
   "akari-1at-unused",
@@ -6167,8 +6169,8 @@
     "zh": "原色白和紙"
    },
    "description": {
-    "en": "AKARI 1AD, washi paper over bamboo ribbing, handmade in Gifu. Brand new.",
-    "zh": "AKARI 1AD，和紙配竹骨，日本岐阜人手製作。全新。"
+    "en": "AKARI 1AD, washi paper over bamboo ribbing, handmade in Gifu. Brand new. HK-compatible light bulb included, so it's ready to use immediately.",
+    "zh": "AKARI 1AD，和紙配竹骨，日本岐阜人手製作。全新。附香港適用燈泡，到手即可使用。"
    },
    "details": {
     "en": [
@@ -6265,8 +6267,8 @@
     "zh": "原色白和紙"
    },
    "description": {
-    "en": "AKARI 1AG, washi paper over bamboo ribbing, handmade in Gifu. Brand new.",
-    "zh": "AKARI 1AG，和紙配竹骨，日本岐阜人手製作。全新。"
+    "en": "AKARI 1AG, washi paper over bamboo ribbing, handmade in Gifu. Brand new. HK-compatible light bulb included, so it's ready to use immediately.",
+    "zh": "AKARI 1AG，和紙配竹骨，日本岐阜人手製作。全新。附香港適用燈泡，到手即可使用。"
    },
    "details": {
     "en": [
@@ -6323,6 +6325,188 @@
   },
   {
    "featured": false,
+   "dropDate": "2026-12-13",
+   "newFrom": "2026-12-13",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "variantOrder": 11,
+   "variantLabel": {
+    "en": "1A",
+    "zh": "1A"
+   },
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "slug": "akari-1a",
+   "zhType": "和紙燈",
+   "sku": "TT-NOG-0018",
+   "name": {
+    "en": "AKARI 1A",
+    "zh": "AKARI 1A"
+   },
+   "model": "1A",
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "description": {
+    "en": "AKARI 1A, washi paper over bamboo ribbing, handmade in Gifu. Brand new. HK-compatible light bulb included, so it's ready to use immediately.",
+    "zh": "AKARI 1A，和紙配竹骨，日本岐阜人手製作。全新。附香港適用燈泡，到手即可使用。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Brand new."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "全新。"
+    ]
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 2800,
+   "photos": [
+    "/assets/products/akari-1a/01-1a-lit-cabinet-lifestyle-joan-lock.png",
+    "/assets/products/akari-1a/02-1a-daylight-stool-plant-joan-lock.png",
+    "/assets/products/akari-1a/03-1a-lit-floor-dark-joan-lock.png"
+   ],
+   "photoAlt": {
+    "en": "AKARI 1A table lamp, lit, on a wood cabinet",
+    "zh": "AKARI 1A 檯燈亮燈，放在木櫃上"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 1A table lamp, lit, on a wood cabinet",
+     "AKARI 1A table lamp in daylight on a wood stool beside a plant",
+     "AKARI 1A table lamp, lit, on a dark floor"
+    ],
+    "zh": [
+     "AKARI 1A 檯燈亮燈，放在木櫃上",
+     "AKARI 1A 檯燈在日光下，放在木凳上，旁邊有植物",
+     "AKARI 1A 檯燈亮燈，立在深色地面上"
+    ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Overall: Width 10\" / 25.4 cm; Height 17\" / 43.2 cm",
+     "zh": "整體尺寸：闊 10\" / 25.4 cm；高 17\" / 43.2 cm"
+    }
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-13",
+   "newFrom": "2026-12-13",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "variantOrder": 12,
+   "variantLabel": {
+    "en": "1N",
+    "zh": "1N"
+   },
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "slug": "akari-1n",
+   "zhType": "和紙燈",
+   "sku": "TT-NOG-0019",
+   "name": {
+    "en": "AKARI 1N",
+    "zh": "AKARI 1N"
+   },
+   "model": "1N",
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "description": {
+    "en": "AKARI 1N, washi paper over bamboo ribbing, handmade in Gifu. Brand new. HK-compatible light bulb included, so it's ready to use immediately.",
+    "zh": "AKARI 1N，和紙配竹骨，日本岐阜人手製作。全新。附香港適用燈泡，到手即可使用。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Brand new."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "全新。"
+    ]
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 2700,
+   "photos": [
+    "/assets/products/akari-1n/01-1n-lit-bedroom-lifestyle-joan-lock.png",
+    "/assets/products/akari-1n/02-1n-wood-wall-cabinet-joan-lock.png",
+    "/assets/products/akari-1n/03-1n-lit-plant-sidetable-joan-lock.png"
+   ],
+   "photoAlt": {
+    "en": "AKARI 1N table lamp, lit, on the floor beside a bed",
+    "zh": "AKARI 1N 檯燈亮燈，放在床邊地上"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 1N table lamp, lit, on the floor beside a bed",
+     "AKARI 1N table lamp on a cabinet against a wood wall",
+     "AKARI 1N table lamp, lit, on a side table beside a plant"
+    ],
+    "zh": [
+     "AKARI 1N 檯燈亮燈，放在床邊地上",
+     "AKARI 1N 檯燈放在木牆前的櫃子上",
+     "AKARI 1N 檯燈亮燈，放在植物旁的邊几上"
+    ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Overall: Width 9.3\" / 23.5 cm; Height 16\" / 40.6 cm",
+     "zh": "整體尺寸：闊 9.3\" / 23.5 cm；高 16\" / 40.6 cm"
+    }
+   }
+  },
+  {
+   "featured": false,
    "dropDate": "2026-11-30",
    "newFrom": "2026-11-30",
    "brand": "AKARI",
@@ -6364,8 +6548,8 @@
     "zh": "橙色和紙"
    },
    "description": {
-    "en": "A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Brand new, with box and original bulb.",
-    "zh": "座地 AKARI 1AT，橙色和紙配竹骨，日本岐阜人手製作。全新，連盒，附原裝燈泡。"
+    "en": "A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Brand new, with box and original bulb. HK-compatible light bulb included, so it's ready to use immediately.",
+    "zh": "座地 AKARI 1AT，橙色和紙配竹骨，日本岐阜人手製作。全新，連盒，附原裝燈泡。附香港適用燈泡，到手即可使用。"
    },
    "details": {
     "en": [
@@ -6466,8 +6650,8 @@
     "zh": "橙色和紙"
    },
    "description": {
-    "en": "A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Unused, with box, no original bulb.",
-    "zh": "座地 AKARI 1AT，橙色和紙配竹骨，日本岐阜人手製作。未使用，連盒，不附原裝燈泡。"
+    "en": "A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Unused, with box, no original bulb. HK-compatible light bulb included, so it's ready to use immediately.",
+    "zh": "座地 AKARI 1AT，橙色和紙配竹骨，日本岐阜人手製作。未使用，連盒，不附原裝燈泡。附香港適用燈泡，到手即可使用。"
    },
    "details": {
     "en": [

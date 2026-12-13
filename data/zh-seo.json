@@ -1,6 +1,16 @@
 {
   "_readme": "Traditional Chinese (Hong Kong) titles and meta descriptions for public catalog pages. scripts/apply-zh-seo.py writes these into /zh/ <title>, meta description, Open Graph and Twitter tags, and the matching ItemPage / CollectionPage / WebPage schema. English pages are left alone. New products: set zhType on the product (a Traditional Chinese product noun such as 吊燈 or 雙面鐘). If this file has no entry for the slug, the script builds a title from the brand or designer, model, zhType, colour and condition, then a plain shop description. Do not put prices in titles. Do not use Simplified characters.",
   "products": {
+    "akari-1a": {
+      "zhType": "和紙燈",
+      "title": "AKARI 1A 檯燈｜香港 | Tack, tack!",
+      "description": "AKARI 1A 檯燈，香港。和紙配竹骨，日本岐阜人手製作。全新。附香港適用燈泡，到手即可使用。歡迎 WhatsApp 查詢。"
+    },
+    "akari-1n": {
+      "zhType": "和紙燈",
+      "title": "AKARI 1N 檯燈｜香港 | Tack, tack!",
+      "description": "AKARI 1N 檯燈，香港。和紙配竹骨，日本岐阜人手製作。全新。附香港適用燈泡，到手即可使用。歡迎 WhatsApp 查詢。"
+    },
     "akari-55d": {
       "zhType": "和紙吊燈",
       "title": "AKARI 55D 吊燈｜香港 | Tack, tack!",

@@ -697,7 +697,7 @@
     <item>
       <g:id>TT-NOG-0005</g:id>
       <title>AKARI 1AT</title>
-      <description>A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Brand new, with box and original bulb.</description>
+      <description>A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Brand new, with box and original bulb. HK-compatible light bulb included, so it's ready to use immediately.</description>
       <link>https://tacktackstudio.com/item/akari-1at/</link>
       <g:image_link>https://tacktackstudio.com/assets/products/akari-1at/1.jpg</g:image_link>
       <g:price>3000 HKD</g:price>
@@ -736,7 +736,7 @@
     <item>
       <g:id>TT-NOG-0008</g:id>
       <title>AKARI 1AD</title>
-      <description>AKARI 1AD, washi paper over bamboo ribbing, handmade in Gifu. Brand new.</description>
+      <description>AKARI 1AD, washi paper over bamboo ribbing, handmade in Gifu. Brand new. HK-compatible light bulb included, so it's ready to use immediately.</description>
       <link>https://tacktackstudio.com/item/akari-1ad/</link>
       <g:image_link>https://tacktackstudio.com/assets/products/akari-1ad/1.png</g:image_link>
       <g:price>2780 HKD</g:price>
@@ -749,7 +749,7 @@
     <item>
       <g:id>TT-NOG-0010</g:id>
       <title>AKARI 1AG</title>
-      <description>AKARI 1AG, washi paper over bamboo ribbing, handmade in Gifu. Brand new.</description>
+      <description>AKARI 1AG, washi paper over bamboo ribbing, handmade in Gifu. Brand new. HK-compatible light bulb included, so it's ready to use immediately.</description>
       <link>https://tacktackstudio.com/item/akari-1ag/</link>
       <g:image_link>https://tacktackstudio.com/assets/products/akari-1ag/1.png</g:image_link>
       <g:price>3280 HKD</g:price>
@@ -775,7 +775,7 @@
     <item>
       <g:id>TT-NOG-0015</g:id>
       <title>AKARI 1AT</title>
-      <description>A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Unused, with box, no original bulb.</description>
+      <description>A standing AKARI 1AT in orange washi over bamboo ribbing, handmade in Gifu. Unused, with box, no original bulb. HK-compatible light bulb included, so it's ready to use immediately.</description>
       <link>https://tacktackstudio.com/item/akari-1at-unused/</link>
       <g:image_link>https://tacktackstudio.com/assets/products/akari-1at-unused/1.png</g:image_link>
       <g:price>2800 HKD</g:price>
@@ -796,6 +796,32 @@
       <g:condition>new</g:condition>
       <g:brand>AKARI</g:brand>
       <g:google_product_category>2524</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-NOG-0018</g:id>
+      <title>AKARI 1A</title>
+      <description>AKARI 1A, washi paper over bamboo ribbing, handmade in Gifu. Brand new. HK-compatible light bulb included, so it's ready to use immediately.</description>
+      <link>https://tacktackstudio.com/item/akari-1a/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/akari-1a/01-1a-lit-cabinet-lifestyle-joan-lock.png</g:image_link>
+      <g:price>2800 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>AKARI</g:brand>
+      <g:google_product_category>4636</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>TT-NOG-0019</g:id>
+      <title>AKARI 1N</title>
+      <description>AKARI 1N, washi paper over bamboo ribbing, handmade in Gifu. Brand new. HK-compatible light bulb included, so it's ready to use immediately.</description>
+      <link>https://tacktackstudio.com/item/akari-1n/</link>
+      <g:image_link>https://tacktackstudio.com/assets/products/akari-1n/01-1n-lit-bedroom-lifestyle-joan-lock.png</g:image_link>
+      <g:price>2700 HKD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>AKARI</g:brand>
+      <g:google_product_category>4636</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
