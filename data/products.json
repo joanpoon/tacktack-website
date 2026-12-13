@@ -200,7 +200,7 @@
    "slug": "akari-22n",
    "zhType": "和紙桌燈",
    "featured": false,
-   "dropDate": "2026-12-06",
+   "dropDate": "2026-12-13",
    "brand": "AKARI",
    "designer": "Isamu Noguchi",
    "name": {
@@ -221,19 +221,19 @@
     "zh": "和紙、竹骨、鋼線"
    },
    "description": {
-    "en": "A washi table lamp on bamboo ribbing, handmade in Gifu. This AKARI 22N has found a new home. WhatsApp us for something similar.",
-    "zh": "和紙配竹骨的桌燈，日本岐阜人手製作。這盞 AKARI 22N 已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。"
+    "en": "AKARI 22N table lamp, washi paper over bamboo ribbing, handmade in Gifu. Brand new. HK-compatible light bulb included, so it's ready to use immediately.",
+    "zh": "AKARI 22N 桌燈，和紙配竹骨，日本岐阜人手製作。全新。附香港適用燈泡，到手即可使用。"
    },
    "details": {
     "en": [
      "Handmade in Gifu, Japan",
      "Folds flat for moving",
-     "Brand new"
+     "Brand new."
     ],
     "zh": [
      "日本岐阜人手製作",
      "可摺平，搬運方便",
-     "全新"
+     "全新。"
     ]
    },
    "category": "lighting",
@@ -244,7 +244,7 @@
      "zh": "全新。"
     }
    },
-   "status": "sold",
+   "status": "inquire",
    "fulfilment": "both",
    "sizeGuide": false,
    "hidePublicSku": true,
@@ -255,11 +255,241 @@
     "zh": "22N 桌燈"
    },
    "photos": [
-    "/assets/products/akari-22n/1.jpg"
+    "/assets/products/akari-22n/01-22n-lit-table-lifestyle-joan-lock.png",
+    "/assets/products/akari-22n/02-22n-lit-bedroom-pink-bed-joan-lock.png",
+    "/assets/products/akari-22n/03-22n-unlit-bedroom-daylight-joan-lock.png",
+    "/assets/products/akari-22n/04-22n-lit-living-chair-joan-lock.png"
    ],
    "photoAlt": {
-    "en": "Isamu Noguchi AKARI 22N table lamp, lit, on a wood table with books and candles: a washi shade on bamboo ribbing",
-    "zh": "野口勇 AKARI 22N 和紙桌燈亮燈，放在木桌上，旁邊有書和蠟燭：和紙配竹骨燈罩"
+    "en": "AKARI 22N table lamp, lit, on a wood table",
+    "zh": "AKARI 22N 桌燈亮燈，放在木桌上"
+   },
+   "newFrom": "2026-12-13",
+   "inquire": true,
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "storyKey": "isamu-noguchi",
+   "price": 3080,
+   "photoAlts": {
+    "en": [
+     "AKARI 22N table lamp, lit, on a wood table",
+     "AKARI 22N table lamp, lit, beside a pink bed",
+     "AKARI 22N table lamp in daylight in a bedroom",
+     "AKARI 22N table lamp, lit, beside a chair"
+    ],
+    "zh": [
+     "AKARI 22N 桌燈亮燈，放在木桌上",
+     "AKARI 22N 桌燈亮燈，放在粉紅色床邊",
+     "AKARI 22N 桌燈在日光下，放在睡房",
+     "AKARI 22N 桌燈亮燈，放在椅子旁"
+    ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Overall: Diameter 42.5 cm; Height 61 cm",
+     "zh": "整體尺寸：直徑 42.5 cm；高 61 cm"
+    }
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-13",
+   "newFrom": "2026-12-13",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "variantOrder": 13,
+   "variantLabel": {
+    "en": "37D",
+    "zh": "37D"
+   },
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "slug": "akari-37d",
+   "zhType": "和紙吊燈",
+   "name": {
+    "en": "AKARI 37D Pendant",
+    "zh": "AKARI 37D 吊燈"
+   },
+   "model": "37D",
+   "description": {
+    "en": "A round AKARI 37D pendant. Washi paper over bamboo ribbing, handmade in Gifu. Brand new.",
+    "zh": "圓形 AKARI 37D 吊燈。和紙配竹骨，日本岐阜人手製作。全新。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Shade only. Hong Kong wiring and installation are available on request."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "只售燈罩。香港電線及安裝可按需要安排。"
+    ]
+   },
+   "price": 2480,
+   "photos": [
+    "/assets/products/akari-37d/01-37d-lit-black-background-joan-lock.png",
+    "/assets/products/akari-37d/02-37d-lit-shoji-dining-joan-lock.png"
+   ],
+   "photoAlt": {
+    "en": "AKARI 37D pendant, a lit round washi shade on a black background",
+    "zh": "AKARI 37D 吊燈，黑色背景上亮着的圓形和紙燈罩"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 37D pendant, a lit round washi shade on a black background",
+     "AKARI 37D pendant, lit, hanging in front of a shoji screen over a dining table"
+    ],
+    "zh": [
+     "AKARI 37D 吊燈，黑色背景上亮着的圓形和紙燈罩",
+     "AKARI 37D 吊燈亮燈，掛在障子前的餐桌上方"
+    ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Shade: Width 38 cm; Height 35 cm",
+     "zh": "燈罩：闊 38 cm；高 35 cm"
+    }
+   },
+   "notices": [
+    "cordNotIncluded"
+   ],
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    },
+    "electrics": {
+     "en": "Shade only. Hong Kong wiring and installation are available on request.",
+     "zh": "只售燈罩。香港電線及安裝可按需要安排。"
+    }
+   }
+  },
+  {
+   "featured": false,
+   "dropDate": "2026-12-13",
+   "newFrom": "2026-12-13",
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "category": "lighting",
+   "status": "inquire",
+   "inquire": true,
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "variantGroup": "akari-shop",
+   "variantOrder": 14,
+   "variantLabel": {
+    "en": "50EN",
+    "zh": "50EN"
+   },
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "fulfilment": "both",
+   "storyKey": "isamu-noguchi",
+   "slug": "akari-50en",
+   "zhType": "和紙吊燈",
+   "name": {
+    "en": "AKARI 50EN Pendant",
+    "zh": "AKARI 50EN 吊燈"
+   },
+   "model": "50EN",
+   "description": {
+    "en": "An oval AKARI 50EN pendant. Washi paper over bamboo ribbing, handmade in Gifu. Brand new.",
+    "zh": "橢圓形 AKARI 50EN 吊燈。和紙配竹骨，日本岐阜人手製作。全新。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Shade only. Hong Kong wiring and installation are available on request."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "只售燈罩。香港電線及安裝可按需要安排。"
+    ]
+   },
+   "price": 2980,
+   "photos": [
+    "/assets/products/akari-50en/01-50en-lit-coastal-living-joan-lock.png",
+    "/assets/products/akari-50en/02-50en-dining-table-joan-lock.png",
+    "/assets/products/akari-50en/03-50en-lit-lounge-chaises-joan-lock.png"
+   ],
+   "photoAlt": {
+    "en": "AKARI 50EN pendant, lit, hanging in a coastal living room",
+    "zh": "AKARI 50EN 吊燈亮燈，掛在臨海客廳"
+   },
+   "photoAlts": {
+    "en": [
+     "AKARI 50EN pendant, lit, hanging in a coastal living room",
+     "AKARI 50EN pendant hanging over a dining table",
+     "AKARI 50EN pendant, lit, hanging above lounge chairs"
+    ],
+    "zh": [
+     "AKARI 50EN 吊燈亮燈，掛在臨海客廳",
+     "AKARI 50EN 吊燈掛在餐桌上方",
+     "AKARI 50EN 吊燈亮燈，掛在躺椅上方"
+    ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Shade: Width 51 cm; Height 26 cm",
+     "zh": "燈罩：闊 51 cm；高 26 cm"
+    }
+   },
+   "notices": [
+    "cordNotIncluded"
+   ],
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    },
+    "electrics": {
+     "en": "Shade only. Hong Kong wiring and installation are available on request.",
+     "zh": "只售燈罩。香港電線及安裝可按需要安排。"
+    }
    }
   },
   {

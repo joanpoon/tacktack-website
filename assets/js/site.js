@@ -513,7 +513,7 @@
       return '<li><a href="' + url(x) + '">' + esc(L(x.name)) + "</a></li>";
     }).join("") + "</ul></section>";
   }
-  var AKARI_FAMILY = ["akari-40dl", "akari-45a", "akari-45d", "akari-1ad", "akari-1ag", "akari-1a", "akari-1n", "akari-55d", "akari-1at", "akari-1at-unused", "akari-30a", "akari-45d-sold", "akari-55d-sold", "akari-30a-sold", "akari-26a", "akari-22n"];
+  var AKARI_FAMILY = ["akari-40dl", "akari-45a", "akari-45d", "akari-1ad", "akari-1ag", "akari-1a", "akari-1n", "akari-55d", "akari-1at", "akari-1at-unused", "akari-30a", "akari-45d-sold", "akari-55d-sold", "akari-30a-sold", "akari-26a", "akari-22n", "akari-37d", "akari-50en"];
   function related(p) {
     if (AKARI_FAMILY.indexOf(p.slug) >= 0) {
       var mates = AKARI_FAMILY.filter(function (s) { return s !== p.slug; }).map(function (s) {
@@ -580,7 +580,7 @@
       discoverLinks(p) +
       '<div class="sticky-cta" id="sticky-cta"><div class="p">' + (s.st === "sold" ? esc(t.badge.sold) : (inquire(p) && !hasPublicPrice(p) ? esc(t.inquire) : money(p.price))) + "<small>" + esc(name) + '</small></div><a class="btn" href="' + cta.href + '" target="_blank" rel="noopener">' + WA_ICON + "WhatsApp</a></div>";
   }
-  var LIVE_PARTS = [".pdp-info > .badges", ".pdp-price", ".pdp-stock", "#main-cta", "#policy-text", "#more", "#sticky-cta"];
+  var LIVE_PARTS = [".pdp-info > .badges", "[data-colour-nav]", ".pdp-price", ".pdp-stock", "#main-cta", "#policy-text", "#more", "#sticky-cta"];
   function renderProduct() {
     var root = $("#product-root"); if (!root) return;
     var p = findProduct(), t = T();
