@@ -79,6 +79,14 @@ PAGES = {
         "Sold: HAY Barro Plate Set of 2 Φ18 · Off-white | Tack, tack!",
         "HAY Barro Plate Set of 2 Φ18 · Off-white has found a new home. WhatsApp us for something similar.",
     ),
+    "item/akari-40dl/index.html": (
+        "Sold: Isamu Noguchi AKARI 40DL Pendant | Tack, tack!",
+        "Isamu Noguchi AKARI 40DL pendant, a spherical washi shade on bamboo ribbing, has found a new home. WhatsApp us for something similar.",
+    ),
+    "item/nounou-potpot-blue/index.html": (
+        "Sold: NouNou PotPot · Blue | Tack, tack!",
+        "NouNou PotPot · Blue has found a new home. WhatsApp us for something similar.",
+    ),
     "item/andtradition-mist-pendant-ap15/index.html": (
         "&Tradition Mist AP15 pendant, Hong Kong | Tack, tack!",
         None,
