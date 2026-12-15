@@ -2939,17 +2939,15 @@
     }
    },
    "price": 1150,
-   "status": "pre-order",
-   "stockNote": {
-    "en": "Next batch arriving soon. Pre-order available.",
-    "zh": "下一批即將到貨。仍可預購。"
-   },
+   "status": "available",
    "fulfilment": "both",
    "notices": [
     "moreColours"
    ],
    "photos": [
-    "/assets/products/heller-swell-black/1.jpg"
+    "/assets/products/heller-swell-black/1.jpg",
+    "/assets/products/heller-swell-black/2.png",
+    "/assets/products/heller-swell-black/3.png"
    ],
    "photoAlt": {
     "en": "Heller Swell wall catchall in Black by Anna Dawson on a white background",
@@ -2957,10 +2955,14 @@
    },
    "photoAlts": {
     "en": [
-     "Heller Swell wall catchall in Black by Anna Dawson on a white background"
+     "Heller Swell wall catchall in Black by Anna Dawson on a white background",
+     "The Black Heller Swell on a white wall above a yellow bench, with a dark jacket, two green balls and sunglasses",
+     "The Black Heller Swell on a white wall with a brown jacket and a yellow-and-black helmet"
     ],
     "zh": [
-     "黑色 Heller Swell 波浪掛牆收納，Anna Dawson 設計，白色背景"
+     "黑色 Heller Swell 波浪掛牆收納，Anna Dawson 設計，白色背景",
+     "黑色 Heller Swell 掛在白牆上，下方是黃色長凳，掛着深色外套，收納槽放着兩顆綠球和太陽眼鏡",
+     "黑色 Heller Swell 掛在白牆上，掛着啡色外套及黃黑色頭盔"
     ]
    },
    "storyKey": "anna-dawson",
@@ -3027,11 +3029,7 @@
     }
    },
    "price": 1150,
-   "status": "pre-order",
-   "stockNote": {
-    "en": "Next batch arriving soon. Pre-order available.",
-    "zh": "下一批即將到貨。仍可預購。"
-   },
+   "status": "available",
    "fulfilment": "both",
    "notices": [
     "moreColours"
@@ -3594,8 +3592,8 @@
     "zh": "藍色"
    },
    "description": {
-    "en": "Anna Dawson shaped Swell after the rhythm of ocean waves. This Blue one has found a new home. WhatsApp us for something similar. Blue is still open to pre-order.",
-    "zh": "Anna Dawson 以海浪的起伏設計 Swell。這件藍色已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。藍色仍可預購。"
+    "en": "Anna Dawson shaped Swell after the rhythm of ocean waves. This Blue one has found a new home. WhatsApp us for something similar. Blue is still available.",
+    "zh": "Anna Dawson 以海浪的起伏設計 Swell。這件藍色已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。藍色仍有現貨。"
    },
    "category": "decor",
    "status": "sold",
@@ -3660,8 +3658,8 @@
     "zh": "黑色"
    },
    "description": {
-    "en": "Anna Dawson shaped Swell after the rhythm of ocean waves. This Black one has found a new home. WhatsApp us for something similar. Black is still open to pre-order.",
-    "zh": "Anna Dawson 以海浪的起伏設計 Swell。這件黑色已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。黑色仍可預購。"
+    "en": "Anna Dawson shaped Swell after the rhythm of ocean waves. This Black one has found a new home. WhatsApp us for something similar. Black is still available.",
+    "zh": "Anna Dawson 以海浪的起伏設計 Swell。這件黑色已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。黑色仍有現貨。"
    },
    "category": "decor",
    "status": "sold",
