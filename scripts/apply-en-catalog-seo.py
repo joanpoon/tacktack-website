@@ -71,9 +71,9 @@ PAGES = {
         "Sold: &Tradition Journey SHY2 wall lamp | Tack, tack!",
         "&Tradition Journey SHY2 wall lamp has found a new home. WhatsApp us for something similar.",
     ),
-    "item/hay-barro-bowl-natural/index.html": (
-        "Sold: HAY Barro Bowl Set of 2 · Natural | Tack, tack!",
-        "HAY Barro Bowl Set of 2 · Natural has found a new home. WhatsApp us for something similar.",
+    "item/hay-barro-bowl-light-blue/index.html": (
+        "Sold: HAY Barro Bowl Set of 2 · Light blue | Tack, tack!",
+        "HAY Barro Bowl Set of 2 · Light blue has found a new home. WhatsApp us for something similar.",
     ),
     "item/hay-barro-plate-18-off-white/index.html": (
         "Sold: HAY Barro Plate Set of 2 Φ18 · Off-white | Tack, tack!",

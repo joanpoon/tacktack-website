@@ -5857,7 +5857,7 @@
   {
    "featured": false,
    "dropDate": "2026-11-19",
-   "status": "available",
+   "status": "sold",
    "fulfilment": "both",
    "sizeGuide": false,
    "hidePublicSku": true,
@@ -5934,7 +5934,7 @@
   {
    "featured": false,
    "dropDate": "2026-12-11",
-   "status": "sold",
+   "status": "available",
    "fulfilment": "both",
    "sizeGuide": false,
    "hidePublicSku": true,
