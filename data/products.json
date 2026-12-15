@@ -2903,10 +2903,6 @@
     "en": "Recycled ABS plastic",
     "zh": "再生 ABS 塑膠"
    },
-   "origin": {
-    "en": "Made in USA",
-    "zh": "美國製造"
-   },
    "description": {
     "en": "Anna Dawson, a California surfer, shaped Swell after the rhythm of ocean waves. The crests catch coats, bags and caps; the troughs cradle keys and sunglasses. It's the entryway fix for a small flat that also happens to look like a sculpture. Black is the most graphic of the colours: a bold, clean wave that stands out on a white or pale wall.",
     "zh": "設計師 Anna Dawson 是加州的衝浪愛好者，Swell 的線條就是海浪的起伏。浪尖可以掛外套、袋和帽，浪谷可以放鎖匙和太陽眼鏡。小單位玄關的收納救星，掛上牆又像一件雕塑。黑色是線條感最強的一款：俐落鮮明的一道浪，在白色或淺色牆面上格外突出。"
@@ -2945,23 +2941,23 @@
     "moreColours"
    ],
    "photos": [
-    "/assets/products/heller-swell-black/1.jpg",
     "/assets/products/heller-swell-black/2.png",
+    "/assets/products/heller-swell-black/1.jpg",
     "/assets/products/heller-swell-black/3.png"
    ],
    "photoAlt": {
-    "en": "Heller Swell wall catchall in Black by Anna Dawson on a white background",
-    "zh": "黑色 Heller Swell 波浪掛牆收納，Anna Dawson 設計，白色背景"
+    "en": "The Black Heller Swell on a white wall above a yellow bench, with a dark jacket, two green balls and sunglasses",
+    "zh": "黑色 Heller Swell 掛在白牆上，下方是黃色長凳，掛着深色外套，收納槽放着兩顆綠球和太陽眼鏡"
    },
    "photoAlts": {
     "en": [
-     "Heller Swell wall catchall in Black by Anna Dawson on a white background",
      "The Black Heller Swell on a white wall above a yellow bench, with a dark jacket, two green balls and sunglasses",
+     "Heller Swell wall catchall in Black by Anna Dawson on a white background",
      "The Black Heller Swell on a white wall with a brown jacket and a yellow-and-black helmet"
     ],
     "zh": [
-     "黑色 Heller Swell 波浪掛牆收納，Anna Dawson 設計，白色背景",
      "黑色 Heller Swell 掛在白牆上，下方是黃色長凳，掛着深色外套，收納槽放着兩顆綠球和太陽眼鏡",
+     "黑色 Heller Swell 波浪掛牆收納，Anna Dawson 設計，白色背景",
      "黑色 Heller Swell 掛在白牆上，掛着啡色外套及黃黑色頭盔"
     ]
    },
@@ -3683,10 +3679,6 @@
    "material": {
     "en": "Recycled ABS plastic",
     "zh": "再生 ABS 塑膠"
-   },
-   "origin": {
-    "en": "Made in USA",
-    "zh": "美國製造"
    },
    "year": {
     "en": "2022 design, launched by Heller 2023",
