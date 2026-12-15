@@ -2939,11 +2939,7 @@
     }
    },
    "price": 1150,
-   "status": "pre-order",
-   "stockNote": {
-    "en": "Next batch arriving soon. Pre-order available.",
-    "zh": "下一批即將到貨。仍可預購。"
-   },
+   "status": "available",
    "fulfilment": "both",
    "notices": [
     "moreColours"
@@ -3027,11 +3023,7 @@
     }
    },
    "price": 1150,
-   "status": "pre-order",
-   "stockNote": {
-    "en": "Next batch arriving soon. Pre-order available.",
-    "zh": "下一批即將到貨。仍可預購。"
-   },
+   "status": "available",
    "fulfilment": "both",
    "notices": [
     "moreColours"
