@@ -2945,7 +2945,9 @@
     "moreColours"
    ],
    "photos": [
-    "/assets/products/heller-swell-black/1.jpg"
+    "/assets/products/heller-swell-black/1.jpg",
+    "/assets/products/heller-swell-black/2.png",
+    "/assets/products/heller-swell-black/3.png"
    ],
    "photoAlt": {
     "en": "Heller Swell wall catchall in Black by Anna Dawson on a white background",
@@ -2953,10 +2955,14 @@
    },
    "photoAlts": {
     "en": [
-     "Heller Swell wall catchall in Black by Anna Dawson on a white background"
+     "Heller Swell wall catchall in Black by Anna Dawson on a white background",
+     "The Black Heller Swell on a white wall above a yellow bench, with a dark jacket, two green balls and sunglasses",
+     "The Black Heller Swell on a white wall with a brown jacket and a yellow-and-black helmet"
     ],
     "zh": [
-     "黑色 Heller Swell 波浪掛牆收納，Anna Dawson 設計，白色背景"
+     "黑色 Heller Swell 波浪掛牆收納，Anna Dawson 設計，白色背景",
+     "黑色 Heller Swell 掛在白牆上，下方是黃色長凳，掛着深色外套，收納槽放着兩顆綠球和太陽眼鏡",
+     "黑色 Heller Swell 掛在白牆上，掛着啡色外套及黃黑色頭盔"
     ]
    },
    "storyKey": "anna-dawson",
