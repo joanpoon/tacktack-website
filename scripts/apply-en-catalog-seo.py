@@ -44,8 +44,8 @@ PAGES = {
         "Showroom pickup by appointment or delivery across Hong Kong, quoted on WhatsApp before you pay. Small pieces by courier, large furniture by movers.",
     ),
     "item/akari-30a/index.html": (
-        "Sold: Isamu Noguchi AKARI 30A Pendant | Tack, tack!",
-        "Isamu Noguchi AKARI 30A pendant, a 30 cm washi shade on bamboo ribbing, has found a new home. WhatsApp us for something similar.",
+        "AKARI 30A pendant, Hong Kong | Tack, tack!",
+        "An Isamu Noguchi AKARI 30A pendant in Hong Kong. Washi over bamboo ribbing, handmade in Gifu. Enquire on WhatsApp.",
     ),
     "item/andtradition-flowerpot-vp9-dark-green/index.html": (
         "&Tradition Flowerpot VP9 Dark Green, Hong Kong | Tack, tack!",
@@ -80,6 +80,10 @@ PAGES = {
         "HAY Barro Plate Set of 2 Φ18 · Off-white has found a new home. WhatsApp us for something similar.",
     ),
     "item/akari-40dl/index.html": (
+        "AKARI 40DL pendant, Hong Kong | Tack, tack!",
+        "A spherical Isamu Noguchi AKARI 40DL pendant in Hong Kong. Washi over bamboo ribbing, handmade in Gifu. Brand new. Enquire on WhatsApp.",
+    ),
+    "item/akari-40dl-sold/index.html": (
         "Sold: Isamu Noguchi AKARI 40DL Pendant | Tack, tack!",
         "Isamu Noguchi AKARI 40DL pendant, a spherical washi shade on bamboo ribbing, has found a new home. WhatsApp us for something similar.",
     ),
