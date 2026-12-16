@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "homepageDrop": [
   "akari-40dl",
   "akari-45a",
@@ -6640,8 +6640,7 @@
     "zh": "和紙、竹骨、鋼線"
    },
    "category": "lighting",
-   "status": "inquire",
-   "inquire": true,
+   "status": "sold",
    "hidePublicSku": true,
    "sizeGuide": false,
    "variantGroup": "akari-shop",
@@ -6649,10 +6648,6 @@
    "variantLabel": {
     "en": "1N",
     "zh": "1N"
-   },
-   "stockNote": {
-    "en": "Available now",
-    "zh": "現貨供應"
    },
    "fulfilment": "both",
    "storyKey": "isamu-noguchi",
