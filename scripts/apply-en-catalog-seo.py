@@ -91,6 +91,10 @@ PAGES = {
         "Sold: Isamu Noguchi AKARI 1N table lamp | Tack, tack!",
         "Isamu Noguchi AKARI 1N table lamp, washi over bamboo ribbing, has found a new home. WhatsApp us for something similar.",
     ),
+    "item/akari-1at-unused/index.html": (
+        "Sold: Isamu Noguchi AKARI 1AT, unused, with box, no original bulb | Tack, tack!",
+        "The unused Isamu Noguchi AKARI 1AT, with box and no original bulb, has found a new home. WhatsApp us for something similar. The brand-new 1AT is still available.",
+    ),
     "item/nounou-potpot-blue/index.html": (
         "Sold: NouNou PotPot · Blue | Tack, tack!",
         "NouNou PotPot · Blue has found a new home. WhatsApp us for something similar.",
