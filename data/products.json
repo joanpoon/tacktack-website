@@ -6836,15 +6836,10 @@
     "zh": "和紙、竹骨、鋼線"
    },
    "category": "lighting",
-   "status": "inquire",
-   "inquire": true,
+   "status": "sold",
    "hidePublicSku": true,
    "sizeGuide": false,
    "variantGroup": "akari-shop",
-   "stockNote": {
-    "en": "Available now",
-    "zh": "現貨供應"
-   },
    "fulfilment": "both",
    "storyKey": "isamu-noguchi",
    "slug": "akari-1at-unused",
