@@ -1910,7 +1910,7 @@
     }
    },
    "price": 1380,
-   "status": "pre-order",
+   "status": "available",
    "fulfilment": "both",
    "photos": [
     "/assets/products/dulton-double-face-clock-green/1.jpg",
@@ -1937,10 +1937,6 @@
     ]
    },
    "storyKey": "dulton",
-   "stockNote": {
-    "en": "Next batch arriving soon. Pre-order available.",
-    "zh": "下一批即將到貨。仍可預購。"
-   },
    "variantGroup": "dulton-double-face"
   },
   {
