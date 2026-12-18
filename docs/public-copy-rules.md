@@ -10,6 +10,8 @@ Joan locked these on **21 Oct 2026** after rejects on [PR #57](https://github.co
 
 **8 Nov 2026.** Joan widened the privacy bans. Vendor, freight forwarder, supplier shipping, a purchase city or date, wholesale source, and named suppliers such as Lamp Twist stay off public pages. Customer delivery, “Made in …”, the selling price, and Heller’s “in collaboration with MoMA” stay.
 
+**2 Dec 2026.** The 1 Dec pages still had review labels and a Thursday-locked drop. Review labels never ship. Drop day is set each week, not locked to Thursday (Joan, 25 Nov 2026). `homepageDrop` is only the rail’s slug list. `renderHome()` in `assets/js/site.js` pins that rail and does not write a weekday. `#drop-date` is fixed text (“A new drop every week”), the same kind of standing line as the announce bar and the facts “New pieces” / 「上新」 sentence. Those are templates. A homepage title or lede may name Thursday only when every pinned piece’s `newFrom` (or `dropDate`, when `newFrom` is empty) falls on a Thursday. `Fresh Thursday`, `every Thursday`, `逢星期四上新`, and `每週四上新` still fail in a Thursday week. They are the standing label.
+
 Live catalog copy lives in:
 
 - `data/products.json` (names, descriptions, details, condition notes)
@@ -94,13 +96,15 @@ Clear bans. The checker fails closed on these.
 | `privacy-purchase-place` | bought / purchased / sourced in a city, purchase date, bought on YYYY, 在大阪購入, 入貨日期 | Where or when we bought it. “Made in Japan” / 日本製造 stays. |
 | `privacy-wholesale` | wholesale from, at wholesale, 批發自, 批發價入 | Purchase source. “Wholesale lighting” as a design category stays. |
 | `privacy-named-supplier` | Lamp Twist, LampTwist, lamp twist. Add the next internal name to `names`. | Never public. The checker matches spaces and hyphens loosely. Do not add bare MoMA. |
+| `review-label` | `announce-label` as a class or id. The phrases `Current line` and `現時這句`. `Draft`, `Option`, and `New line` only as a label: `>Draft<`, `>Option<`, `>New line<`, or the whole text inside `.announce-label` | Ordinary prose stays: “color options”, “a draft stopper”, “new line of furniture”. Internal comments and review chips never ship. |
+| `thursday-locked-drop` | A drop line baked to Thursday: `Fresh Thursday`, `every Thursday`, `Thursdays`, `逢星期四`, `逢週四`, `每週四`, `每星期四`. The same day name used as a standing label in the announce bar or in `assets/js/strings.js` | Homepage copy may name this Thursday (`This Thursday's drop`, `星期四上新`, `本週四`) only when that week’s `homepageDrop` dates are all Thursday. `New pieces every Thursday` and `逢星期四上新` still fail on the homepage: they are the fixed template. A Thursday that is not a drop line stays, including “on a Thursday afternoon”. |
 
 <!-- check-public-copy:rules -->
 ```json
 {
   "locked": "2026-10-21",
-  "updated": "2026-11-08",
-  "source": "Joan locks from 21 Oct 2026 rejects on PR #57 and follow-ups. 23 Oct 2026 lifted brand-new-boxed. 5 Nov 2026 added hold-end, deposit-tier, and a tighter raw-sku body ban. 8 Nov 2026 widened privacy bans: vendor, forwarder, supplier shipping, purchase city and date, wholesale source, and named suppliers.",
+  "updated": "2026-12-02",
+  "source": "Joan locks from 21 Oct 2026 rejects on PR #57 and follow-ups. 23 Oct 2026 lifted brand-new-boxed. 5 Nov 2026 added hold-end, deposit-tier, and a tighter raw-sku body ban. 8 Nov 2026 widened privacy bans: vendor, forwarder, supplier shipping, purchase city and date, wholesale source, and named suppliers. 2 Dec 2026 added review-label and thursday-locked-drop after the 1 Dec leak. Drop day is set each week (25 Nov 2026), not locked to Thursday.",
   "scan": {
     "globs": [
       "data/products.json",
@@ -432,6 +436,56 @@ Clear bans. The checker fails closed on these.
       "reason": "Named internal suppliers stay off public pages. Add another name to names. Do not add bare MoMA.",
       "names": [
         "Lamp Twist"
+      ]
+    },
+    {
+      "id": "review-label",
+      "scope": "all",
+      "reason": "Internal review labels never ship. Current line and 現時這句 fail anywhere. Draft, Option, and New line fail only as a short label or inside announce-label.",
+      "patterns": [
+        "\\bannounce-label\\b",
+        "\\bCurrent line\\b",
+        "現時這句",
+        ">\\s*Draft\\s*<",
+        ">\\s*Option\\s*<",
+        ">\\s*New line\\s*<"
+      ]
+    },
+    {
+      "id": "thursday-locked-drop",
+      "scope": "all",
+      "reason": "Drop day is set each week (25 Nov 2026), not locked to Thursday. patterns are standing labels and fail everywhere, including a Thursday week. week_patterns may name this Thursday only on allow_paths and allow_wheres, and only when every homepageDrop newFrom (or dropDate, if newFrom is empty) is a Thursday. The announce bar is a shared template, so a Thursday drop line there still fails. shared_paths are shared strings, not that week's homepage copy.",
+      "allow": "homepage-week-is-thursday",
+      "allow_paths": [
+        "index.html",
+        "zh/index.html"
+      ],
+      "allow_wheres": [
+        "zh/index.html"
+      ],
+      "shared_paths": [
+        "assets/js/strings.js"
+      ],
+      "patterns": [
+        "fresh\\s+thursday",
+        "every\\s+thursday",
+        "\\bthursdays\\b",
+        "逢星期四",
+        "逢[週周]四",
+        "每[週周]四",
+        "每星期四"
+      ],
+      "week_patterns": [
+        "\\bthis thursday\\b",
+        "\\bthursday(?:'s|’s)?\\s+drop\\b",
+        "\\bdrop\\b.{0,40}\\bthursday\\b",
+        "星期四上新",
+        "上新.{0,16}星期四",
+        "[週周]四上新",
+        "本[週周]四",
+        "本[週周]星期四",
+        "今個星期四",
+        "今個[週周]四"
       ]
     }
   ]
