@@ -56,6 +56,7 @@ CATEGORY_BY_TYPE = {
     "便攜燈": "4636",
     "和紙吊燈": "2524",
     "和紙燈": "4636",
+    "和紙桌燈": "4636",
     "吊燈": "2524",
     "鐘形吊燈": "2524",
     "壁燈": "6073",
@@ -527,7 +528,11 @@ def sync_product_node(node: dict, product: dict, lang: str, page_name: str, page
         node.pop("sku", None)
         changed = True
     brand = (product.get("brand") or "").strip()
-    if brand:
+    existing = node.get("brand")
+    existing_name = existing.get("name") if isinstance(existing, dict) else ""
+    # Keep a name already published on the page. The catalog key is sometimes
+    # shorter than that public brand line.
+    if brand and not existing_name:
         changed |= set_if(node, "brand", {"@type": "Brand", "name": brand})
     photos = product.get("photos") if isinstance(product.get("photos"), list) else []
     images = [absolute(photo) for photo in photos if isinstance(photo, str) and photo]
@@ -558,8 +563,18 @@ def sync_product_node(node: dict, product: dict, lang: str, page_name: str, page
         changed |= set_if(offer, "@type", "Offer")
         changed |= set_if(offer, "url", url)
         if inquire:
-            # Not PreOrder, not InStock, not SoldOut. Omit availability.
-            if offer.get("availability") in {
+            # A priced inquire listing whose page says "Available now" is in
+            # stock, same rule as the merchant feed. Any other inquire listing
+            # is not PreOrder, InStock, or SoldOut, so availability is omitted.
+            note = localized(product.get("stockNote"), "en")
+            priced_now = (
+                isinstance(price, (int, float))
+                and not isinstance(price, bool)
+                and note == "Available now"
+            )
+            if priced_now:
+                changed |= set_if(offer, "availability", "https://schema.org/InStock")
+            elif offer.get("availability") in {
                 "https://schema.org/PreOrder",
                 "https://schema.org/InStock",
                 "https://schema.org/SoldOut",
@@ -587,8 +602,10 @@ def sync_product_node(node: dict, product: dict, lang: str, page_name: str, page
                 offer.pop("priceCurrency", None)
                 changed = True
         elif isinstance(price, (int, float)) and not isinstance(price, bool):
-            changed |= set_if(offer, "price", price)
-            changed |= set_if(offer, "priceCurrency", "HKD")
+            # A sold page that publishes no price stays that way.
+            if not (status == "sold" and "price" not in offer):
+                changed |= set_if(offer, "price", price)
+                changed |= set_if(offer, "priceCurrency", "HKD")
     return changed
 
 
@@ -799,6 +816,29 @@ def self_test() -> None:
     assert live_inquire["availability"] == "in_stock"
     assert live_inquire["google_product_category"] == "4636"
     assert "availability_date" not in live_inquire
+    live_node = {"@type": "Product", "offers": {"@type": "Offer"}}
+    assert sync_product_node(live_node, {
+        "slug": "akari-22n",
+        "status": "inquire",
+        "inquire": True,
+        "sku": "TT-NOG-0025",
+        "price": 3080,
+        "brand": "AKARI",
+        "stockNote": {"en": "Available now", "zh": "現貨供應"},
+        "condition": {"grade": "brand-new"},
+    }, "en", "AKARI 22N", "A lamp.")
+    assert live_node["sku"] == "TT-NOG-0025"
+    assert live_node["offers"]["availability"] == "https://schema.org/InStock"
+    ask_node = {"@type": "Product", "offers": {"@type": "Offer", "availability": "https://schema.org/InStock"}}
+    sync_product_node(ask_node, {
+        "slug": "ask-lamp",
+        "status": "inquire",
+        "inquire": True,
+        "price": 100,
+        "stockNote": {"en": "Ask us"},
+        "condition": {"grade": "brand-new"},
+    }, "en", "Ask lamp", "A lamp.")
+    assert "availability" not in ask_node["offers"]
 
 
 def main() -> None:
