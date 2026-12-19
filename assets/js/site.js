@@ -299,8 +299,14 @@
     el.setAttribute("data-sig", s);
   }
   function setHTML(el, h) { if (el && el.innerHTML !== h) el.innerHTML = h; }
+  function listedDate(p) {
+    var drop = p.dropDate || "", neu = p.newFrom || "";
+    return drop > neu ? drop : neu;
+  }
   function byNewest(a, b) { return (b.dropDate || "").localeCompare(a.dropDate || "") || (b.featured ? 1 : 0) - (a.featured ? 1 : 0); }
+  function byListed(a, b) { return listedDate(b).localeCompare(listedDate(a)) || (b.featured ? 1 : 0) - (a.featured ? 1 : 0); }
   function soldLast(a, b) { return (state(a).st === "sold" ? 1 : 0) - (state(b).st === "sold" ? 1 : 0) || byNewest(a, b); }
+  function soldLastListed(a, b) { return (state(a).st === "sold" ? 1 : 0) - (state(b).st === "sold" ? 1 : 0) || byListed(a, b); }
   function pinDrop(list) {
     var pin = (DATA && DATA.homepageDrop) || [], by = {}, seen = {}, head = [];
     list.forEach(function (p) { by[p.slug] = p; });
@@ -415,7 +421,7 @@
         return f.sort === "price-asc" ? ap - bp : bp - ap;
       }
       if (f.sort === "brand") return ((a.brand || "") + L(a.name)).localeCompare((b.brand || "") + L(b.name));
-      return soldLast(a, b);
+      return soldLastListed(a, b);
     });
   }
   function options(sel, pairs, value) {
@@ -438,7 +444,7 @@
     options($("#f-sort"), ["newest", "price-asc", "price-desc", "brand"].map(function (k) { return [k, t.sort[k]]; }), f.sort);
     var list = applyFilters(PRODUCTS, f);
     // Default shop view leads with the pinned New this week rail, then everything else.
-    if (f.sort === "newest" && !f.category && !f.brand && f.price === "any" && f.status === "active") list = pinDrop(list);
+    // Shop Newest follows the latest listing date. Do not pin the older homepage drop ahead of newer listings.
     var rc = $("#result-count"); if (rc && rc.textContent) rc.textContent = "";
     var dirty = f.category || f.brand || f.status !== "active" || f.price !== "any";
     $("#reset").hidden = !dirty;
