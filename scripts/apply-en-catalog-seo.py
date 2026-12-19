@@ -52,8 +52,32 @@ PAGES = {
         None,
     ),
     "item/andtradition-flowerpot-vp9-matt-black/index.html": (
+        "&Tradition Flowerpot VP9 Matt Black, Hong Kong | Tack, tack!",
+        "&Tradition Flowerpot VP9 in Matt Black, Excellent. HK$1,280 in Hong Kong. New retail about HK$1,740.",
+    ),
+    "item/andtradition-flowerpot-vp9-matt-black-sold/index.html": (
         "Sold: &Tradition Flowerpot VP9, Matt Black | Tack, tack!",
         "&Tradition Flowerpot VP9 portable lamp in Matt Black has found a new home. WhatsApp us for something similar.",
+    ),
+    "item/andtradition-flowerpot-vp9-matt-white/index.html": (
+        "&Tradition Flowerpot VP9 Matt White, Hong Kong | Tack, tack!",
+        "&Tradition Flowerpot VP9 in Matt White, Excellent. HK$1,250 in Hong Kong. New retail about HK$1,740.",
+    ),
+    "item/andtradition-flowerpot-vp9-matt-light-grey/index.html": (
+        "&Tradition Flowerpot VP9 Matt Light Grey, Hong Kong | Tack, tack!",
+        "&Tradition Flowerpot VP9 in Matt Light Grey, Excellent. HK$1,250 in Hong Kong. New retail about HK$1,740.",
+    ),
+    "item/andtradition-flowerpot-vp9-tangy-pink/index.html": (
+        "&Tradition Flowerpot VP9 Tangy Pink, Hong Kong | Tack, tack!",
+        "&Tradition Flowerpot VP9 in Tangy Pink, Excellent. HK$1,280 in Hong Kong. New retail about HK$1,740.",
+    ),
+    "item/andtradition-flowerpot-vp9-cobalt-blue/index.html": (
+        "&Tradition Flowerpot VP9 Cobalt Blue, Hong Kong | Tack, tack!",
+        "&Tradition Flowerpot VP9 in Cobalt Blue, Excellent. HK$1,280 in Hong Kong. New retail about HK$1,740.",
+    ),
+    "item/andtradition-flowerpot-vp9-stone-blue/index.html": (
+        "&Tradition Flowerpot VP9 Stone Blue, Hong Kong | Tack, tack!",
+        "&Tradition Flowerpot VP9 in Stone Blue, Excellent. HK$1,280 in Hong Kong. New retail about HK$1,740.",
     ),
     "item/andtradition-flowerpot-vp9-mustard/index.html": (
         "&Tradition Flowerpot VP9 Mustard, Hong Kong | Tack, tack!",
