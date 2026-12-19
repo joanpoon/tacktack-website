@@ -124,6 +124,10 @@ PAGES = {
         "Vitra Design Museum The Chair Collection poster has found a new home. WhatsApp us for something similar.",
     ),
     "item/nounou-potpot-blue/index.html": (
+        "NouNou PotPot · Blue | Tack, tack!",
+        "NouNou PotPot in blue. Brand new, in Hong Kong now.",
+    ),
+    "item/nounou-potpot-blue-sold/index.html": (
         "Sold: NouNou PotPot · Blue | Tack, tack!",
         "NouNou PotPot · Blue has found a new home. WhatsApp us for something similar.",
     ),

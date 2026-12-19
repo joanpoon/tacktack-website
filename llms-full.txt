@@ -16,7 +16,7 @@
 - Returns: all sales are final; if a piece is materially different from its description when you view it, the deposit is refunded in full.
 
 ## Brands
-- [NouNou](https://tacktackstudio.com/brand/nounou/): NouNou homeware. The PotPot in blue has found a new home. The Blue Giant Rug is brand new and in Hong Kong now.
+- [NouNou](https://tacktackstudio.com/brand/nounou/): NouNou homeware. The PotPot in blue and the Blue Giant Rug are brand new and in Hong Kong now.
 - [Isamu Noguchi AKARI](https://tacktackstudio.com/brand/isamu-noguchi-akari/): AKARI is the series of paper light sculptures Isamu Noguchi began in 1951, after visiting Gifu, a Japanese town known for its paper lanterns. Every shade is washi paper stretched over bamboo ribbing, and each one is still made by hand by Ozeki & Co. in Gifu. Every listing here carries an honest condition grade and real measurements. Hong Kong wiring and installation are available on request.
 - [DULTON](https://tacktackstudio.com/brand/dulton/): DULTON is a Japanese homeware brand known for taking everyday, utilitarian objects and making them more fun to live with. Its Double Face Clock borrows from the two-sided clocks hung in train stations and public buildings, redrawn as a long, low rectangle that suits homes with lower ceilings. The grey Double Face clock is in stock in Hong Kong. Black is in stock in Hong Kong. Green is in stock in Hong Kong, brand new. An earlier green clock has found a new home: https://tacktackstudio.com/item/dulton-double-face-clock-green/. They're rental-friendly: stand one on a shelf, or mount it on the wall.
 - [Heller](https://tacktackstudio.com/brand/heller/): Heller is the American design brand behind Swell, the wave-shaped wall catchall by designer and California surfer Anna Dawson. Heller spotted her prototype at WantedDesign in 2022 and launched it at ICFF in 2023, in collaboration with MoMA; the smaller Swell Mini followed in 2025. Both hang on the wall and hold everyday things, from coats and bags to keys and glasses, which makes them a practical fit for a Hong Kong entryway.
@@ -33,6 +33,8 @@
 - [Yoshitomo Nara](https://tacktackstudio.com/designer/yoshitomo-nara/): Sweet, a little defiant, and impossible to ignore.
 
 ## Pieces
+- [ferm LIVING Ceramic Basket · Large, Cashmere](https://tacktackstudio.com/item/ferm-living-ceramic-basket-large/): Large Ceramic Basket in Cashmere, Ø23.5 cm × H 21 cm. Brand new. Available now. HK$580.
+- [ferm LIVING Ceramic Basket · Small, Cashmere](https://tacktackstudio.com/item/ferm-living-ceramic-basket-small/): Small Ceramic Basket in Cashmere, Ø16 cm × H 14.5 cm. Brand new. Available now. HK$480.
 - [AKARI 45D Pendant](https://tacktackstudio.com/item/akari-45d/): 45 cm washi shade on bamboo ribbing, handmade in Gifu. Brand new, shade only. HK$2,580.
 - [AKARI 55D Pendant](https://tacktackstudio.com/item/akari-55d/): 55 cm washi shade on bamboo ribbing, handmade in Gifu. Brand new. HK$2,980.
 - [AKARI 45A Pendant](https://tacktackstudio.com/item/akari-45a/): round washi shade on bamboo ribbing, handmade in Gifu. Brand new. HK$2,580.
@@ -50,6 +52,7 @@
 - [AKARI 2N](https://tacktackstudio.com/item/akari-2n/): washi table lamp on bamboo ribbing, handmade in Gifu. Brand new. HK-compatible light bulb included. HK$2,700.
 - [AKARI 55A Pendant](https://tacktackstudio.com/item/akari-55a/): round washi shade on bamboo ribbing, handmade in Gifu. Brand new. HK$2,980.
 - [AKARI 45X Pendant](https://tacktackstudio.com/item/akari-45x/): square washi shade on bamboo ribbing, handmade in Gifu. Brand new. HK$2,980.
+- [NouNou PotPot · Blue](https://tacktackstudio.com/item/nounou-potpot-blue/): NouNou PotPot in blue. Brand new, in Hong Kong now. HK$480.
 - [NouNou Blue Giant Rug](https://tacktackstudio.com/item/nounou-blue-giant-rug/): NouNou Blue Giant Rug. Brand new, in Hong Kong now. HK$980.
 - [Solid wood picture frame for Nara prints · White](https://tacktackstudio.com/item/solid-wood-picture-frame-for-nara-prints/): Solid wood picture frame for Nara prints · White is available at Tack, tack! in Hong Kong for HK$98. Condition: brand new. Colour: White (737). Size: W 33.7 × D 2 × H 46 cm. Face 20 mm, depth 20 mm. Inner opening sized for the Nara prints. Add-on for Green Eyes and Eye Patch. Buy on WhatsApp; pickup by appointment or delivery across Hong Kong.
 - [Yoshitomo Nara Green Eyes Print](https://tacktackstudio.com/item/yoshitomo-nara-green-eyes/): Yoshitomo Nara Green Eyes Print is available at Tack, tack! in Hong Kong for HK$298. Condition: brand new. Size: W 28 × H 36 cm. Brand new. Unframed. Optional add-on: white solid wood picture frame for the Nara prints, HK$98. Buy on WhatsApp; pickup by appointment or delivery across Hong Kong.
@@ -267,6 +270,8 @@ Tack, tack! 是香港的獨立設計小店，現有 Swell（W 73 × D 7.6 × H 3
 - AKARI 30A 吊燈：已售出，不標價，https://tacktackstudio.com/zh/item/akari-30a-sold/
 - AKARI 40DL 吊燈：HK$2,380，https://tacktackstudio.com/zh/item/akari-40dl/
 - AKARI 40DL 吊燈：已售出，不標價，https://tacktackstudio.com/zh/item/akari-40dl-sold/
+- NouNou PotPot · 藍色：HK$480，https://tacktackstudio.com/zh/item/nounou-potpot-blue/
+- NouNou PotPot · 藍色：已售出，不標價，https://tacktackstudio.com/zh/item/nounou-potpot-blue-sold/
 - AKARI 45D 吊燈：全新，只售燈罩。歡迎查詢。https://tacktackstudio.com/zh/item/akari-45d/
 - AKARI 55D 吊燈：全新，只售燈罩。歡迎查詢。https://tacktackstudio.com/zh/item/akari-55d/
 - DULTON 雙面掛鐘（長方形）· 灰色：HK$1,380，https://tacktackstudio.com/zh/item/dulton-double-face-clock-grey/
@@ -355,7 +360,7 @@ These pieces have found a new home. WhatsApp us for something similar. Tack, tac
 - [AKARI 40DL Pendant](https://tacktackstudio.com/item/akari-40dl-sold/): A spherical washi shade on bamboo ribbing, handmade in Gifu. This AKARI 40DL has found a new home. WhatsApp us for something similar.
 - [AKARI 1N](https://tacktackstudio.com/item/akari-1n/): washi over bamboo ribbing, handmade in Gifu. This AKARI 1N has found a new home. WhatsApp us for something similar.
 - [AKARI 1AT · unused, with box, no original bulb](https://tacktackstudio.com/item/akari-1at-unused/): standing AKARI 1AT in orange washi. Unused, with box, no original bulb. This unused AKARI 1AT has found a new home. WhatsApp us for something similar. The brand-new 1AT is still available.
-- [NouNou PotPot · Blue](https://tacktackstudio.com/item/nounou-potpot-blue/): NouNou PotPot in blue has found a new home. WhatsApp us for something similar. The Blue Giant Rug is still available.
+- [NouNou PotPot · Blue](https://tacktackstudio.com/item/nounou-potpot-blue-sold/): NouNou PotPot in blue has found a new home. WhatsApp us for something similar. The PotPot in blue is available again.
 - [ILKW Lighting Docking Station 04 Pendant set with a Snowman 8](https://tacktackstudio.com/item/ilkw-lighting-docking-station-04-pendant-snowman-8/): ILKW Lighting Docking Station 04 Pendant set with a Snowman 8 has found a new home. WhatsApp us for something similar. The Lighting Docking Station 08 Mirror set is still available.
 - [AKARI 1A](https://tacktackstudio.com/item/akari-1a/): washi over bamboo ribbing, handmade in Gifu. This AKARI 1A has found a new home. WhatsApp us for something similar.
 - [Miyoshi rug · White](https://tacktackstudio.com/item/miyoshi-rug-white-sold/): A white Miyoshi rug. This one has found a new home. WhatsApp us for something similar.

@@ -1,6 +1,16 @@
 {
   "_readme": "Traditional Chinese (Hong Kong) titles and meta descriptions for public catalog pages. scripts/apply-zh-seo.py writes these into /zh/ <title>, meta description, Open Graph and Twitter tags, and the matching ItemPage / CollectionPage / WebPage schema. English pages are left alone. New products: set zhType on the product (a Traditional Chinese product noun such as 吊燈 or 雙面鐘). If this file has no entry for the slug, the script builds a title from the brand or designer, model, zhType, colour and condition, then a plain shop description. Do not put prices in titles. Do not use Simplified characters.",
   "products": {
+    "ferm-living-ceramic-basket-large": {
+      "zhType": "陶瓷籃",
+      "title": "ferm LIVING Ceramic Basket 陶瓷籃 · 大號，Cashmere（全新）｜香港 | Tack, tack!",
+      "description": "ferm LIVING 大號 Ceramic Basket 陶瓷籃，Cashmere 色，直徑 23.5 cm，高 21 cm。全新。HK$580，香港現貨。WhatsApp 查詢，Showroom 預約自取或全港送貨。"
+    },
+    "ferm-living-ceramic-basket-small": {
+      "zhType": "陶瓷籃",
+      "title": "ferm LIVING Ceramic Basket 陶瓷籃 · 小號，Cashmere（全新）｜香港 | Tack, tack!",
+      "description": "ferm LIVING 小號 Ceramic Basket 陶瓷籃，Cashmere 色，直徑 16 cm，高 14.5 cm。全新。HK$480，香港現貨。WhatsApp 查詢，Showroom 預約自取或全港送貨。"
+    },
     "akari-1a": {
       "zhType": "和紙燈",
       "title": "已售出：野口勇 AKARI 1A 檯燈 | Tack, tack!",
@@ -288,8 +298,8 @@
     },
     "nounou-potpot-blue": {
       "zhType": "家品",
-      "title": "已售出：NouNou PotPot · 藍色 | Tack, tack!",
-      "description": "NouNou PotPot · 藍色已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。"
+      "title": "NouNou PotPot · 藍色 | Tack, tack!",
+      "description": "NouNou PotPot，藍色。全新，香港現貨。"
     },
     "akari-22n": {
       "zhType": "和紙桌燈",
@@ -395,6 +405,11 @@
       "zhType": "海報",
       "title": "已售出：Vitra Design Museum The Chair Collection 海報 | Tack, tack!",
       "description": "Vitra Design Museum The Chair Collection 海報已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。"
+    },
+    "nounou-potpot-blue-sold": {
+      "zhType": "家品",
+      "title": "已售出：NouNou PotPot · 藍色 | Tack, tack!",
+      "description": "NouNou PotPot · 藍色已經找到新家。想找相近的一件，歡迎用 WhatsApp 聯絡我們。"
     }
   },
   "pages": {

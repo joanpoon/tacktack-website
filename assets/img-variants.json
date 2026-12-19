@@ -2749,5 +2749,54 @@
   "avif": "/assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/r/3-400.avif 400w, /assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/r/3-800.avif 800w, /assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/r/3-1200.avif 1200w, /assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/r/3-1500.avif 1500w",
   "webp": "/assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/r/3-400.webp 400w, /assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/r/3-800.webp 800w, /assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/r/3-1200.webp 1200w, /assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/r/3-1500.webp 1500w",
   "jpg": "/assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/r/3-400.jpg 400w, /assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/r/3-800.jpg 800w, /assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/r/3-1200.jpg 1200w, /assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/3.jpg 1500w"
+ },
+ "/assets/products/ferm-living-ceramic-basket-large/1.png": {
+  "w": 750,
+  "h": 750,
+  "avif": "/assets/products/ferm-living-ceramic-basket-large/r/1-400.avif 400w, /assets/products/ferm-living-ceramic-basket-large/r/1-750.avif 750w",
+  "webp": "/assets/products/ferm-living-ceramic-basket-large/r/1-400.webp 400w, /assets/products/ferm-living-ceramic-basket-large/r/1-750.webp 750w",
+  "jpg": "/assets/products/ferm-living-ceramic-basket-large/r/1-400.jpg 400w, /assets/products/ferm-living-ceramic-basket-large/1.png 750w"
+ },
+ "/assets/products/ferm-living-ceramic-basket-large/2.png": {
+  "w": 700,
+  "h": 700,
+  "avif": "/assets/products/ferm-living-ceramic-basket-large/r/2-400.avif 400w, /assets/products/ferm-living-ceramic-basket-large/r/2-700.avif 700w",
+  "webp": "/assets/products/ferm-living-ceramic-basket-large/r/2-400.webp 400w, /assets/products/ferm-living-ceramic-basket-large/r/2-700.webp 700w",
+  "jpg": "/assets/products/ferm-living-ceramic-basket-large/r/2-400.jpg 400w, /assets/products/ferm-living-ceramic-basket-large/2.png 700w"
+ },
+ "/assets/products/ferm-living-ceramic-basket-large/3.png": {
+  "w": 1000,
+  "h": 1333,
+  "avif": "/assets/products/ferm-living-ceramic-basket-large/r/3-400.avif 400w, /assets/products/ferm-living-ceramic-basket-large/r/3-800.avif 800w, /assets/products/ferm-living-ceramic-basket-large/r/3-1000.avif 1000w",
+  "webp": "/assets/products/ferm-living-ceramic-basket-large/r/3-400.webp 400w, /assets/products/ferm-living-ceramic-basket-large/r/3-800.webp 800w, /assets/products/ferm-living-ceramic-basket-large/r/3-1000.webp 1000w",
+  "jpg": "/assets/products/ferm-living-ceramic-basket-large/r/3-400.jpg 400w, /assets/products/ferm-living-ceramic-basket-large/r/3-800.jpg 800w, /assets/products/ferm-living-ceramic-basket-large/3.png 1000w"
+ },
+ "/assets/products/ferm-living-ceramic-basket-large/4.png": {
+  "w": 750,
+  "h": 750,
+  "avif": "/assets/products/ferm-living-ceramic-basket-large/r/4-400.avif 400w, /assets/products/ferm-living-ceramic-basket-large/r/4-750.avif 750w",
+  "webp": "/assets/products/ferm-living-ceramic-basket-large/r/4-400.webp 400w, /assets/products/ferm-living-ceramic-basket-large/r/4-750.webp 750w",
+  "jpg": "/assets/products/ferm-living-ceramic-basket-large/r/4-400.jpg 400w, /assets/products/ferm-living-ceramic-basket-large/4.png 750w"
+ },
+ "/assets/products/ferm-living-ceramic-basket-small/1.png": {
+  "w": 1707,
+  "h": 2560,
+  "avif": "/assets/products/ferm-living-ceramic-basket-small/r/1-400.avif 400w, /assets/products/ferm-living-ceramic-basket-small/r/1-800.avif 800w, /assets/products/ferm-living-ceramic-basket-small/r/1-1200.avif 1200w, /assets/products/ferm-living-ceramic-basket-small/r/1-1600.avif 1600w, /assets/products/ferm-living-ceramic-basket-small/r/1-1707.avif 1707w",
+  "webp": "/assets/products/ferm-living-ceramic-basket-small/r/1-400.webp 400w, /assets/products/ferm-living-ceramic-basket-small/r/1-800.webp 800w, /assets/products/ferm-living-ceramic-basket-small/r/1-1200.webp 1200w, /assets/products/ferm-living-ceramic-basket-small/r/1-1600.webp 1600w, /assets/products/ferm-living-ceramic-basket-small/r/1-1707.webp 1707w",
+  "jpg": "/assets/products/ferm-living-ceramic-basket-small/r/1-400.jpg 400w, /assets/products/ferm-living-ceramic-basket-small/r/1-800.jpg 800w, /assets/products/ferm-living-ceramic-basket-small/r/1-1200.jpg 1200w, /assets/products/ferm-living-ceramic-basket-small/r/1-1600.jpg 1600w, /assets/products/ferm-living-ceramic-basket-small/1.png 1707w"
+ },
+ "/assets/products/ferm-living-ceramic-basket-small/2.png": {
+  "w": 1024,
+  "h": 1024,
+  "avif": "/assets/products/ferm-living-ceramic-basket-small/r/2-400.avif 400w, /assets/products/ferm-living-ceramic-basket-small/r/2-800.avif 800w, /assets/products/ferm-living-ceramic-basket-small/r/2-1024.avif 1024w",
+  "webp": "/assets/products/ferm-living-ceramic-basket-small/r/2-400.webp 400w, /assets/products/ferm-living-ceramic-basket-small/r/2-800.webp 800w, /assets/products/ferm-living-ceramic-basket-small/r/2-1024.webp 1024w",
+  "jpg": "/assets/products/ferm-living-ceramic-basket-small/r/2-400.jpg 400w, /assets/products/ferm-living-ceramic-basket-small/r/2-800.jpg 800w, /assets/products/ferm-living-ceramic-basket-small/2.png 1024w"
+ },
+ "/assets/products/ferm-living-ceramic-basket-small/3.png": {
+  "w": 365,
+  "h": 547,
+  "avif": "/assets/products/ferm-living-ceramic-basket-small/r/3-365.avif 365w",
+  "webp": "/assets/products/ferm-living-ceramic-basket-small/r/3-365.webp 365w",
+  "jpg": "/assets/products/ferm-living-ceramic-basket-small/3.png 365w"
  }
 }
