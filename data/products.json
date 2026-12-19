@@ -6562,8 +6562,7 @@
     "zh": "和紙、竹骨、鋼線"
    },
    "category": "lighting",
-   "status": "inquire",
-   "inquire": true,
+   "status": "sold",
    "hidePublicSku": true,
    "sizeGuide": false,
    "variantGroup": "akari-shop",
@@ -6571,10 +6570,6 @@
    "variantLabel": {
     "en": "1A",
     "zh": "1A"
-   },
-   "stockNote": {
-    "en": "Available now",
-    "zh": "現貨供應"
    },
    "fulfilment": "both",
    "storyKey": "isamu-noguchi",
@@ -9423,6 +9418,325 @@
      "zh": "直徑 15\" / 38.1 cm；高度 16.5\" / 41.9 cm"
     }
    }
+  },
+  {
+   "slug": "miyoshi-rug-white-sold",
+   "zhType": "地毯",
+   "featured": false,
+   "brand": "Miyoshi",
+   "name": {
+    "en": "Miyoshi rug · White",
+    "zh": "Miyoshi 地毯 · 白色"
+   },
+   "colour": {
+    "en": "White",
+    "zh": "白色"
+   },
+   "description": {
+    "en": "A white Miyoshi rug, 80 × 40 cm. Brand new.",
+    "zh": "白色 Miyoshi 地毯，80 × 40 cm。全新。"
+   },
+   "category": "decor",
+   "dimensions": {
+    "w": 40,
+    "h": 80,
+    "unit": "cm"
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "fulfilment": "both",
+   "photos": [
+    "/assets/products/miyoshi-rug-white/1.jpg",
+    "/assets/products/miyoshi-rug-white/2.jpg"
+   ],
+   "photoAlt": {
+    "en": "A white Miyoshi rug with a black line drawing, seen from above, with the Tack, tack! wordmark",
+    "zh": "白色 Miyoshi 地毯，黑色線條圖案，由上往下拍，有 Tack, tack! 字樣"
+   },
+   "photoAlts": {
+    "en": [
+     "A white Miyoshi rug with a black line drawing, seen from above, with the Tack, tack! wordmark",
+     "A white Miyoshi rug with a black line drawing on a wood floor, with the Tack, tack! wordmark"
+    ],
+    "zh": [
+     "白色 Miyoshi 地毯，黑色線條圖案，由上往下拍，有 Tack, tack! 字樣",
+     "白色 Miyoshi 地毯，黑色線條圖案，鋪在木地板上，有 Tack, tack! 字樣"
+    ]
+   },
+   "status": "sold",
+   "dropDate": "2026-12-19"
+  },
+  {
+   "slug": "ring-a-date-calendar-green-sold",
+   "zhType": "萬年曆",
+   "featured": false,
+   "brand": "Ring-a-Date",
+   "name": {
+    "en": "Ring-a-Date calendar · Green",
+    "zh": "Ring-a-Date 萬年曆 · 綠色"
+   },
+   "colour": {
+    "en": "Green",
+    "zh": "綠色"
+   },
+   "description": {
+    "en": "A perpetual wall calendar from Ring-a-Date. Each morning we move the ring to mark the day, and the calendar keeps going year after year. Brand new.",
+    "zh": "Ring-a-Date 的掛牆萬年曆。每天早上移動日期環標記當天，一年又一年都可繼續使用。全新。"
+   },
+   "details": {
+    "en": [
+     "Perpetual wall calendar",
+     "Brand new, with box"
+    ],
+    "zh": [
+     "掛牆萬年曆",
+     "全新，連盒"
+    ]
+   },
+   "category": "decor",
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "fulfilment": "both",
+   "photos": [
+    "/assets/products/ring-a-date-calendar-green/1.jpg",
+    "/assets/products/ring-a-date-calendar-green/2.jpg",
+    "/assets/products/ring-a-date-calendar-green/3.jpg"
+   ],
+   "photoAlt": {
+    "en": "The Green Ring-a-Date calendar on a white wall above a wooden sideboard and a kettle",
+    "zh": "綠色 Ring-a-Date 萬年曆掛在白牆上，下方是木櫃和水壺"
+   },
+   "photoAlts": {
+    "en": [
+     "The Green Ring-a-Date calendar on a white wall above a wooden sideboard and a kettle",
+     "The Green Ring-a-Date calendar on a sunlit wall above a wooden cabinet",
+     "The Green Ring-a-Date calendar leaning on a dark wood cabinet beside stacks of books"
+    ],
+    "zh": [
+     "綠色 Ring-a-Date 萬年曆掛在白牆上，下方是木櫃和水壺",
+     "綠色 Ring-a-Date 萬年曆掛在陽光下的牆上，下方是木櫃",
+     "綠色 Ring-a-Date 萬年曆靠在深色木櫃上，旁邊是一疊疊書"
+    ]
+   },
+   "status": "sold",
+   "dropDate": "2026-12-19"
+  },
+  {
+   "featured": false,
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "photoFit": "contain",
+   "category": "lighting",
+   "slug": "ilkw-lighting-docking-station-08-mirror-snowman-8-sold",
+   "zhType": "掛牆鏡",
+   "hidePublicSku": true,
+   "brand": "ILKW",
+   "name": {
+    "en": "ILKW Lighting Docking Station 08 Mirror set with a Snowman 8",
+    "zh": "ILKW Lighting Docking Station 08 Mirror 套裝，連 Snowman 8"
+   },
+   "model": "Lighting Docking Station 08 Mirror",
+   "material": {
+    "en": "Acrylic + Silicone + Steel",
+    "zh": "壓克力 + 矽膠 + 鋼"
+   },
+   "description": {
+    "en": "Brand new with box. Size 155 x 335 x 10mm. Weight 220g. Material Acrylic + Silicone + Steel. Made in Korea. Snowman 8: Silver with butter shade, or tangerine with white shade.",
+    "zh": "全新連盒。尺寸 155 x 335 x 10mm。重量 220g。物料：壓克力 + 矽膠 + 鋼。韓國製造。Snowman 8：銀色配奶油色燈罩，或橘色配白色燈罩。"
+   },
+   "dimensions": {
+    "display": {
+     "en": "155 x 335 x 10mm",
+     "zh": "155 x 335 x 10mm"
+    }
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new with box.",
+     "zh": "全新連盒。"
+    }
+   },
+   "photos": [
+    "/assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/1.jpg",
+    "/assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/2.jpg",
+    "/assets/products/ilkw-lighting-docking-station-08-mirror-snowman-8/3.jpg"
+   ],
+   "photoAlt": {
+    "en": "Hand holding a white Snowman 8 beside the oval ILKW 08 Mirror with an orange frame",
+    "zh": "手持白色 Snowman 8，旁邊是橙色框的橢圓 ILKW 08 Mirror"
+   },
+   "photoAlts": {
+    "en": [
+     "Hand holding a white Snowman 8 beside the oval ILKW 08 Mirror with an orange frame",
+     "ILKW 08 Mirror with an orange frame and docking station, on a pale wall",
+     "Close-up of a white Snowman 8 docked on the ILKW 08 Mirror"
+    ],
+    "zh": [
+     "手持白色 Snowman 8，旁邊是橙色框的橢圓 ILKW 08 Mirror",
+     "ILKW 08 Mirror，橙色框連充電座，裝在淺色牆上",
+     "白色 Snowman 8 接在 ILKW 08 Mirror 上的近看"
+    ]
+   },
+   "status": "sold",
+   "dropDate": "2026-12-19"
+  },
+  {
+   "slug": "akari-22n-sold",
+   "zhType": "和紙桌燈",
+   "featured": false,
+   "brand": "AKARI",
+   "designer": "Isamu Noguchi",
+   "name": {
+    "en": "AKARI 22N Table lamp",
+    "zh": "AKARI 22N 桌燈"
+   },
+   "model": "22N",
+   "year": {
+    "en": "1951 (AKARI series)",
+    "zh": "1951 年（AKARI 系列）"
+   },
+   "colour": {
+    "en": "Natural white washi",
+    "zh": "原色白和紙"
+   },
+   "material": {
+    "en": "Washi paper, bamboo ribbing, steel wire",
+    "zh": "和紙、竹骨、鋼線"
+   },
+   "description": {
+    "en": "AKARI 22N table lamp, washi paper over bamboo ribbing, handmade in Gifu. Brand new. HK-compatible light bulb included, so it's ready to use immediately.",
+    "zh": "AKARI 22N 桌燈，和紙配竹骨，日本岐阜人手製作。全新。附香港適用燈泡，到手即可使用。"
+   },
+   "details": {
+    "en": [
+     "Handmade in Gifu, Japan",
+     "Folds flat for moving",
+     "Brand new."
+    ],
+    "zh": [
+     "日本岐阜人手製作",
+     "可摺平，搬運方便",
+     "全新。"
+    ]
+   },
+   "category": "lighting",
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "hidePublicSku": true,
+   "photos": [
+    "/assets/products/akari-22n/01-22n-lit-table-lifestyle-joan-lock.png",
+    "/assets/products/akari-22n/02-22n-lit-bedroom-pink-bed-joan-lock.png",
+    "/assets/products/akari-22n/03-22n-unlit-bedroom-daylight-joan-lock.png",
+    "/assets/products/akari-22n/04-22n-lit-living-chair-joan-lock.png"
+   ],
+   "photoAlt": {
+    "en": "AKARI 22N table lamp, lit, on a wood table",
+    "zh": "AKARI 22N 桌燈亮燈，放在木桌上"
+   },
+   "storyKey": "isamu-noguchi",
+   "photoAlts": {
+    "en": [
+     "AKARI 22N table lamp, lit, on a wood table",
+     "AKARI 22N table lamp, lit, beside a pink bed",
+     "AKARI 22N table lamp in daylight in a bedroom",
+     "AKARI 22N table lamp, lit, beside a chair"
+    ],
+    "zh": [
+     "AKARI 22N 桌燈亮燈，放在木桌上",
+     "AKARI 22N 桌燈亮燈，放在粉紅色床邊",
+     "AKARI 22N 桌燈在日光下，放在睡房",
+     "AKARI 22N 桌燈亮燈，放在椅子旁"
+    ]
+   },
+   "dimensions": {
+    "display": {
+     "en": "Overall: Diameter 42.5 cm; Height 61 cm",
+     "zh": "整體尺寸：直徑 42.5 cm；高 61 cm"
+    }
+   },
+   "status": "sold",
+   "dropDate": "2026-12-19"
+  },
+  {
+   "slug": "vitra-the-chair-collection-poster-sold",
+   "zhType": "海報",
+   "featured": false,
+   "brand": "Vitra Design Museum",
+   "name": {
+    "en": "Vitra Design Museum The Chair Collection poster",
+    "zh": "Vitra Design Museum The Chair Collection 海報"
+   },
+   "model": "The Chair Collection",
+   "material": {
+    "en": "250 g/m² matte coated paper",
+    "zh": "250 g/m² 霧面塗布紙"
+   },
+   "description": {
+    "en": "A Vitra Design Museum poster of The Chair Collection. 84 × 119 cm (A0), on 250 g/m² matte coated paper. Brand new. Rolled in a tube.",
+    "zh": "Vitra Design Museum 的 The Chair Collection 海報。84 × 119 cm（A0），250 g/m² 霧面塗布紙。全新。以紙筒捲裝。"
+   },
+   "category": "decor",
+   "dimensions": {
+    "w": 84,
+    "h": 119,
+    "unit": "cm"
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "fulfilment": "both",
+   "photos": [
+    "/assets/products/vitra-the-chair-collection-poster/1.jpg",
+    "/assets/products/vitra-the-chair-collection-poster/2.jpg",
+    "/assets/products/vitra-the-chair-collection-poster/3.jpg",
+    "/assets/products/vitra-the-chair-collection-poster/4.jpg"
+   ],
+   "photoAlt": {
+    "en": "Vitra Design Museum poster of The Chair Collection, a sheet of chair illustrations on white",
+    "zh": "Vitra Design Museum The Chair Collection 海報，白色紙上的椅子插圖"
+   },
+   "photoAlts": {
+    "en": [
+     "Vitra Design Museum poster of The Chair Collection, a sheet of chair illustrations on white",
+     "A close view of the Vitra Design Museum The Chair Collection poster, chairs from the 2000s and 2010s",
+     "A close view of the Vitra Design Museum The Chair Collection poster, chairs from the 1950s and 1960s",
+     "The Vitra Design Museum The Chair Collection poster hung above a bed"
+    ],
+    "zh": [
+     "Vitra Design Museum The Chair Collection 海報，白色紙上的椅子插圖",
+     "Vitra Design Museum The Chair Collection 海報近看，2000 年代及 2010 年代的椅子",
+     "Vitra Design Museum The Chair Collection 海報近看，1950 年代及 1960 年代的椅子",
+     "Vitra Design Museum The Chair Collection 海報掛在床上方"
+    ]
+   },
+   "status": "sold",
+   "dropDate": "2026-12-19"
   }
  ]
 }
