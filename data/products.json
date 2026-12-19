@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "homepageDrop": [
   "akari-45a",
   "akari-45d",
@@ -9737,6 +9737,153 @@
    },
    "status": "sold",
    "dropDate": "2026-12-19"
+  },
+  {
+   "slug": "ferm-living-ceramic-basket-large",
+   "zhType": "陶瓷籃",
+   "sku": "TT-FLV-0002",
+   "featured": false,
+   "brand": "ferm LIVING",
+   "name": {
+    "en": "ferm LIVING Ceramic Basket · Large, Cashmere",
+    "zh": "ferm LIVING Ceramic Basket 陶瓷籃 · 大號，Cashmere"
+   },
+   "model": "Ceramic Basket",
+   "colour": {
+    "en": "Cashmere",
+    "zh": "Cashmere"
+   },
+   "material": {
+    "en": "Ceramic",
+    "zh": "陶瓷"
+   },
+   "description": {
+    "en": "A Large Ceramic Basket from ferm LIVING in Cashmere, Ø23.5 cm × H 21 cm. Brand new. Available now.",
+    "zh": "ferm LIVING 大號 Ceramic Basket 陶瓷籃，Cashmere 色。直徑 23.5 cm，高 21 cm。全新，現貨供應。"
+   },
+   "category": "decor",
+   "dimensions": {
+    "dia": 23.5,
+    "h": 21,
+    "unit": "cm",
+    "display": {
+     "en": "Large, Ø23.5 cm × H 21 cm",
+     "zh": "大號，直徑 23.5 cm，高 21 cm"
+    }
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 580,
+   "status": "available",
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "fulfilment": "both",
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "photos": [
+    "/assets/products/ferm-living-ceramic-basket-large/1.png",
+    "/assets/products/ferm-living-ceramic-basket-large/2.png",
+    "/assets/products/ferm-living-ceramic-basket-large/3.png",
+    "/assets/products/ferm-living-ceramic-basket-large/4.png"
+   ],
+   "photoAlt": {
+    "en": "ferm LIVING Ceramic Basket in Cashmere holding lemons, beside a ribbed glass carafe and tumbler",
+    "zh": "ferm LIVING Ceramic Basket 陶瓷籃，Cashmere 色，籃內放着檸檬，旁邊是直紋玻璃水瓶和杯子"
+   },
+   "photoAlts": {
+    "en": [
+     "ferm LIVING Ceramic Basket in Cashmere holding lemons, beside a ribbed glass carafe and tumbler",
+     "Cashmere lattice Ceramic Baskets with greenery on a wooden shelf against brown tile",
+     "Cashmere Ceramic Basket with a folded cloth on a wooden table",
+     "Cashmere ferm LIVING Ceramic Basket on a white background"
+    ],
+    "zh": [
+     "ferm LIVING Ceramic Basket 陶瓷籃，Cashmere 色，籃內放着檸檬，旁邊是直紋玻璃水瓶和杯子",
+     "Cashmere 色格子陶瓷籃放在木架上，籃內有綠葉，背景是啡色瓷磚",
+     "Cashmere 色 Ceramic Basket 陶瓷籃放在木桌上，籃內有摺好的布",
+     "Cashmere 色 ferm LIVING Ceramic Basket 陶瓷籃，白色背景"
+    ]
+   },
+   "newFrom": "2026-12-19"
+  },
+  {
+   "slug": "ferm-living-ceramic-basket-small",
+   "zhType": "陶瓷籃",
+   "sku": "TT-FLV-0003",
+   "featured": false,
+   "brand": "ferm LIVING",
+   "name": {
+    "en": "ferm LIVING Ceramic Basket · Small, Cashmere",
+    "zh": "ferm LIVING Ceramic Basket 陶瓷籃 · 小號，Cashmere"
+   },
+   "model": "Ceramic Basket",
+   "colour": {
+    "en": "Cashmere",
+    "zh": "Cashmere"
+   },
+   "material": {
+    "en": "Ceramic",
+    "zh": "陶瓷"
+   },
+   "description": {
+    "en": "A Small Ceramic Basket from ferm LIVING in Cashmere, Ø16 cm × H 14.5 cm. Brand new. Available now.",
+    "zh": "ferm LIVING 小號 Ceramic Basket 陶瓷籃，Cashmere 色。直徑 16 cm，高 14.5 cm。全新，現貨供應。"
+   },
+   "category": "decor",
+   "dimensions": {
+    "dia": 16,
+    "h": 14.5,
+    "unit": "cm",
+    "display": {
+     "en": "Small, Ø16 cm × H 14.5 cm",
+     "zh": "小號，直徑 16 cm，高 14.5 cm"
+    }
+   },
+   "condition": {
+    "grade": "brand-new",
+    "notes": {
+     "en": "Brand new.",
+     "zh": "全新。"
+    }
+   },
+   "price": 480,
+   "status": "available",
+   "hidePublicSku": true,
+   "sizeGuide": false,
+   "fulfilment": "both",
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "photos": [
+    "/assets/products/ferm-living-ceramic-basket-small/1.png",
+    "/assets/products/ferm-living-ceramic-basket-small/2.png",
+    "/assets/products/ferm-living-ceramic-basket-small/3.png"
+   ],
+   "photoAlt": {
+    "en": "ferm LIVING Ceramic Basket in Cashmere holding figs, beside a folded cloth",
+    "zh": "ferm LIVING Ceramic Basket 陶瓷籃，Cashmere 色，籃內放着無花果，旁邊是摺好的布"
+   },
+   "photoAlts": {
+    "en": [
+     "ferm LIVING Ceramic Basket in Cashmere holding figs, beside a folded cloth",
+     "Cashmere lattice Ceramic Baskets with greenery on a wooden shelf against brown tile",
+     "Cashmere Ceramic Basket on a wooden shelf above a stone bath"
+    ],
+    "zh": [
+     "ferm LIVING Ceramic Basket 陶瓷籃，Cashmere 色，籃內放着無花果，旁邊是摺好的布",
+     "Cashmere 色格子陶瓷籃放在木架上，籃內有綠葉，背景是啡色瓷磚",
+     "Cashmere 色 Ceramic Basket 陶瓷籃放在石浴缸上方的木架上"
+    ]
+   },
+   "newFrom": "2026-12-19"
   }
  ]
 }
