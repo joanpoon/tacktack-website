@@ -95,6 +95,10 @@ PAGES = {
         "Sold: Isamu Noguchi AKARI 1AT, unused, with box, no original bulb | Tack, tack!",
         "The unused Isamu Noguchi AKARI 1AT, with box and no original bulb, has found a new home. WhatsApp us for something similar. The brand-new 1AT is still available.",
     ),
+    "item/ilkw-lighting-docking-station-04-pendant-snowman-8/index.html": (
+        "Sold: ILKW Lighting Docking Station 04 Pendant set with a Snowman 8 | Tack, tack!",
+        "ILKW Lighting Docking Station 04 Pendant set with a Snowman 8 has found a new home. WhatsApp us for something similar. The Lighting Docking Station 08 Mirror set is still available.",
+    ),
     "item/nounou-potpot-blue/index.html": (
         "Sold: NouNou PotPot · Blue | Tack, tack!",
         "NouNou PotPot · Blue has found a new home. WhatsApp us for something similar.",
