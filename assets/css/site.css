@@ -688,3 +688,6 @@ body[data-page="product"] .facts dd { font-size: .88rem; }
 body[data-page="product"] .story { opacity: .92; }
 body[data-page="product"] .story h2 { font-size: 1.15rem; }
 body[data-page="product"] .size-block { background: transparent; border-radius: 0; box-shadow: none; }
+
+/* Tangy Pink cover sits to the right of the square photo; the 4:5 frame crops from the centre and cuts the lamp. */
+img[src="/assets/products/andtradition-flowerpot-vp9-tangy-pink/1.png"] { object-position: 100% 50%; }

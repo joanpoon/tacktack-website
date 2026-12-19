@@ -239,6 +239,18 @@ def _cmp_newest(a, b):
     return c or (1 if b.get("featured") else 0) - (1 if a.get("featured") else 0)
 
 
+def _listed_date(p):
+    drop = p.get("dropDate") or ""
+    neu = p.get("newFrom") or ""
+    return drop if drop > neu else neu
+
+
+def _cmp_listed(a, b):
+    x, y = _listed_date(b), _listed_date(a)
+    c = (x > y) - (x < y)
+    return c or (1 if b.get("featured") else 0) - (1 if a.get("featured") else 0)
+
+
 def _cmp_sold_last(a, b):
     return ((1 if st(a) == "sold" else 0) - (1 if st(b) == "sold" else 0)) or _cmp_newest(a, b)
 
@@ -327,10 +339,8 @@ def homepage_drop():
 
 
 def shop_list(active):
-    """Default shop order: the pinned New this week rail, then the rest sold-last."""
-    pinned = homepage_drop()
-    seen = {p["slug"] for p in pinned}
-    return pinned + sold_last([p for p in active if p["slug"] not in seen])
+    """Default shop order: newest listing first. Do not pin the homepage drop ahead of newer listings."""
+    return sorted(active, key=functools.cmp_to_key(lambda a, b: ((1 if st(a) == "sold" else 0) - (1 if st(b) == "sold" else 0)) or _cmp_listed(a, b)))
 
 
 def lists():
