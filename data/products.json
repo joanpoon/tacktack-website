@@ -9926,12 +9926,6 @@
    "status": "sold",
    "hidePublicSku": true,
    "sizeGuide": false,
-   "variantGroup": "nounou",
-   "variantOrder": 1,
-   "variantLabel": {
-    "en": "PotPot · Blue",
-    "zh": "PotPot · 藍色"
-   },
    "fulfilment": "both",
    "photos": [
     "/assets/products/nounou-potpot-blue/2.jpg",
