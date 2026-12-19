@@ -97,7 +97,7 @@ PAGES = {
     ),
     "item/ilkw-lighting-docking-station-04-pendant-snowman-8/index.html": (
         "Sold: ILKW Lighting Docking Station 04 Pendant set with a Snowman 8 | Tack, tack!",
-        "ILKW Lighting Docking Station 04 Pendant set with a Snowman 8 has found a new home. WhatsApp us for something similar.",
+        "ILKW Lighting Docking Station 04 Pendant set with a Snowman 8 has found a new home. WhatsApp us for something similar. The Lighting Docking Station 08 Mirror set is still available.",
     ),
     "item/akari-1a/index.html": (
         "Sold: Isamu Noguchi AKARI 1A table lamp | Tack, tack!",
