@@ -99,6 +99,30 @@ PAGES = {
         "Sold: ILKW Lighting Docking Station 04 Pendant set with a Snowman 8 | Tack, tack!",
         "ILKW Lighting Docking Station 04 Pendant set with a Snowman 8 has found a new home. WhatsApp us for something similar. The Lighting Docking Station 08 Mirror set is still available.",
     ),
+    "item/akari-1a/index.html": (
+        "Sold: Isamu Noguchi AKARI 1A table lamp | Tack, tack!",
+        "Isamu Noguchi AKARI 1A table lamp, washi over bamboo ribbing, has found a new home. WhatsApp us for something similar.",
+    ),
+    "item/miyoshi-rug-white-sold/index.html": (
+        "Sold: Miyoshi rug · White | Tack, tack!",
+        "Miyoshi rug · White has found a new home. WhatsApp us for something similar.",
+    ),
+    "item/ring-a-date-calendar-green-sold/index.html": (
+        "Sold: Ring-a-Date calendar · Green | Tack, tack!",
+        "Ring-a-Date calendar · Green has found a new home. WhatsApp us for something similar.",
+    ),
+    "item/ilkw-lighting-docking-station-08-mirror-snowman-8-sold/index.html": (
+        "Sold: ILKW Lighting Docking Station 08 Mirror set with a Snowman 8 | Tack, tack!",
+        "ILKW Lighting Docking Station 08 Mirror set with a Snowman 8 has found a new home. WhatsApp us for something similar.",
+    ),
+    "item/akari-22n-sold/index.html": (
+        "Sold: Isamu Noguchi AKARI 22N table lamp | Tack, tack!",
+        "Isamu Noguchi AKARI 22N table lamp, washi over bamboo ribbing, has found a new home. WhatsApp us for something similar.",
+    ),
+    "item/vitra-the-chair-collection-poster-sold/index.html": (
+        "Sold: Vitra Design Museum The Chair Collection poster | Tack, tack!",
+        "Vitra Design Museum The Chair Collection poster has found a new home. WhatsApp us for something similar.",
+    ),
     "item/nounou-potpot-blue/index.html": (
         "Sold: NouNou PotPot · Blue | Tack, tack!",
         "NouNou PotPot · Blue has found a new home. WhatsApp us for something similar.",
