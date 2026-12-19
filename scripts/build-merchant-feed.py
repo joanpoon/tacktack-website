@@ -85,6 +85,7 @@ CATEGORY_BY_TYPE = {
     "花瓶": "602",
     "家品": "3875",
     "地毯": "598",
+    "陶瓷籃": "573",
     # 595 Mirrors. 5974 Jewelry Holders. 2784 Candle Holders.
     # 6539 Magazine Racks. 2675 Door Mats.
     "掛牆鏡": "595",
