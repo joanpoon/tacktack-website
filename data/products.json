@@ -1127,7 +1127,7 @@
    "variantOrder": 3
   },
   {
-   "slug": "andtradition-flowerpot-vp9-matt-black",
+   "slug": "andtradition-flowerpot-vp9-matt-black-sold",
    "zhType": "便攜燈",
    "sku": "TT-ANT-0011",
    "featured": false,
@@ -1192,8 +1192,8 @@
    "sizeGuide": false,
    "storyKey": "andtradition",
    "photos": [
-    "/assets/products/andtradition-flowerpot-vp9-matt-black/1.jpg",
-    "/assets/products/andtradition-flowerpot-vp9-matt-black/2.jpg"
+    "/assets/products/andtradition-flowerpot-vp9-matt-black-sold/1.jpg",
+    "/assets/products/andtradition-flowerpot-vp9-matt-black-sold/2.jpg"
    ],
    "photoAlt": {
     "en": "&Tradition Flowerpot VP9 in Matt Black, official packshot on a white background",
@@ -1215,7 +1215,7 @@
    },
    "retailPrice": 1740,
    "variantGroup": "flowerpot-vp9",
-   "variantOrder": 4
+   "variantOrder": 15
   },
   {
    "slug": "andtradition-flowerpot-vp9-dark-green",
@@ -1307,6 +1307,591 @@
    "retailPrice": 1740,
    "variantGroup": "flowerpot-vp9",
    "variantOrder": 5
+  },
+  {
+   "slug": "andtradition-flowerpot-vp9-matt-white",
+   "zhType": "便攜燈",
+   "sku": "TT-ANT-0018",
+   "featured": false,
+   "dropDate": "2026-12-19",
+   "newFrom": "2026-12-19",
+   "brand": "&Tradition",
+   "designer": "Verner Panton",
+   "name": {
+    "en": "Flowerpot VP9 · Matt White",
+    "zh": "Flowerpot VP9 · Matt White"
+   },
+   "model": "Flowerpot VP9",
+   "colour": {
+    "en": "Matt White",
+    "zh": "Matt White"
+   },
+   "material": {
+    "en": "Lacquered polycarbonate and steel",
+    "zh": "漆面聚碳酸酯及鋼"
+   },
+   "description": {
+    "en": "Verner Panton designed the Flowerpot in 1968. The VP9 is the portable one: a lacquered polycarbonate shade and base, Ø16 × H 29.5 cm, with a built-in LED and a touch dimmer. It charges by USB. This Matt White lamp is Excellent. New retail is about HK$1,740.",
+    "zh": "Verner Panton 於 1968 年設計 Flowerpot。VP9 是便攜版：漆面聚碳酸酯燈罩及底座，Ø16 × 高 29.5 cm，內置 LED，觸控調光，以 USB 充電。這盞 Matt White 品相極佳。全新參考價約 HK$1,740。"
+   },
+   "details": {
+    "en": [
+     "Portable lamp, Verner Panton, 1968",
+     "Lacquered polycarbonate shade and base, steel dimmer",
+     "Ø16 × H 29.5 cm, about 0.8 kg",
+     "Built-in LED with a touch dimmer; charges by USB",
+     "Keep it indoors when you store it"
+    ],
+    "zh": [
+     "便攜燈，Verner Panton，1968 年",
+     "漆面聚碳酸酯燈罩及底座，鋼製調光按鈕",
+     "Ø16 × 高 29.5 cm，約 0.8 kg",
+     "內置 LED，觸控調光，以 USB 充電",
+     "存放時請放在室內"
+    ]
+   },
+   "category": "lighting",
+   "dimensions": {
+    "dia": 16,
+    "h": 29.5,
+    "unit": "cm",
+    "weightKg": 0.8
+   },
+   "condition": {
+    "grade": "excellent",
+    "notes": {
+     "en": "Excellent.",
+     "zh": "品相極佳。"
+    }
+   },
+   "price": 1250,
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "storyKey": "andtradition",
+   "hidePublicSku": true,
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "photos": [
+    "/assets/products/andtradition-flowerpot-vp9-matt-white/1.png",
+    "/assets/products/andtradition-flowerpot-vp9-matt-white/2.png",
+    "/assets/products/andtradition-flowerpot-vp9-matt-white/3.png"
+   ],
+   "photoAlt": {
+    "en": "&Tradition Flowerpot VP9 in Matt White, lit on a dark marble table beside a cup, a pencil and a small notebook, plants behind",
+    "zh": "&Tradition Flowerpot VP9（Matt White）亮燈放在深色雲石桌上，旁邊是杯子、鉛筆及小簿，背景有植物"
+   },
+   "photoAlts": {
+    "en": [
+     "&Tradition Flowerpot VP9 in Matt White, lit on a dark marble table beside a cup, a pencil and a small notebook, plants behind",
+     "&Tradition Flowerpot VP9 in Matt White, lit, standing on a stone ledge with greenery and orange flowers behind",
+     "&Tradition Flowerpot VP9 in Matt White on a stone shelf beside stacked plates, a textured vase and books"
+    ],
+    "zh": [
+     "&Tradition Flowerpot VP9（Matt White）亮燈放在深色雲石桌上，旁邊是杯子、鉛筆及小簿，背景有植物",
+     "&Tradition Flowerpot VP9（Matt White）亮燈放在石台上，背景是綠葉及橙色花",
+     "&Tradition Flowerpot VP9（Matt White）放在石層架上，旁邊是疊起的碟、紋理花瓶及書本"
+    ]
+   },
+   "year": {
+    "en": "1968",
+    "zh": "1968 年"
+   },
+   "retailPrice": 1740,
+   "variantGroup": "flowerpot-vp9",
+   "variantOrder": 9
+  },
+  {
+   "slug": "andtradition-flowerpot-vp9-matt-black",
+   "zhType": "便攜燈",
+   "sku": "TT-ANT-0019",
+   "featured": false,
+   "dropDate": "2026-12-19",
+   "newFrom": "2026-12-19",
+   "brand": "&Tradition",
+   "designer": "Verner Panton",
+   "name": {
+    "en": "Flowerpot VP9 · Matt Black",
+    "zh": "Flowerpot VP9 · Matt Black"
+   },
+   "model": "Flowerpot VP9",
+   "colour": {
+    "en": "Matt Black",
+    "zh": "Matt Black"
+   },
+   "material": {
+    "en": "Lacquered polycarbonate and steel",
+    "zh": "漆面聚碳酸酯及鋼"
+   },
+   "description": {
+    "en": "Verner Panton designed the Flowerpot in 1968. The VP9 is the portable one: a lacquered polycarbonate shade and base, Ø16 × H 29.5 cm, with a built-in LED and a touch dimmer. It charges by USB. This Matt Black lamp is Excellent. New retail is about HK$1,740.",
+    "zh": "Verner Panton 於 1968 年設計 Flowerpot。VP9 是便攜版：漆面聚碳酸酯燈罩及底座，Ø16 × 高 29.5 cm，內置 LED，觸控調光，以 USB 充電。這盞 Matt Black 品相極佳。全新參考價約 HK$1,740。"
+   },
+   "details": {
+    "en": [
+     "Portable lamp, Verner Panton, 1968",
+     "Lacquered polycarbonate shade and base, steel dimmer",
+     "Ø16 × H 29.5 cm, about 0.8 kg",
+     "Built-in LED with a touch dimmer; charges by USB",
+     "Keep it indoors when you store it"
+    ],
+    "zh": [
+     "便攜燈，Verner Panton，1968 年",
+     "漆面聚碳酸酯燈罩及底座，鋼製調光按鈕",
+     "Ø16 × 高 29.5 cm，約 0.8 kg",
+     "內置 LED，觸控調光，以 USB 充電",
+     "存放時請放在室內"
+    ]
+   },
+   "category": "lighting",
+   "dimensions": {
+    "dia": 16,
+    "h": 29.5,
+    "unit": "cm",
+    "weightKg": 0.8
+   },
+   "condition": {
+    "grade": "excellent",
+    "notes": {
+     "en": "Excellent.",
+     "zh": "品相極佳。"
+    }
+   },
+   "price": 1280,
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "storyKey": "andtradition",
+   "hidePublicSku": true,
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "photos": [
+    "/assets/products/andtradition-flowerpot-vp9-matt-black/1.png",
+    "/assets/products/andtradition-flowerpot-vp9-matt-black/2.png"
+   ],
+   "photoAlt": {
+    "en": "&Tradition Flowerpot VP9 in Matt Black on a round wooden side table, magazines on the lower shelf",
+    "zh": "&Tradition Flowerpot VP9（Matt Black）放在圓形木邊几上，下層放着雜誌"
+   },
+   "photoAlts": {
+    "en": [
+     "&Tradition Flowerpot VP9 in Matt Black on a round wooden side table, magazines on the lower shelf",
+     "&Tradition Flowerpot VP9 in Matt Black, lit on a wooden desk beside a laptop and a magazine"
+    ],
+    "zh": [
+     "&Tradition Flowerpot VP9（Matt Black）放在圓形木邊几上，下層放着雜誌",
+     "&Tradition Flowerpot VP9（Matt Black）亮燈放在木書桌上，旁邊是手提電腦及雜誌"
+    ]
+   },
+   "year": {
+    "en": "1968",
+    "zh": "1968 年"
+   },
+   "retailPrice": 1740,
+   "variantGroup": "flowerpot-vp9",
+   "variantOrder": 10
+  },
+  {
+   "slug": "andtradition-flowerpot-vp9-matt-light-grey",
+   "zhType": "便攜燈",
+   "sku": "TT-ANT-0022",
+   "featured": false,
+   "dropDate": "2026-12-19",
+   "newFrom": "2026-12-19",
+   "brand": "&Tradition",
+   "designer": "Verner Panton",
+   "name": {
+    "en": "Flowerpot VP9 · Matt Light Grey",
+    "zh": "Flowerpot VP9 · Matt Light Grey"
+   },
+   "model": "Flowerpot VP9",
+   "colour": {
+    "en": "Matt Light Grey",
+    "zh": "Matt Light Grey"
+   },
+   "material": {
+    "en": "Lacquered polycarbonate and steel",
+    "zh": "漆面聚碳酸酯及鋼"
+   },
+   "description": {
+    "en": "Verner Panton designed the Flowerpot in 1968. The VP9 is the portable one: a lacquered polycarbonate shade and base, Ø16 × H 29.5 cm, with a built-in LED and a touch dimmer. It charges by USB. This Matt Light Grey lamp is Excellent. New retail is about HK$1,740.",
+    "zh": "Verner Panton 於 1968 年設計 Flowerpot。VP9 是便攜版：漆面聚碳酸酯燈罩及底座，Ø16 × 高 29.5 cm，內置 LED，觸控調光，以 USB 充電。這盞 Matt Light Grey 品相極佳。全新參考價約 HK$1,740。"
+   },
+   "details": {
+    "en": [
+     "Portable lamp, Verner Panton, 1968",
+     "Lacquered polycarbonate shade and base, steel dimmer",
+     "Ø16 × H 29.5 cm, about 0.8 kg",
+     "Built-in LED with a touch dimmer; charges by USB",
+     "Keep it indoors when you store it"
+    ],
+    "zh": [
+     "便攜燈，Verner Panton，1968 年",
+     "漆面聚碳酸酯燈罩及底座，鋼製調光按鈕",
+     "Ø16 × 高 29.5 cm，約 0.8 kg",
+     "內置 LED，觸控調光，以 USB 充電",
+     "存放時請放在室內"
+    ]
+   },
+   "category": "lighting",
+   "dimensions": {
+    "dia": 16,
+    "h": 29.5,
+    "unit": "cm",
+    "weightKg": 0.8
+   },
+   "condition": {
+    "grade": "excellent",
+    "notes": {
+     "en": "Excellent.",
+     "zh": "品相極佳。"
+    }
+   },
+   "price": 1250,
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "storyKey": "andtradition",
+   "hidePublicSku": true,
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "photos": [
+    "/assets/products/andtradition-flowerpot-vp9-matt-light-grey/1.jpg",
+    "/assets/products/andtradition-flowerpot-vp9-matt-light-grey/2.jpg",
+    "/assets/products/andtradition-flowerpot-vp9-matt-light-grey/3.jpg",
+    "/assets/products/andtradition-flowerpot-vp9-matt-light-grey/4.jpg",
+    "/assets/products/andtradition-flowerpot-vp9-matt-light-grey/5.jpg"
+   ],
+   "photoAlt": {
+    "en": "&Tradition Flowerpot VP9 in Matt Light Grey on a wooden cabinet, standing on a book beside glass vases",
+    "zh": "&Tradition Flowerpot VP9（Matt Light Grey）放在木櫃上，座在一本書上，旁邊是玻璃花瓶"
+   },
+   "photoAlts": {
+    "en": [
+     "&Tradition Flowerpot VP9 in Matt Light Grey on a wooden cabinet, standing on a book beside glass vases",
+     "&Tradition Flowerpot VP9 in Matt Light Grey on a marble table with plates, glasses and cutlery",
+     "&Tradition Flowerpot VP9 in Matt Light Grey, lit on a stack of books beside a bed",
+     "&Tradition Flowerpot VP9 in Matt Light Grey, lit on the top of a wooden cabinet beside a candle and a framed picture",
+     "&Tradition Flowerpot VP9 in Matt Light Grey, lit on a glass shelf inside a wooden cabinet"
+    ],
+    "zh": [
+     "&Tradition Flowerpot VP9（Matt Light Grey）放在木櫃上，座在一本書上，旁邊是玻璃花瓶",
+     "&Tradition Flowerpot VP9（Matt Light Grey）放在雲石桌上，旁邊是碟、杯及餐具",
+     "&Tradition Flowerpot VP9（Matt Light Grey）亮燈放在床邊一疊書上",
+     "&Tradition Flowerpot VP9（Matt Light Grey）亮燈放在木櫃頂，旁邊是蠟燭及相框",
+     "&Tradition Flowerpot VP9（Matt Light Grey）亮燈放在木櫃內的玻璃層架上"
+    ]
+   },
+   "year": {
+    "en": "1968",
+    "zh": "1968 年"
+   },
+   "retailPrice": 1740,
+   "variantGroup": "flowerpot-vp9",
+   "variantOrder": 11
+  },
+  {
+   "slug": "andtradition-flowerpot-vp9-tangy-pink",
+   "zhType": "便攜燈",
+   "sku": "TT-ANT-0021",
+   "featured": false,
+   "dropDate": "2026-12-19",
+   "newFrom": "2026-12-19",
+   "brand": "&Tradition",
+   "designer": "Verner Panton",
+   "name": {
+    "en": "Flowerpot VP9 · Tangy Pink",
+    "zh": "Flowerpot VP9 · Tangy Pink"
+   },
+   "model": "Flowerpot VP9",
+   "colour": {
+    "en": "Tangy Pink",
+    "zh": "Tangy Pink"
+   },
+   "material": {
+    "en": "Lacquered polycarbonate and steel",
+    "zh": "漆面聚碳酸酯及鋼"
+   },
+   "description": {
+    "en": "Verner Panton designed the Flowerpot in 1968. The VP9 is the portable one: a lacquered polycarbonate shade and base, Ø16 × H 29.5 cm, with a built-in LED and a touch dimmer. It charges by USB. This Tangy Pink lamp is Excellent. New retail is about HK$1,740.",
+    "zh": "Verner Panton 於 1968 年設計 Flowerpot。VP9 是便攜版：漆面聚碳酸酯燈罩及底座，Ø16 × 高 29.5 cm，內置 LED，觸控調光，以 USB 充電。這盞 Tangy Pink 品相極佳。全新參考價約 HK$1,740。"
+   },
+   "details": {
+    "en": [
+     "Portable lamp, Verner Panton, 1968",
+     "Lacquered polycarbonate shade and base, steel dimmer",
+     "Ø16 × H 29.5 cm, about 0.8 kg",
+     "Built-in LED with a touch dimmer; charges by USB",
+     "Keep it indoors when you store it"
+    ],
+    "zh": [
+     "便攜燈，Verner Panton，1968 年",
+     "漆面聚碳酸酯燈罩及底座，鋼製調光按鈕",
+     "Ø16 × 高 29.5 cm，約 0.8 kg",
+     "內置 LED，觸控調光，以 USB 充電",
+     "存放時請放在室內"
+    ]
+   },
+   "category": "lighting",
+   "dimensions": {
+    "dia": 16,
+    "h": 29.5,
+    "unit": "cm",
+    "weightKg": 0.8
+   },
+   "condition": {
+    "grade": "excellent",
+    "notes": {
+     "en": "Excellent.",
+     "zh": "品相極佳。"
+    }
+   },
+   "price": 1280,
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "storyKey": "andtradition",
+   "hidePublicSku": true,
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "photos": [
+    "/assets/products/andtradition-flowerpot-vp9-tangy-pink/1.png",
+    "/assets/products/andtradition-flowerpot-vp9-tangy-pink/2.png",
+    "/assets/products/andtradition-flowerpot-vp9-tangy-pink/3.png",
+    "/assets/products/andtradition-flowerpot-vp9-tangy-pink/4.png"
+   ],
+   "photoAlt": {
+    "en": "&Tradition Flowerpot VP9 in Tangy Pink, lit on a stack of magazines on a small round table, canvases behind",
+    "zh": "&Tradition Flowerpot VP9（Tangy Pink）亮燈放在小圓桌上的雜誌上，背景是畫布"
+   },
+   "photoAlts": {
+    "en": [
+     "&Tradition Flowerpot VP9 in Tangy Pink, lit on a stack of magazines on a small round table, canvases behind",
+     "&Tradition Flowerpot VP9 in Tangy Pink on a white tiled counter beside glasses and bottles",
+     "&Tradition Flowerpot VP9 in Tangy Pink beside a burgundy Flowerpot VP9 on a concrete ledge outdoors",
+     "&Tradition Flowerpot VP9 in Tangy Pink on a wooden cabinet beside books, a glass vase and a small dish"
+    ],
+    "zh": [
+     "&Tradition Flowerpot VP9（Tangy Pink）亮燈放在小圓桌上的雜誌上，背景是畫布",
+     "&Tradition Flowerpot VP9（Tangy Pink）放在白色瓷磚枱面上，旁邊是杯子及瓶子",
+     "&Tradition Flowerpot VP9（Tangy Pink）與一盞酒紅色 Flowerpot VP9 放在戶外水泥台上",
+     "&Tradition Flowerpot VP9（Tangy Pink）放在木櫃上，旁邊是書本、玻璃花瓶及小碟"
+    ]
+   },
+   "year": {
+    "en": "1968",
+    "zh": "1968 年"
+   },
+   "retailPrice": 1740,
+   "variantGroup": "flowerpot-vp9",
+   "variantOrder": 12
+  },
+  {
+   "slug": "andtradition-flowerpot-vp9-cobalt-blue",
+   "zhType": "便攜燈",
+   "sku": "TT-ANT-0023",
+   "featured": false,
+   "dropDate": "2026-12-19",
+   "newFrom": "2026-12-19",
+   "brand": "&Tradition",
+   "designer": "Verner Panton",
+   "name": {
+    "en": "Flowerpot VP9 · Cobalt Blue",
+    "zh": "Flowerpot VP9 · Cobalt Blue"
+   },
+   "model": "Flowerpot VP9",
+   "colour": {
+    "en": "Cobalt Blue",
+    "zh": "Cobalt Blue"
+   },
+   "material": {
+    "en": "Lacquered polycarbonate and steel",
+    "zh": "漆面聚碳酸酯及鋼"
+   },
+   "description": {
+    "en": "Verner Panton designed the Flowerpot in 1968. The VP9 is the portable one: a lacquered polycarbonate shade and base, Ø16 × H 29.5 cm, with a built-in LED and a touch dimmer. It charges by USB. This Cobalt Blue lamp is Excellent. New retail is about HK$1,740.",
+    "zh": "Verner Panton 於 1968 年設計 Flowerpot。VP9 是便攜版：漆面聚碳酸酯燈罩及底座，Ø16 × 高 29.5 cm，內置 LED，觸控調光，以 USB 充電。這盞 Cobalt Blue 品相極佳。全新參考價約 HK$1,740。"
+   },
+   "details": {
+    "en": [
+     "Portable lamp, Verner Panton, 1968",
+     "Lacquered polycarbonate shade and base, steel dimmer",
+     "Ø16 × H 29.5 cm, about 0.8 kg",
+     "Built-in LED with a touch dimmer; charges by USB",
+     "Keep it indoors when you store it"
+    ],
+    "zh": [
+     "便攜燈，Verner Panton，1968 年",
+     "漆面聚碳酸酯燈罩及底座，鋼製調光按鈕",
+     "Ø16 × 高 29.5 cm，約 0.8 kg",
+     "內置 LED，觸控調光，以 USB 充電",
+     "存放時請放在室內"
+    ]
+   },
+   "category": "lighting",
+   "dimensions": {
+    "dia": 16,
+    "h": 29.5,
+    "unit": "cm",
+    "weightKg": 0.8
+   },
+   "condition": {
+    "grade": "excellent",
+    "notes": {
+     "en": "Excellent.",
+     "zh": "品相極佳。"
+    }
+   },
+   "price": 1280,
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "storyKey": "andtradition",
+   "hidePublicSku": true,
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "photos": [
+    "/assets/products/andtradition-flowerpot-vp9-cobalt-blue/1.png",
+    "/assets/products/andtradition-flowerpot-vp9-cobalt-blue/2.png",
+    "/assets/products/andtradition-flowerpot-vp9-cobalt-blue/3.png",
+    "/assets/products/andtradition-flowerpot-vp9-cobalt-blue/4.png"
+   ],
+   "photoAlt": {
+    "en": "&Tradition Flowerpot VP9 in Cobalt Blue on a round burgundy table beside a cup and a plate of fruit",
+    "zh": "&Tradition Flowerpot VP9（Cobalt Blue）放在圓形酒紅色桌上，旁邊是杯子及一碟水果"
+   },
+   "photoAlts": {
+    "en": [
+     "&Tradition Flowerpot VP9 in Cobalt Blue on a round burgundy table beside a cup and a plate of fruit",
+     "&Tradition Flowerpot VP9 in Cobalt Blue on a wooden bench beside a bed, with a cup and an open book",
+     "&Tradition Flowerpot VP9 in Cobalt Blue outdoors with a dark green lamp and a light blue lamp on concrete",
+     "&Tradition Flowerpot VP9 in Cobalt Blue on a steel kitchen shelf beside a glass jug, books and bottles"
+    ],
+    "zh": [
+     "&Tradition Flowerpot VP9（Cobalt Blue）放在圓形酒紅色桌上，旁邊是杯子及一碟水果",
+     "&Tradition Flowerpot VP9（Cobalt Blue）放在床邊木長凳上，旁邊是杯子及打開的書",
+     "&Tradition Flowerpot VP9（Cobalt Blue）與深綠色及淺藍色燈放在戶外水泥地上",
+     "&Tradition Flowerpot VP9（Cobalt Blue）放在鋼製廚房層架上，旁邊是玻璃壺、書本及瓶子"
+    ]
+   },
+   "year": {
+    "en": "1968",
+    "zh": "1968 年"
+   },
+   "retailPrice": 1740,
+   "variantGroup": "flowerpot-vp9",
+   "variantOrder": 13
+  },
+  {
+   "slug": "andtradition-flowerpot-vp9-stone-blue",
+   "zhType": "便攜燈",
+   "sku": "TT-ANT-0025",
+   "featured": false,
+   "dropDate": "2026-12-19",
+   "newFrom": "2026-12-19",
+   "brand": "&Tradition",
+   "designer": "Verner Panton",
+   "name": {
+    "en": "Flowerpot VP9 · Stone Blue",
+    "zh": "Flowerpot VP9 · Stone Blue"
+   },
+   "model": "Flowerpot VP9",
+   "colour": {
+    "en": "Stone Blue",
+    "zh": "Stone Blue"
+   },
+   "material": {
+    "en": "Lacquered polycarbonate and steel",
+    "zh": "漆面聚碳酸酯及鋼"
+   },
+   "description": {
+    "en": "Verner Panton designed the Flowerpot in 1968. The VP9 is the portable one: a lacquered polycarbonate shade and base, Ø16 × H 29.5 cm, with a built-in LED and a touch dimmer. It charges by USB. This Stone Blue lamp is Excellent. New retail is about HK$1,740.",
+    "zh": "Verner Panton 於 1968 年設計 Flowerpot。VP9 是便攜版：漆面聚碳酸酯燈罩及底座，Ø16 × 高 29.5 cm，內置 LED，觸控調光，以 USB 充電。這盞 Stone Blue 品相極佳。全新參考價約 HK$1,740。"
+   },
+   "details": {
+    "en": [
+     "Portable lamp, Verner Panton, 1968",
+     "Lacquered polycarbonate shade and base, steel dimmer",
+     "Ø16 × H 29.5 cm, about 0.8 kg",
+     "Built-in LED with a touch dimmer; charges by USB",
+     "Keep it indoors when you store it"
+    ],
+    "zh": [
+     "便攜燈，Verner Panton，1968 年",
+     "漆面聚碳酸酯燈罩及底座，鋼製調光按鈕",
+     "Ø16 × 高 29.5 cm，約 0.8 kg",
+     "內置 LED，觸控調光，以 USB 充電",
+     "存放時請放在室內"
+    ]
+   },
+   "category": "lighting",
+   "dimensions": {
+    "dia": 16,
+    "h": 29.5,
+    "unit": "cm",
+    "weightKg": 0.8
+   },
+   "condition": {
+    "grade": "excellent",
+    "notes": {
+     "en": "Excellent.",
+     "zh": "品相極佳。"
+    }
+   },
+   "price": 1280,
+   "status": "available",
+   "fulfilment": "both",
+   "sizeGuide": false,
+   "storyKey": "andtradition",
+   "hidePublicSku": true,
+   "stockNote": {
+    "en": "Available now",
+    "zh": "現貨供應"
+   },
+   "photos": [
+    "/assets/products/andtradition-flowerpot-vp9-stone-blue/1.png",
+    "/assets/products/andtradition-flowerpot-vp9-stone-blue/2.png",
+    "/assets/products/andtradition-flowerpot-vp9-stone-blue/3.png",
+    "/assets/products/andtradition-flowerpot-vp9-stone-blue/4.png",
+    "/assets/products/andtradition-flowerpot-vp9-stone-blue/5.png"
+   ],
+   "photoAlt": {
+    "en": "&Tradition Flowerpot VP9 in Stone Blue on a dark desk beside stacked books, a chair in front",
+    "zh": "&Tradition Flowerpot VP9（Stone Blue）放在深色書桌上，旁邊是疊起的書，前方是椅子"
+   },
+   "photoAlts": {
+    "en": [
+     "&Tradition Flowerpot VP9 in Stone Blue on a dark desk beside stacked books, a chair in front",
+     "&Tradition Flowerpot VP9 in Cobalt Blue and Stone Blue standing on outdoor concrete steps",
+     "&Tradition Flowerpot VP9 in Stone Blue outdoors with a dark green lamp and a cobalt blue lamp on concrete",
+     "&Tradition Flowerpot VP9 in Stone Blue on a pale table with glasses, a bowl of olives and a bottle",
+     "&Tradition Flowerpot VP9 in Stone Blue on a wooden table, standing on a magazine beside a glass of water"
+    ],
+    "zh": [
+     "&Tradition Flowerpot VP9（Stone Blue）放在深色書桌上，旁邊是疊起的書，前方是椅子",
+     "&Tradition Flowerpot VP9（Cobalt Blue 及 Stone Blue）放在戶外水泥梯級上",
+     "&Tradition Flowerpot VP9（Stone Blue）與深綠色及 Cobalt Blue 燈放在戶外水泥地上",
+     "&Tradition Flowerpot VP9（Stone Blue）放在淺色桌上，旁邊是杯子、一碗橄欖及瓶子",
+     "&Tradition Flowerpot VP9（Stone Blue）放在木桌上，座在雜誌上，旁邊是一杯水"
+    ]
+   },
+   "year": {
+    "en": "1968",
+    "zh": "1968 年"
+   },
+   "retailPrice": 1740,
+   "variantGroup": "flowerpot-vp9",
+   "variantOrder": 14
   },
   {
    "slug": "andtradition-mist-pendant-ap15",
