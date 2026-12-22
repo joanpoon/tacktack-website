@@ -319,7 +319,7 @@ html[data-lang="zh"] p.official-dealer { letter-spacing: .02em; font-size: .8rem
 @media (min-width: 900px) { .toolbar { grid-template-columns: repeat(4, minmax(0, 200px)) 1fr; } }
 .field { display: flex; flex-direction: column; gap: 5px; }
 .field label { font-size: .7rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
-.field select { appearance: none; -webkit-appearance: none; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%234B2E21' stroke-width='1.6'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; padding: 0 36px 0 14px; font-size: .92rem; cursor: pointer; }
+.field select { appearance: none; -webkit-appearance: none; width: 100%; min-width: 0; max-width: 100%; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%234B2E21' stroke-width='1.6'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; padding: 0 36px 0 14px; font-size: .92rem; cursor: pointer; }
 .result-meta { font-size: .88rem; color: var(--muted); justify-self: end; align-self: center; display: flex; gap: 14px; align-items: center; grid-column: 1 / -1; justify-content: space-between; }
 @media (min-width: 900px) { .result-meta { grid-column: auto; justify-content: flex-end; } }
 .reset { background: none; border: 0; text-decoration: underline; cursor: pointer; font-size: .88rem; color: var(--walnut); padding: 0; }
@@ -611,24 +611,26 @@ body[data-page="home"] .site-footer { border-top: 3px solid var(--blue); margin-
    the live AKARI 40DL portrait, type on the left. One treatment is display:none
    at a time, so the other is out of layout and the accessibility tree. */
 .w-hero-copy {
-  position: absolute; z-index: 2; left: clamp(16px, 4vw, 56px); right: clamp(16px, 4vw, 56px); bottom: clamp(16px, 4vw, 40px);
-  max-width: 640px; padding: 18px 20px 20px; background: rgba(251, 247, 240, .94); color: var(--walnut);
+  position: absolute; z-index: 2; left: clamp(16px, 4vw, 56px); right: clamp(16px, 4vw, 56px); bottom: 16px;
+  max-width: 620px; padding: 14px 16px 16px; background: rgba(251, 247, 240, .94); color: var(--walnut);
   box-shadow: 0 10px 30px rgba(20, 16, 12, .18);
 }
-.w-hero-copy h1 { font-family: var(--display), "Tack Display CJK", sans-serif; font-size: clamp(1.7rem, 3.4vw, 2.7rem); line-height: 1.12; margin: 0 0 10px; letter-spacing: -.012em; }
-.w-hero-copy .w-hero-kicker { margin: 0 0 8px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: #8a7262; }
-.w-hero-copy .w-hero-lede { margin: 0 0 16px; font-size: clamp(.92rem, 1.3vw, 1.05rem); line-height: 1.55; color: #6b5346; }
-.w-hero-ctas { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
-.w-hero-ctas .w-pill { margin-top: 0; }
+.w-hero-copy h1 { font-family: var(--display), "Tack Display CJK", sans-serif; font-size: clamp(1.45rem, 2.6vw, 2.15rem); line-height: 1.12; margin: 0 0 8px; letter-spacing: -.012em; }
+.w-hero-copy .w-hero-kicker { margin: 0 0 6px; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: #8a7262; }
+.w-hero-copy .w-hero-lede { margin: 0 0 12px; font-size: clamp(.86rem, 1.2vw, 1rem); line-height: 1.45; color: #6b5346; }
+.w-hero-ctas { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.w-hero-ctas .w-pill { margin-top: 0; padding: 10px 20px; }
 .w-hero-ctas .text-link { color: var(--walnut); }
+.w-hero-copy .w-trust { display: flex; flex-wrap: wrap; gap: 4px 14px; justify-content: flex-start; margin: 10px 0 0; padding: 0; list-style: none; color: var(--walnut); font-size: .78rem; }
 .w-trust { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin: 0; padding: 16px 20px 0; list-style: none; color: var(--walnut); font-size: .88rem; }
-.w-trust li { padding: 6px 0; }
+.w-trust li { padding: 4px 0; }
 .w-hero--drop8 .w-hero-text { display: none; }
-.w-hero--drop8 { height: clamp(560px, 72vw, 860px); }
+.w-hero--drop8 { height: min(620px, calc(100svh - 148px)); }
 @media (max-width: 600px) {
-  .w-hero--drop8 { height: min(92vh, 720px); }
-  .w-hero-copy { left: 12px; right: 12px; bottom: 12px; padding: 14px 14px 16px; }
-  .w-hero-copy h1 { font-size: 1.55rem; }
+  .w-hero--drop8 { height: min(640px, calc(100svh - 176px)); }
+  .w-hero-copy { left: 12px; right: 12px; bottom: 10px; padding: 12px 12px 12px; }
+  .w-hero-copy h1 { font-size: 1.38rem; }
+  .w-hero-copy .w-hero-lede { font-size: .84rem; }
 }
 .w-hero--drop8 .w-hero-desk,
 .w-hero--drop8 .w-hero-phone { position: absolute; inset: 0; }
