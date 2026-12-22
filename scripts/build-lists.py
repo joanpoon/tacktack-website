@@ -47,9 +47,15 @@ NEW_DAYS, DROP_HOUR = _num("NEW_DAYS", 7), _num("DROP_HOUR", 20)
 
 # Same strings as assets/js/strings.js
 S = {
-    "en": {"badge": {"hold": "On hold", "sold": "Sold", "neu": "New this week", "preorder": "Pre-order"},
+    "en": {"badge": {"hold": "On hold", "sold": "Sold", "neu": "New this week", "preorder": "Pre-order", "available": "Available"},
+           "inquire": "Inquire now",
+           "grades": {"brand-new": "Brand new", "display": "Display", "excellent": "Excellent", "good": "Good", "fair": "Fair"},
+           "openBox": "Brand new · open box",
            "retail": "New retail approx. {}", "illus": " (illustration)"},
-    "zh": {"badge": {"hold": "已留貨", "sold": "已售出", "neu": "本週新貨", "preorder": "預購"},
+    "zh": {"badge": {"hold": "已留貨", "sold": "已售出", "neu": "本週新貨", "preorder": "預購", "available": "現貨"},
+           "inquire": "歡迎查詢",
+           "grades": {"brand-new": "全新", "display": "展示品", "excellent": "極佳", "good": "良好", "fair": "一般"},
+           "openBox": "全新 · 已開盒",
            "retail": "全新參考價約 {}", "illus": "（示意插圖）"},
 }
 CARD_SIZES = "(min-width: 1100px) 300px, (min-width: 760px) 31vw, 48vw"
@@ -160,6 +166,32 @@ def card_note(p, lang):
     return L(p.get("cardNote"), lang)
 
 
+def grade_label(p, lang):
+    c = p.get("condition") or {}
+    g = c.get("grade") or ""
+    if g == "open-box":
+        g = "brand-new"
+    if not g:
+        return ""
+    if g == "brand-new" and (c.get("openBox") or c.get("grade") == "open-box"):
+        return S[lang]["openBox"]
+    return S[lang]["grades"].get(g, "")
+
+
+def card_status(p, lang):
+    s = st(p)
+    B = S[lang]["badge"]
+    if s == "sold":
+        return B["sold"]
+    if s == "on-hold":
+        return B["hold"]
+    if s == "pre-order" or (s == "on-hold" and p.get("preorderOpen")):
+        return B["preorder"]
+    if s == "inquire" or p.get("inquire"):
+        return S[lang]["inquire"]
+    return B["available"]
+
+
 def badges(p, lang):
     B, s, out = S[lang]["badge"], st(p), []
     if s == "sold":
@@ -172,6 +204,8 @@ def badges(p, lang):
         out.append(("preorder", B["preorder"]))
     elif is_new(p):
         out.append(("new", B["neu"]))
+    elif s in ("available", "inquire"):
+        out.append(("available", S[lang]["inquire"] if s == "inquire" else B["available"]))
     return '<div class="badges">' + "".join(f'<span class="badge badge-{k}">{esc(v)}</span>' for k, v in out) + "</div>"
 
 
@@ -196,12 +230,14 @@ def card(p, lang, eager):
     v = IMG.get(photo(p)) or {}
     box = (f' width="{v["w"]}" height="{v["h"]}"' if v.get("w") else ' width="1400" height="1400"') if contain else ' width="800" height="1000"'
     attrs = f' alt="{esc(alt(p, lang))}"' + box + ("" if eager else ' loading="lazy"') + ' decoding="async"'
-    k, note = kicker(p, lang), card_note(p, lang)
+    k, note, grade, status = kicker(p, lang), card_note(p, lang), grade_label(p, lang), card_status(p, lang)
     return (f'<article class="card{" is-sold" if st(p) == "sold" else ""}"><a href="{item_path(p, lang)}">'
             f'<div class="card-media">{picture(photo(p), CARD_SIZES, attrs, fit)}{badges(p, lang)}</div>'
             f'<div class="card-body">' + (f'<p class="card-kicker">{esc(k)}</p>' if k else "") +
             f'<h3 class="card-title">{esc(L(p.get("name"), lang))}</h3>' +
+            (f'<p class="card-grade">{esc(grade)}</p>' if grade else "") +
             (f'<p class="card-condition">{esc(note)}</p>' if note else "") +
+            f'<p class="card-status">{esc(status)}</p>' +
             f'<p class="card-price">{price_html(p, lang)}</p></div></a></article>')
 
 
@@ -229,7 +265,7 @@ def sig(lst, lang):
         price_bit = "0" if sold else ("inquire" if unpriced else js_str(p.get("price") or 0))
         rows.append(":".join([p["slug"], st(p), "1" if is_new(p) else "0", price_bit,
                               js_str(p.get("retailPrice")) if p.get("retailPrice") and not sold else "",
-                              L(p.get("name"), lang), card_note(p, lang), photo(p)]))
+                              L(p.get("name"), lang), card_note(p, lang), grade_label(p, lang), card_status(p, lang), photo(p)]))
     return js_hash("|".join(rows))
 
 
@@ -353,18 +389,22 @@ def lists():
         out.append((ROOT / pre / "shop/index.html", "shop-grid", shop_list(active), True, lang))
         out.append((ROOT / pre / "sold/index.html", "sold-grid", newest([p for p in PUBLIC if st(p) == "sold"]), False, lang))
         for path in sorted((ROOT / pre / "category").glob("*/index.html")):
-            out.append((path, "list-grid", sold_last([p for p in PUBLIC if (p.get("category") or "other") == path.parent.name]), True, lang))
+            out.append((path, "list-grid", newest([p for p in PUBLIC if (p.get("category") or "other") == path.parent.name and st(p) != "sold"]), True, lang))
         for path in sorted((ROOT / pre / "brand").glob("*/index.html")):
             m = re.search(r'id="list-grid" data-filter-brand="([^"]*)"', path.read_text(encoding="utf-8"))
             brand = html.unescape(m.group(1))
-            out.append((path, "list-grid", sold_last([p for p in PUBLIC if p.get("brand") == brand]), True, lang))
+            out.append((path, "list-grid", newest([p for p in PUBLIC if p.get("brand") == brand and st(p) != "sold"]), True, lang))
         for d in DESIGNERS:
-            out.append((ROOT / pre / "designer" / d["slug"] / "index.html", "list-grid", designer_pieces(d), True, lang))
+            out.append((ROOT / pre / "designer" / d["slug"] / "index.html", "list-grid", [p for p in designer_pieces(d) if st(p) != "sold"], True, lang))
     return out
 
 
 def designer_pieces(d):
     return sold_last([p for p in PUBLIC if p.get("designer") == d["name"]])
+
+
+def available_only(lst):
+    return [p for p in lst if st(p) != "sold"]
 
 
 # ---------- designer pages ----------
@@ -435,6 +475,11 @@ def designer_page(d, lang):
         more.append(f'<a href="{pre}/item/{d["extraLink"]["slug"]}/">{esc(L(d["extraLink"], lang))}</a>')
     more.append(brand_link)
     more_lab = "延伸閱讀： " if zh else "More: "
+    sold_toggle = (
+        '<div class="sold-toggle"><label><input type="checkbox" id="show-sold"> '
+        f'<span data-sold-label>{"顯示已售出貨品" if zh else "Show sold pieces"}</span></label>'
+        f'<a class="text-link" href="{pre}/sold/">{"已售出" if zh else "Sold archive"}</a></div>\n    '
+    )
     grid_attr = f'data-filter-designer="{esc(d["name"])}"'
     others = " · ".join(f'<a href="{pre}/designer/{x["slug"]}/">{esc(x["zhName"] if zh else x["name"])}</a>' for x in DESIGNERS if x is not d)
     main = (
@@ -446,7 +491,7 @@ def designer_page(d, lang):
         f'      <p>{esc(L(d["lead"], lang))}</p>\n'
         '    </header>\n'
         f'    <section class="section-tight"><div class="story"><div><p class="eyebrow">{"設計故事" if zh else "The story"}</p><h2>{esc(name)}</h2></div><div class="story-body">{story}</div></div></section>\n'
-        f'    <div class="grid grid-4" id="list-grid" {grid_attr}></div>\n'
+        f'    {sold_toggle}<div class="grid grid-4" id="list-grid" {grid_attr}></div>\n'
         f'    <p class="muted shop-browse">{more_lab}{" · ".join(more)}<br>{"其他設計師： " if zh else "Other designers: "}{others}</p>\n'
         f'    <p style="margin-top:22px"><a class="text-link" href="{pre}/shop/">{"瀏覽全部" if zh else "Shop all"} →</a></p>\n'
         '  </div>\n  <div class="section-tight"></div>\n</main>'
@@ -456,7 +501,7 @@ def designer_page(d, lang):
     # same wording as the site-wide 取貨 fix (書面語). Joan's lock: 預約 Showroom appointment.
     out = out.replace("Showroom 睇貨須預約", "預約 Showroom appointment").replace("Showroom 看貨須預約", "預約 Showroom appointment").replace("Showroom 取貨須預約", "預約 Showroom appointment")
     out = out.replace("聯絡及 Showroom 睇貨", "預約 Showroom appointment").replace("聯絡及 Showroom 預約看貨", "預約 Showroom appointment")
-    return set_grid(out, "list-grid", pieces, lang, True)
+    return set_grid(out, "list-grid", available_only(pieces), lang, True)
 
 
 def og_image(d):
@@ -629,6 +674,15 @@ def build() -> dict[Path, str]:
             files[ROOT / pre / "designer" / d["slug"] / "index.html"] = designer_page(d, lang)
     for path, gid, lst, eager, lang in lists():
         text = set_grid(get(path), gid, lst, lang, eager)
+        if gid in ("shop-grid", "list-grid") and 'id="show-sold"' not in text:
+            zh = lang == "zh"
+            toggle = (
+                '<div class="sold-toggle"><label><input type="checkbox" id="show-sold"> '
+                f'<span data-sold-label>{"顯示已售出貨品" if zh else "Show sold pieces"}</span></label>'
+                f'<a class="text-link" href="{"/zh" if zh else ""}/sold/">{"已售出" if zh else "Sold archive"}</a></div>\n    '
+            )
+            needle = f'<div class="grid grid-4" id="{gid}"'
+            text = text.replace(needle, toggle + needle, 1)
         if gid != "shop-grid":
             text = set_itemlist(text, lst, lang)
         files[path] = text
@@ -666,13 +720,14 @@ def unlinked(files, feeds) -> list[str]:
             continue
         for lang, pre in (("en", ""), ("zh", "zh/")):
             href = f'href="{item_path(p, lang)}"'
-            need = [ROOT / pre / "category" / (p.get("category") or "other") / "index.html"]
-            need.append(ROOT / pre / ("sold" if st(p) == "sold" else "shop") / "index.html")
-            if p.get("brand") in brand_pages:
-                need.append(ROOT / pre / "brand" / brand_pages[p["brand"]] / "index.html")
-            d = next((x for x in DESIGNERS if x["name"] == p.get("designer")), None)
-            if d:
-                need.append(ROOT / pre / "designer" / d["slug"] / "index.html")
+            need = [ROOT / pre / ("sold" if st(p) == "sold" else "shop") / "index.html"]
+            if st(p) != "sold":
+                need.append(ROOT / pre / "category" / (p.get("category") or "other") / "index.html")
+                if p.get("brand") in brand_pages:
+                    need.append(ROOT / pre / "brand" / brand_pages[p["brand"]] / "index.html")
+                d = next((x for x in DESIGNERS if x["name"] == p.get("designer")), None)
+                if d:
+                    need.append(ROOT / pre / "designer" / d["slug"] / "index.html")
             for page in need:
                 text = files.get(page) or (page.read_text(encoding="utf-8") if page.exists() else "")
                 if href not in text:

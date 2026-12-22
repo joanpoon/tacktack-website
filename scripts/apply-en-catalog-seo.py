@@ -24,8 +24,8 @@ HOME_DATE = "2026-11-12"
 # title, and description only when it should change. None keeps the description.
 PAGES = {
     "index.html": (
-        "Tack, tack! · This week's drop: AKARI and NouNou",
-        "Hong Kong design shop. This week's drop: AKARI and NouNou. Prices are on the page. Enquire on WhatsApp.",
+        "Tack, tack! · New & pre-loved designer lighting in Hong Kong",
+        "New, display and pre-loved designer lighting and objects in Hong Kong. This week's drop: AKARI and NouNou. Reserve on WhatsApp with a 30% deposit.",
     ),
     "shop/index.html": (
         None,

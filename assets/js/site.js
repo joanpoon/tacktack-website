@@ -53,13 +53,28 @@
   function waSku(p) { return p && p.hidePublicSku ? "" : ((p && p.sku) || ""); }
   function inquire(p) { return !!(p && p.inquire); }
   function hasPublicPrice(p) { return !!(p && p.price != null && p.price !== "" && !isNaN(+p.price) && +p.price > 0); }
+  function waPref() {
+    var el = document.querySelector("[data-fulfil-pref]:checked") || document.querySelector("[data-fulfil-pref]");
+    return el ? el.value : "";
+  }
+  function waExtra(p) {
+    var bits = [], st = state(p).st, w = T().wa;
+    if (st !== "sold" && hasPublicPrice(p)) bits.push(money(p.price));
+    var grade = gradeLabel(p); if (grade) bits.push(grade);
+    var variant = L(p.variantLabel) || L(p.colour); if (variant) bits.push(variant);
+    var pref = waPref();
+    if (pref === "pickup") bits.push(w.prefPickup);
+    else if (pref === "delivery") bits.push(w.prefDelivery);
+    else if (st !== "sold") bits.push(w.prefUnsure);
+    return bits.join(" · ");
+  }
   function waFor(p) {
-    var st = state(p).st, w = T().wa, name = L(p.name), sku = waSku(p);
-    if (st === "sold") return { href: wa(w.msgSold(name, pageUrl(p), sku)), label: w.askSold };
-    if (inquire(p)) return { href: wa(w.msgInquire(name, pageUrl(p))), label: w.askInquire };
-    if (preorderOpen(p) || st === "pre-order") return { href: wa(w.msgPreorder(name, pageUrl(p), sku)), label: w.askPreorder };
-    if (st === "on-hold") return { href: wa(w.msgHold(name, pageUrl(p), sku)), label: w.askHold };
-    return { href: wa(w.msg(name, pageUrl(p), sku)), label: w.ask };
+    var st = state(p).st, w = T().wa, name = L(p.name), extra = waExtra(p);
+    if (st === "sold") return { href: wa(w.msgSold(name, pageUrl(p), extra)), label: w.askSold };
+    if (inquire(p)) return { href: wa(w.msgInquire(name, pageUrl(p), extra)), label: w.askInquire };
+    if (preorderOpen(p) || st === "pre-order") return { href: wa(w.msgPreorder(name, pageUrl(p), extra)), label: w.askPreorder };
+    if (st === "on-hold") return { href: wa(w.msgHold(name, pageUrl(p), extra)), label: w.askHold };
+    return { href: wa(w.msg(name, pageUrl(p), extra)), label: w.ask };
   }
   var WA_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>';
   var SHARE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>';
@@ -93,17 +108,19 @@
   // Same labels as the static colour row on each PDP. Only products that share variantGroup.
   function colourLabel(x, mates) {
     var custom = L(x.variantLabel);
-    if (custom) {
-      var bit = state(x).st === "sold" ? T().badge.sold : (hasPublicPrice(x) ? money(x.price) : statusWord(state(x).st));
-      return custom + " · " + bit;
-    }
-    var colour = colourWord(x);
-    var same = mates.filter(function (y) { return colourWord(y) === colour; });
     var st = state(x).st;
-    if (same.length < 2 || same.filter(function (y) { return state(y).st === st; }).length === 1) return colour + " · " + statusWord(st);
-    var g = gradeKey(x);
-    if (g && same.filter(function (y) { return gradeKey(y) === g; }).length === 1) return colour + " · " + gradeWord(g);
-    return colour + " · " + statusWord(st);
+    var colour = custom || colourWord(x);
+    var same = mates.filter(function (y) { return (L(y.variantLabel) || colourWord(y)) === colour; });
+    var mixed = same.some(function (y) { return state(y).st === "sold"; }) && same.some(function (y) { return state(y).st !== "sold"; });
+    var bit;
+    if (custom) bit = st === "sold" ? T().badge.sold : (hasPublicPrice(x) ? money(x.price) : statusWord(st));
+    else if (same.length < 2 || same.filter(function (y) { return state(y).st === st; }).length === 1) bit = statusWord(st);
+    else {
+      var g = gradeKey(x);
+      bit = (g && same.filter(function (y) { return gradeKey(y) === g; }).length === 1) ? gradeWord(g) : statusWord(st);
+    }
+    if (mixed) bit += " · " + T().unitNote;
+    return colour + " · " + bit;
   }
   function colourNav(p) {
     if (!p.variantGroup) return "";
@@ -141,6 +158,7 @@
     else if (s.st === "on-hold") { out.push(["hold", B.hold]); if (p.preorderOpen) out.push(["preorder", B.preorder]); }
     else if (s.st === "pre-order") out.push(["preorder", B.preorder]);
     else if (isNew(p)) out.push(["new", B.neu]);
+    else if (s.st === "available" || s.st === "inquire") out.push(["available", s.st === "inquire" ? T().inquire : B.available]);
     return '<div class="badges">' + out.map(function (b) { return '<span class="badge badge-' + b[0] + '">' + esc(b[1]) + "</span>"; }).join("") + "</div>";
   }
   function brandLabel(key) {
@@ -235,12 +253,22 @@
       }).join("") + "</div>";
   }
   function brandUrl(b) { var info = DATA && DATA.brands && DATA.brands[b]; return lp("/brand/" + ((info && info.slug) || slugify(b)) + "/"); }
+  function cardStatus(p) {
+    var st = state(p).st;
+    if (st === "sold") return T().badge.sold;
+    if (st === "on-hold") return T().badge.hold;
+    if (st === "pre-order" || preorderOpen(p)) return T().badge.preorder;
+    if (inquire(p)) return T().inquire;
+    return T().badge.available;
+  }
   function card(p, eager) {
-    var s = state(p), note = cardNote(p);
+    var s = state(p), note = cardNote(p), grade = gradeLabel(p);
     return '<article class="card' + (s.st === "sold" ? " is-sold" : "") + '"><a href="' + url(p) + '">' +
       '<div class="card-media">' + picture(photo(p), CARD_SIZES, fitAttr(p) + ' alt="' + esc(alt(p)) + '"' + photoBox(p) + (eager ? "" : ' loading="lazy"') + ' decoding="async"') + badges(p) + "</div>" +
       '<div class="card-body">' + (kicker(p) ? '<p class="card-kicker">' + esc(kicker(p)) + "</p>" : "") + '<h3 class="card-title">' + esc(L(p.name)) + "</h3>" +
+      (grade ? '<p class="card-grade">' + esc(grade) + "</p>" : "") +
       (note ? '<p class="card-condition">' + esc(note) + "</p>" : "") +
+      '<p class="card-status">' + esc(cardStatus(p)) + "</p>" +
       '<p class="card-price">' + priceHtml(p) + "</p></div></a></article>";
   }
   /* sig(): a fingerprint of what a grid shows. The build writes the same value into data-sig, so a pre-rendered grid is
@@ -256,7 +284,7 @@
   function gradeOf(p) { var g = (p.condition || {}).grade || ""; return g === "open-box" ? "brand-new" : g; }
   function openBox(p) { var c = p.condition || {}; return gradeOf(p) === "brand-new" && (!!c.openBox || c.grade === "open-box"); }
   function gradeLabel(p) { var g = gradeOf(p), t = T(); if (!t.grades[g]) return ""; return openBox(p) ? t.openBox[0] : t.grades[g][0]; }
-  function gradeChip(p) { var l = gradeLabel(p); return l && state(p).st !== "sold" ? '<a class="grade-chip" href="' + lp("/condition/") + '" aria-label="' + esc(T().chipAria(l)) + '">' + esc(l) + "</a>" : ""; }
+  function gradeChip(p) { var l = gradeLabel(p); return l ? '<a class="grade-chip" href="' + lp("/condition/") + '" aria-label="' + esc(T().chipAria(l)) + '">' + esc(l) + "</a>" : ""; }
   // Brand pages and /condition/ on every PDP (same links build-pages.py should emit). Display names match the shop page.
   // designer hub pages (data/designers.json; same line scripts/build-lists.py writes into the pre-rendered PDP)
   var DESIGNER_PAGES = { "Isamu Noguchi": ["isamu-noguchi", "野口勇"], "Verner Panton": ["verner-panton", "Verner Panton"], "Yoshitomo Nara": ["yoshitomo-nara", "奈良美智"] };
@@ -287,9 +315,41 @@
     var rows = COND_NOTE_KEYS.filter(function (k) { return L(c[k]); });
     return rows.length ? '<h3 class="cond-notes-h">' + esc(lab.title) + '</h3><dl class="specs cond-notes">' + rows.map(function (k) { return "<dt>" + esc(lab[k]) + "</dt><dd>" + esc(L(c[k])) + "</dd>"; }).join("") + "</dl>" : "";
   }
-  function finalNote(p) { var g = gradeOf(p); return g && g !== "brand-new" ? '<p class="final-note">' + esc(T().finalNote) + "</p>" : ""; }
+  function finalNote(p) { return state(p).st === "sold" ? "" : '<p class="final-note">' + esc(T().finalNote) + "</p>"; }
+  function uniqueDetails(p) {
+    var details = (p.details && (p.details[lang] || p.details.en)) || [];
+    var seen = {};
+    function norm(s) { return String(s || "").replace(/\s+/g, " ").trim().toLowerCase(); }
+    (p.notices || []).forEach(function (k) { if (T().notices[k]) seen[norm(T().notices[k])] = 1; });
+    var c = p.condition || {};
+    COND_NOTE_KEYS.forEach(function (k) { if (L(c[k])) seen[norm(L(c[k]))] = 1; });
+    if (L(c.notes)) seen[norm(L(c.notes))] = 1;
+    var specs = [p.designer, L(p.year), L(p.material), L(p.origin), specDims(p), p.model, L(p.colour), p.dimensions && p.dimensions.weightKg ? String(p.dimensions.weightKg) : ""];
+    specs.forEach(function (v) { if (v) seen[norm(v)] = 1; });
+    return details.filter(function (d) {
+      var n = norm(d);
+      if (!n || seen[n]) return false;
+      if (specs.some(function (v) { return v && norm(v).length >= 6 && n.indexOf(norm(v)) >= 0; })) return false;
+      var rest = n;
+      specs.forEach(function (v) { if (v) rest = rest.split(norm(v)).join(" "); });
+      rest = rest.replace(/[≈øØ×x,.\-–—]/g, " ").replace(/\s+/g, " ").trim();
+      if (!rest || rest.length < 8) return false;
+      seen[n] = 1;
+      return true;
+    });
+  }
+  function buyMeta(p) {
+    if (state(p).st === "sold") return "";
+    var t = T(), pref = waPref() || "unsure";
+    return '<div class="pdp-buy-meta"><p class="pdp-pickup">' + esc(t.buyMeta.pickup) + "</p>" +
+      '<fieldset class="pdp-pref"><legend>' + esc(t.buyMeta.prefLabel) + "</legend>" +
+      '<label><input type="radio" name="fulfil-pref" data-fulfil-pref value="pickup"' + (pref === "pickup" ? " checked" : "") + "> " + esc(t.buyMeta.prefPickup) + "</label>" +
+      '<label><input type="radio" name="fulfil-pref" data-fulfil-pref value="delivery"' + (pref === "delivery" ? " checked" : "") + "> " + esc(t.buyMeta.prefDelivery) + "</label>" +
+      '<label><input type="radio" name="fulfil-pref" data-fulfil-pref value="unsure"' + (pref === "unsure" ? " checked" : "") + "> " + esc(t.buyMeta.prefUnsure) + "</label>" +
+      "</fieldset></div>";
+  }
   function sig(list) {
-    return hash(list.map(function (p) { var s = state(p); var sold = s.st === "sold"; var unpriced = inquire(p) && !hasPublicPrice(p); return [p.slug, s.st, isNew(p) ? 1 : 0, sold ? 0 : (unpriced ? "inquire" : (p.price || 0)), p.retailPrice && !sold ? p.retailPrice : "", L(p.name), cardNote(p), photo(p)].join(":"); }).join("|"));
+    return hash(list.map(function (p) { var s = state(p); var sold = s.st === "sold"; var unpriced = inquire(p) && !hasPublicPrice(p); return [p.slug, s.st, isNew(p) ? 1 : 0, sold ? 0 : (unpriced ? "inquire" : (p.price || 0)), p.retailPrice && !sold ? p.retailPrice : "", L(p.name), cardNote(p), gradeLabel(p), cardStatus(p), photo(p)].join(":"); }).join("|"));
   }
   function grid(el, list, eager) {
     if (!el) return;
@@ -395,11 +455,12 @@
   var PRICE = { u500: [0, 499.99], "500-1500": [500, 1500], "1500-5000": [1500.01, 5000], o5000: [5000.01, 1e12] };
   function readFilters() {
     var q = new URLSearchParams(location.search);
-    return { category: q.get("category") || "", brand: q.get("brand") || "", status: q.get("status") || "active", price: q.get("price") || "any", sort: q.get("sort") || "newest" };
+    return { category: q.get("category") || "", brand: q.get("brand") || "", status: q.get("status") || "active", price: q.get("price") || "any", sort: q.get("sort") || "newest", sold: q.get("sold") === "1" };
   }
   function writeFilters(f) {
     var q = new URLSearchParams(location.search);
     [["category", ""], ["brand", ""], ["status", "active"], ["price", "any"], ["sort", "newest"]].forEach(function (d) { if (f[d[0]] && f[d[0]] !== d[1]) q.set(d[0], f[d[0]]); else q.delete(d[0]); });
+    if (f.sold) q.set("sold", "1"); else q.delete("sold");
     var s = q.toString(); history.replaceState(null, "", location.pathname + (s ? "?" + s : ""));
   }
   function applyFilters(list, f) {
@@ -407,7 +468,7 @@
       var st = state(p).st;
       if (f.category && p.category !== f.category) return false;
       if (f.brand && p.brand !== f.brand && p.designer !== f.brand) return false;
-      if (f.status === "active" && st === "sold") return false;
+      if (f.status === "active" && st === "sold" && !f.sold) return false;
       if (f.status !== "active" && f.status !== "all" && st !== f.status && !(f.status === "pre-order" && preorderOpen(p))) return false;
       if (PRICE[f.price]) { var pr = (inquire(p) && !hasPublicPrice(p)) || p.price == null ? null : +p.price; if (pr == null || pr < PRICE[f.price][0] || pr > PRICE[f.price][1]) return false; }
       return true;
@@ -440,13 +501,19 @@
     var names = {}; PRODUCTS.forEach(function (p) { if (p.brand) names[p.brand] = 1; if (p.designer) names[p.designer] = 1; });
     options($("#f-brand"), [["", t.all]].concat(Object.keys(names).sort().map(function (n) { return [n, (DATA.brands && DATA.brands[n]) ? brandLabel(n) : n]; })), f.brand);
     options($("#f-status"), ["active", "available", "pre-order", "on-hold", "sold", "all"].map(function (k) { return [k, t.status[k]]; }), f.status);
+    var soldToggle = $("#show-sold");
+    if (soldToggle) {
+      soldToggle.checked = !!f.sold || f.status === "sold" || f.status === "all";
+      var lab = soldToggle.parentNode && soldToggle.parentNode.querySelector("[data-sold-label]");
+      if (lab) lab.textContent = soldToggle.checked ? t.hideSold : t.showSold;
+    }
     options($("#f-price"), ["any", "u500", "500-1500", "1500-5000", "o5000"].map(function (k) { return [k, t.price[k]]; }), f.price);
     options($("#f-sort"), ["newest", "price-asc", "price-desc", "brand"].map(function (k) { return [k, t.sort[k]]; }), f.sort);
     var list = applyFilters(PRODUCTS, f);
     // Default shop view leads with the pinned New this week rail, then everything else.
     // Shop Newest follows the latest listing date. Do not pin the older homepage drop ahead of newer listings.
     var rc = $("#result-count"); if (rc && rc.textContent) rc.textContent = "";
-    var dirty = f.category || f.brand || f.status !== "active" || f.price !== "any";
+    var dirty = f.category || f.brand || f.status !== "active" || f.price !== "any" || f.sold;
     $("#reset").hidden = !dirty;
     var g = $("#shop-grid");
     if (list.length) grid(g, list, true);
@@ -456,10 +523,14 @@
   function bindShop() {
     document.addEventListener("click", function (e) {
       var c = e.target.closest("[data-cat]"); if (c) { var f = readFilters(); f.category = c.getAttribute("data-cat"); writeFilters(f); renderShop(); }
-      if (e.target.closest("#reset")) { writeFilters({ category: "", brand: "", status: "active", price: "any", sort: readFilters().sort }); renderShop(); }
+      if (e.target.closest("#reset")) { writeFilters({ category: "", brand: "", status: "active", price: "any", sort: readFilters().sort, sold: false }); renderShop(); }
     });
     ["brand", "status", "price", "sort"].forEach(function (k) {
-      $("#f-" + k).addEventListener("change", function (e) { var f = readFilters(); f[k] = e.target.value; writeFilters(f); renderShop(); });
+      $("#f-" + k).addEventListener("change", function (e) { var f = readFilters(); f[k] = e.target.value; if (k === "status") f.sold = e.target.value === "sold" || e.target.value === "all"; writeFilters(f); renderShop(); });
+    });
+    var soldToggle = $("#show-sold");
+    if (soldToggle) soldToggle.addEventListener("change", function () {
+      var f = readFilters(); f.sold = soldToggle.checked; if (!f.sold && (f.status === "sold" || f.status === "all")) f.status = "active"; writeFilters(f); renderShop();
     });
   }
 
@@ -474,10 +545,34 @@
   }
 
   /* ---------------- brand & category pages ---------------- */
+  function listShowSold() {
+    var q = new URLSearchParams(location.search);
+    return q.get("sold") === "1";
+  }
   function renderList() {
     var g = $("#list-grid"); if (!g) return;
     var b = g.getAttribute("data-filter-brand"), c = g.getAttribute("data-filter-category"), d = g.getAttribute("data-filter-designer");
-    grid(g, PRODUCTS.filter(function (p) { return d ? p.designer === d : b ? p.brand === b : (p.category || "other") === c; }).sort(soldLast), true);
+    var showSold = listShowSold();
+    var soldToggle = $("#show-sold");
+    if (soldToggle) {
+      soldToggle.checked = showSold;
+      var lab = soldToggle.parentNode && soldToggle.parentNode.querySelector("[data-sold-label]");
+      if (lab) lab.textContent = showSold ? T().hideSold : T().showSold;
+    }
+    grid(g, PRODUCTS.filter(function (p) {
+      if (!(d ? p.designer === d : b ? p.brand === b : (p.category || "other") === c)) return false;
+      return showSold || state(p).st !== "sold";
+    }).sort(soldLast), true);
+  }
+  function bindList() {
+    var soldToggle = $("#show-sold");
+    if (!soldToggle) return;
+    soldToggle.addEventListener("change", function () {
+      var q = new URLSearchParams(location.search);
+      if (soldToggle.checked) q.set("sold", "1"); else q.delete("sold");
+      var s = q.toString(); history.replaceState(null, "", location.pathname + (s ? "?" + s : ""));
+      renderList();
+    });
   }
 
   /* ---------------- product ---------------- */
@@ -548,7 +643,7 @@
     var photos = (p.photos && p.photos.length ? p.photos : [photo(p)]);
     var story = DATA.stories && DATA.stories[p.storyKey || ""];
     var notes = L((p.condition || {}).notes);
-    var details = (p.details && (p.details[lang] || p.details.en)) || [];
+    var details = uniqueDetails(p);
     var cat = p.category || "other", sep = '<span aria-hidden="true">/</span>', rel = related(p);
     return '<nav class="crumbs" aria-label="' + esc(t.crumbs) + '"><a href="' + lp("/") + '">' + esc(t.home) + "</a>" + sep +
       '<a href="' + lp("/shop/") + '">' + esc(t.shop) + "</a>" + sep + '<a href="' + lp("/category/" + cat + "/") + '">' + esc(t.cat[cat] || "") + "</a>" + sep +
@@ -566,7 +661,7 @@
           '<p class="pdp-lede">' + esc(L(p.description)) + "</p>" +
           notices(p.notices) +
           '<div class="cta-row" id="main-cta"><a class="btn" href="' + cta.href + '" target="_blank" rel="noopener">' + WA_ICON + esc(cta.label) + '</a><button type="button" class="btn btn-ghost share-btn" id="share" aria-label="' + esc(t.share) + '">' + SHARE_ICON + "</button></div>" +
-          finalNote(p) + pdpTrust(p) +
+          buyMeta(p) + finalNote(p) + pdpTrust(p) +
           '<p class="fine">' + esc(t.policy.pay) + "</p>" +
           (state(p).st === "sold" && gi < 0 ? "" :   // an ungraded sold piece has no condition block (same as build-pages.py)
           '<section class="block"><h2>' + esc(t.labels.condition) + '</h2><div class="grade-row"><span>' + esc(gi >= 0 ? gradeLabel(p) : t.gradeTbc) + '</span><span class="tip"><button type="button" class="tip-btn" aria-expanded="false" aria-controls="grade-pop" aria-label="' + esc(t.gradeHelp) + '">?</button>' +
@@ -586,7 +681,7 @@
       discoverLinks(p) +
       '<div class="sticky-cta" id="sticky-cta"><div class="p">' + (s.st === "sold" ? esc(t.badge.sold) : (inquire(p) && !hasPublicPrice(p) ? esc(t.inquire) : money(p.price))) + "<small>" + esc(name) + '</small></div><a class="btn" href="' + cta.href + '" target="_blank" rel="noopener">' + WA_ICON + "WhatsApp</a></div>";
   }
-  var LIVE_PARTS = [".pdp-info > .badges", "[data-colour-nav]", ".pdp-price", ".pdp-stock", "#main-cta", "#policy-text", "#more", "#sticky-cta"];
+  var LIVE_PARTS = [".pdp-info > .badges", "[data-colour-nav]", ".pdp-price", ".pdp-stock", "#main-cta", ".pdp-buy-meta", ".final-note", "#policy-text", "#more", "#sticky-cta"];
   function renderProduct() {
     var root = $("#product-root"); if (!root) return;
     var p = findProduct(), t = T();
@@ -602,7 +697,19 @@
       LIVE_PARTS.forEach(function (sel) {
         var a = $(sel, root), b = $(sel, fresh);
         if (a && b && a.outerHTML !== b.outerHTML) a.parentNode.replaceChild(b, a);
+        else if (!a && b) {
+          var cta = $("#main-cta", root);
+          if (sel === ".pdp-buy-meta" && cta) cta.insertAdjacentElement("afterend", b);
+          else if (sel === ".final-note") {
+            var meta = $(".pdp-buy-meta", root) || $("#main-cta", root);
+            if (meta) meta.insertAdjacentElement("afterend", b);
+          }
+        } else if (a && !b) a.remove();
       });
+      var detailsBlock = $$(".pdp-info .block", root).filter(function (sec) { var h = $("h2", sec); return h && (h.textContent === T().labels.details || h.textContent === "Good to know" || h.textContent === "小提示"); })[0];
+      var freshDetails = $$(".pdp-info .block", fresh).filter(function (sec) { var h = $("h2", sec); return h && (h.textContent === T().labels.details || h.textContent === "Good to know" || h.textContent === "小提示"); })[0];
+      if (detailsBlock && freshDetails && detailsBlock.outerHTML !== freshDetails.outerHTML) detailsBlock.parentNode.replaceChild(freshDetails, detailsBlock);
+      else if (detailsBlock && !freshDetails) detailsBlock.remove();
     } else {
       root.innerHTML = markup;
       document.title = L(p.name) + " | " + C.BRAND;
@@ -642,6 +749,11 @@
       }
     });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") { var pop = $("#grade-pop"); if (pop) pop.hidden = true; } });
+    document.addEventListener("change", function (e) {
+      if (e.target && e.target.matches && e.target.matches("[data-fulfil-pref]")) {
+        var prod = findProduct(); if (prod) renderProduct();
+      }
+    });
   }
   function toast(msg) { var el = document.createElement("div"); el.className = "toast"; el.setAttribute("role", "status"); el.textContent = msg; document.body.appendChild(el); setTimeout(function () { el.remove(); }, 1800); }
 
@@ -676,6 +788,7 @@
   var needs = { home: renderHome, shop: renderShop, sold: renderSold, product: renderProduct, list: renderList };
   if (needs[page] || $("[data-cat-link]")) {
     if (page === "shop") bindShop();
+    if (page === "list") bindList();
     if (page === "product") bindProduct();
     if (needs[page]) renderers.push(needs[page]);
     renderers.push(renderCatLinks);
