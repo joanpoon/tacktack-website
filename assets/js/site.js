@@ -60,7 +60,12 @@
   function waExtra(p) {
     var bits = [], st = state(p).st, w = T().wa;
     if (st !== "sold" && hasPublicPrice(p)) bits.push(money(p.price));
-    var grade = gradeLabel(p); if (grade) bits.push(grade);
+    var grade = gradeLabel(p);
+    if (!grade) {
+      var shown = document.querySelector(".grade-row > span");
+      if (shown && shown.textContent) grade = shown.textContent.trim();
+    }
+    if (grade) bits.push(grade);
     var variant = L(p.variantLabel) || L(p.colour); if (variant) bits.push(variant);
     var pref = waPref();
     if (pref === "pickup") bits.push(w.prefPickup);
@@ -268,7 +273,7 @@
       '<div class="card-body">' + (kicker(p) ? '<p class="card-kicker">' + esc(kicker(p)) + "</p>" : "") + '<h3 class="card-title">' + esc(L(p.name)) + "</h3>" +
       (grade ? '<p class="card-grade">' + esc(grade) + "</p>" : "") +
       (note ? '<p class="card-condition">' + esc(note) + "</p>" : "") +
-      '<p class="card-status">' + esc(cardStatus(p)) + "</p>" +
+      (s.st === "sold" ? "" : '<p class="card-status">' + esc(cardStatus(p)) + "</p>") +
       '<p class="card-price">' + priceHtml(p) + "</p></div></a></article>";
   }
   /* sig(): a fingerprint of what a grid shows. The build writes the same value into data-sig, so a pre-rendered grid is
@@ -324,12 +329,18 @@
     var c = p.condition || {};
     COND_NOTE_KEYS.forEach(function (k) { if (L(c[k])) seen[norm(L(c[k]))] = 1; });
     if (L(c.notes)) seen[norm(L(c.notes))] = 1;
+    var desc = norm(L(p.description));
     var specs = [p.designer, L(p.year), L(p.material), L(p.origin), specDims(p), p.model, L(p.colour), p.dimensions && p.dimensions.weightKg ? String(p.dimensions.weightKg) : ""];
     specs.forEach(function (v) { if (v) seen[norm(v)] = 1; });
     return details.filter(function (d) {
       var n = norm(d);
       if (!n || seen[n]) return false;
       if (specs.some(function (v) { return v && norm(v).length >= 6 && n.indexOf(norm(v)) >= 0; })) return false;
+      if (desc && n.length >= 12 && desc.indexOf(n) >= 0) return false;
+      var words = n.split(" ").filter(function (w) { return w.length > 3; });
+      if (desc && words.length >= 3 && words.filter(function (w) { return desc.indexOf(w) >= 0; }).length >= Math.ceil(words.length * 0.7)) return false;
+      var hay = desc + " " + specs.map(norm).join(" ");
+      if (["漆面聚碳酸酯", "polycarbonate", "ø16", "29.5"].some(function (tok) { return hay.indexOf(tok) >= 0 && n.indexOf(tok) >= 0; })) return false;
       var rest = n;
       specs.forEach(function (v) { if (v) rest = rest.split(norm(v)).join(" "); });
       rest = rest.replace(/[≈øØ×x,.\-–—]/g, " ").replace(/\s+/g, " ").trim();
@@ -706,6 +717,7 @@
           }
         } else if (a && !b) a.remove();
       });
+      pinBuyBlock(root);
       var detailsBlock = $$(".pdp-info .block", root).filter(function (sec) { var h = $("h2", sec); return h && (h.textContent === T().labels.details || h.textContent === "Good to know" || h.textContent === "小提示"); })[0];
       var freshDetails = $$(".pdp-info .block", fresh).filter(function (sec) { var h = $("h2", sec); return h && (h.textContent === T().labels.details || h.textContent === "Good to know" || h.textContent === "小提示"); })[0];
       if (detailsBlock && freshDetails && detailsBlock.outerHTML !== freshDetails.outerHTML) detailsBlock.parentNode.replaceChild(freshDetails, detailsBlock);
@@ -718,6 +730,18 @@
     if (!window.__ttSticky) { window.__ttSticky = true; window.addEventListener("scroll", function () { var s = $("#sticky-cta"), m = $("#main-cta"); if (s && m) s.classList.toggle("show", m.getBoundingClientRect().bottom < 0); }, { passive: true }); }
     var sticky = $("#sticky-cta"), main = $("#main-cta");
     if (sticky && main) sticky.classList.toggle("show", main.getBoundingClientRect().bottom < 0);
+  }
+  function pinBuyBlock(root) {
+    var cta = $("#main-cta", root); if (!cta) return;
+    var meta = $(".pdp-buy-meta", root), note = $(".final-note", root);
+    if (meta && meta.previousElementSibling !== cta) cta.insertAdjacentElement("afterend", meta);
+    var anchor = meta || cta;
+    if (note && note.previousElementSibling !== anchor) anchor.insertAdjacentElement("afterend", note);
+  }
+  function refreshWaLinks() {
+    var p = findProduct(); if (!p) return;
+    var cta = waFor(p);
+    $$("#main-cta a.btn, #sticky-cta a.btn").forEach(function (a) { a.href = cta.href; });
   }
   function gallerySync(i) {   // highlight thumbnail i and update the "2 / 3" counter
     $$("[data-slide]").forEach(function (b) { b.setAttribute("aria-current", String(Number(b.getAttribute("data-slide")) === i)); });
@@ -751,7 +775,8 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") { var pop = $("#grade-pop"); if (pop) pop.hidden = true; } });
     document.addEventListener("change", function (e) {
       if (e.target && e.target.matches && e.target.matches("[data-fulfil-pref]")) {
-        var prod = findProduct(); if (prod) renderProduct();
+        refreshWaLinks();
+        pinBuyBlock($("#product-root"));
       }
     });
   }

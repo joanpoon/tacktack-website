@@ -237,7 +237,7 @@ def card(p, lang, eager):
             f'<h3 class="card-title">{esc(L(p.get("name"), lang))}</h3>' +
             (f'<p class="card-grade">{esc(grade)}</p>' if grade else "") +
             (f'<p class="card-condition">{esc(note)}</p>' if note else "") +
-            f'<p class="card-status">{esc(status)}</p>' +
+            ("" if st(p) == "sold" else f'<p class="card-status">{esc(status)}</p>') +
             f'<p class="card-price">{price_html(p, lang)}</p></div></a></article>')
 
 

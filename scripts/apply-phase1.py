@@ -16,6 +16,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = json.loads((ROOT / "data/products.json").read_text(encoding="utf-8"))
 PRODUCTS = {p["slug"]: p for p in CATALOG["products"] if p.get("slug")}
+SHOWN_GRADE = {}
 SITE = "https://tacktackstudio.com"
 WA = "85265070791"
 
@@ -128,6 +129,8 @@ def wa_extra(p, lang):
     if st != "sold" and p.get("price"):
         bits.append(money(p["price"]))
     g = grade_label(p, lang)
+    if not g:
+        g = SHOWN_GRADE.get((lang, p.get("slug") or ""), "")
     if g:
         bits.append(g)
     variant = L(p.get("variantLabel"), lang) or L(p.get("colour"), lang)
@@ -228,6 +231,18 @@ def dedupe_good_to_know(text, lang):
             continue
         if any(val and len(val) >= 6 and val in key for val in spec_vals):
             continue
+        desc = ""
+        dm = re.search(r'<p class="pdp-lede">(.*?)</p>', text)
+        if dm:
+            desc = html.unescape(re.sub(r"<[^>]+>", "", dm.group(1))).strip().lower()
+        if desc and len(key) >= 12 and key in desc:
+            continue
+        words = [w for w in re.findall(r"[a-z0-9\u4e00-\u9fff]+", key) if len(w) > 1]
+        if desc and len(words) >= 3 and sum(1 for w in words if w in desc) >= max(3, int(len(words) * 0.7)):
+            continue
+        hay = (desc + " " + " ".join(spec_vals)).lower()
+        if any(tok in hay and tok in key for tok in ("漆面聚碳酸酯", "polycarbonate", "ø16", "29.5")):
+            continue
         rest = key
         for val in spec_vals:
             if val and len(val) > 2:
@@ -262,12 +277,20 @@ def drop_duplicate_notices(text):
     return re.sub(r'<ul class="notices">(.*?)</ul>', repl, text, count=1)
 
 
+def shown_grade(text):
+    m = re.search(r'<div class="grade-row"><span>(.*?)</span>', text)
+    return html.unescape(m.group(1)).strip() if m else ""
+
+
 def patch_pdp(path: Path, lang: str):
     slug = path.parent.name
     p = PRODUCTS.get(slug)
     if not p:
         return
     text = path.read_text(encoding="utf-8")
+    grade = shown_grade(text)
+    if grade:
+        SHOWN_GRADE[(lang, slug)] = grade
     c = COPY[lang]
     href = wa_href(p, lang)
     text = re.sub(r'(id="main-cta"><a class="btn" href=")[^"]+"', r'\1' + href + '"', text, count=1)
