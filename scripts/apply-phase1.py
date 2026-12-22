@@ -278,10 +278,9 @@ def patch_pdp(path: Path, lang: str):
     text = text.replace(c["old_final"], c["final"])
     text = text.replace(c["old_trust"], c["trust_pickup"])
     if state(p) != "sold":
-        if 'class="pdp-buy-meta"' not in text:
-            text = text.replace('<p class="fine">FPS', buy_meta(lang) + '<p class="fine">FPS', 1)
-            if 'class="pdp-buy-meta"' not in text:
-                text = text.replace('<ul class="pdp-trust">', buy_meta(lang) + '<ul class="pdp-trust">', 1)
+        if 'class="pdp-buy-meta"' in text:
+            text = re.sub(r'<div class="pdp-buy-meta">.*?</fieldset></div>', "", text, count=1, flags=re.S)
+        text = re.sub(r'(<div class="cta-row" id="main-cta">.*?</div>)', r'\1' + buy_meta(lang), text, count=1, flags=re.S)
         if 'class="final-note"' not in text:
             note = f'<p class="final-note">{html.escape(c["final"])}</p>'
             if 'class="pdp-buy-meta"' in text:
