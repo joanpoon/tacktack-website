@@ -2869,8 +2869,8 @@
    "condition": {
     "grade": "brand-new",
     "notes": {
-     "en": "Brand new, shade only.",
-     "zh": "全新，僅罩。"
+     "en": "Brand new.",
+     "zh": "全新。"
     },
     "electrics": {
      "en": "Shade only. Hong Kong wiring and installation are available on request.",
@@ -2923,8 +2923,8 @@
    "variantGroup": "akari-shop",
    "variantOrder": 3,
    "variantLabel": {
-    "en": "45D, shade only",
-    "zh": "45D，僅罩"
+    "en": "45D",
+    "zh": "45D"
    }
   },
   {
