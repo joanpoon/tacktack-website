@@ -59,7 +59,7 @@
 html[data-lang="zh"] .l-en, html:not([data-lang="zh"]) .l-zh { display: none !important; }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: 90px; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 68px; }
 body {
   margin: 0; background: var(--cream); color: var(--walnut);
   font: 400 1rem/1.6 var(--font); font-optical-sizing: auto;
@@ -113,10 +113,10 @@ html[data-lang="zh"] .label, html[data-lang="zh"] .eyebrow { letter-spacing: .12
 .announce a { text-decoration: underline; }
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(245, 239, 228, .92); backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid transparent; transition: border-color .2s; }
 .site-header.scrolled { border-bottom-color: var(--line); }
-.header-inner { display: flex; align-items: center; gap: 12px; height: 68px; }
+.header-inner { display: flex; align-items: center; gap: 12px; height: 52px; }
 .brand { flex: none; }
 .brand img { height: 27px; width: auto; }   /* Paytone lockup: keeps the mark >= 22 px (brand minimum) */
-.nav { display: none; gap: 28px; margin-left: auto; font-size: .95rem; font-weight: 500; }
+.nav { display: none; gap: 28px; margin-left: auto; font-size: 12px; font-weight: 400; }
 .nav a { text-decoration: none; padding: 6px 0; border-bottom: 1.5px solid transparent; }
 .nav a:hover, .nav a[aria-current="page"] { border-bottom-color: var(--walnut); }
 .header-actions { display: flex; align-items: center; gap: 8px; margin-left: auto; flex: none; }
@@ -142,7 +142,7 @@ a.lang-toggle { text-decoration: none; letter-spacing: normal; }   /* the langua
   .header-actions { margin-left: 12px; }
   .menu-btn, .mobile-nav { display: none !important; }
   .brand img { height: 32px; }
-  .header-inner { height: 78px; gap: 24px; }
+  .header-inner { height: 56px; gap: 24px; }
 }
 
 /* ---------- buttons ---------- */
@@ -518,7 +518,7 @@ body.has-sticky { padding-bottom: 76px; }
 .grade-chip:hover, .grade-chip:focus-visible { border-color: var(--walnut); }
 .cond-notes-h { font-size: .95rem; margin: 16px 0 6px; }
 .final-note { font-size: .88rem; color: var(--walnut); margin: 10px 0 0; }
-.cond-guide-block { margin-top: 36px; padding-top: 8px; scroll-margin-top: 90px; }
+.cond-guide-block { margin-top: 36px; padding-top: 8px; scroll-margin-top: 68px; }
 .cond-guide { display: grid; gap: 12px; margin: 14px 0; }
 .cond-guide dt { font-weight: 600; }
 .cond-guide dd { margin: 2px 0 0; color: var(--muted); }
@@ -526,7 +526,7 @@ body.has-sticky { padding-bottom: 76px; }
 [data-dated][hidden] { display: none !important; }
 
 /* ---------- warm editorial homepage (Joan, Oct 2026) ----------
-   Blue #ADDCFB is a small accent only here: the New this week dot, link underlines, the WhatsApp pill and a thin footer rule. */
+   Blue #ADDCFB is a small accent only here: the New this week dot, the WhatsApp pill and a thin footer rule. */
 body[data-page="home"] { background: #FBF7F0; }
 body[data-page="home"] .site-header { background: #FBF7F0; }
 .w-hero { position: relative; height: clamp(520px, 62vw, 820px); overflow: hidden; background: #d9c8b4; }
@@ -542,7 +542,8 @@ body[data-page="home"] .site-header { background: #FBF7F0; }
 .w-intro p.w-lede { font-size: clamp(1rem, 1.25vw, 1.125rem); line-height: 1.8; margin: 44px 0 0; color: #6b5346; }
 .w-pill { display: inline-block; margin-top: 40px; background: var(--blue); color: var(--walnut); font-size: .875rem; padding: 12px 26px; border-radius: 999px; letter-spacing: .02em; text-decoration: none; }
 .w-pill:hover { text-decoration: none; filter: brightness(.97); }
-body[data-page="home"] .text-link { text-decoration: none; border-bottom: 3px solid var(--blue); padding-bottom: 3px; white-space: nowrap; }
+body[data-page="home"] .text-link { text-decoration: none; border-bottom: 0; padding-bottom: 0; white-space: nowrap; }
+body[data-page="home"] .text-link:hover { opacity: .72; }
 body[data-page="home"] .eyebrow { color: #8a7262; letter-spacing: .2em; }
 .w-drop .eyebrow::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 1.5px var(--walnut); margin-right: 10px; vertical-align: 1px; }
 body[data-page="home"] .w-drop { padding-bottom: clamp(90px, 10vw, 150px); }
