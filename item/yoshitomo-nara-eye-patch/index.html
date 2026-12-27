@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#F5EFE4">
 <script>(function(){try{var l=location,p=l.pathname,z=/^\/zh(\/|$)/.test(p),q=new URLSearchParams(l.search),v=q.get("lang"),h=document.documentElement;if(z){h.setAttribute("data-lang","zh");h.setAttribute("lang","zh-Hant-HK");}if(v){q.delete("lang");var s=q.toString(),t=v==="zh"&&!z?"/zh"+p:v==="en"&&z?(p.replace(/^\/zh/,"")||"/"):p;if(t!==p)l.replace(t+(s?"?"+s:"")+l.hash);else history.replaceState(null,"",p+(s?"?"+s:"")+l.hash);}}catch(e){}})();</script>
 <link rel="preload" href="/assets/fonts/DMSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/CormorantGaramond-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" type="image/avif" imagesrcset="/assets/products/yoshitomo-nara-eye-patch/r/1-400.avif 400w, /assets/products/yoshitomo-nara-eye-patch/r/1-800.avif 800w" imagesizes="(min-width: 900px) 52vw, 100vw" fetchpriority="high">
 <link rel="stylesheet" href="/assets/css/site.css">
 <link rel="icon" href="/assets/brand/favicon.ico" sizes="any">
@@ -46,7 +47,7 @@
 <div class="announce"><p><span class="l-en">A new drop every week · Showroom viewings by appointment only</span></p></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="/" aria-label="Tack, tack! home"><img src="/assets/brand/logo-header.svg" alt="Tack, tack!" width="211" height="32"></a>
+    <a class="brand" href="/" aria-label="Tack, tack! home"><img class="brand-tt" src="/assets/brand/tt-mark.svg" alt="" width="32" height="27"><span class="brand-wordmark">Tack, tack!</span></a>
     <nav class="nav" aria-label="Main">
       <a href="/shop/"><span class="l-en">Shop</span></a>
       <a href="/sold/"><span class="l-en">Sold archive</span></a>
@@ -78,7 +79,7 @@
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <img src="/assets/brand/logo-header-reversed.svg" alt="Tack, tack!" width="224" height="34" loading="lazy">
+        <span class="brand-lockup brand-lockup-rev"><img class="brand-tt" src="/assets/brand/tt-mark-reversed.svg" alt="" width="40" height="34" loading="lazy"><span class="brand-wordmark">Tack, tack!</span></span>
         <p><span class="l-en">Pre-loved and limited design pieces, found with care and passed on in Hong Kong.</span></p>
         <div class="footer-pay" aria-label="Payment methods"><span>FPS</span><span>PayMe</span><span><span class="l-en">Bank transfer</span></span><span><span class="l-en">Cash</span></span><span><span class="l-en">PayPal (for overseas buyers)</span></span></div>
       </div>

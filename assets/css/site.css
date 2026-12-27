@@ -6,33 +6,22 @@
   font-style: normal;
   font-display: swap;
 }
-/* Display face: a Latin subset of Paytone One (SIL OFL 1.1, licence in assets/fonts/PaytoneOne-OFL.txt),
-   named Tack Display because Paytone/Paytone One are Reserved Font Names. Display headings only; body stays DM Sans.
-   Tack Display Fallback is metric-matched so the swap does not move the headline. */
+/* Display faces (SIL OFL 1.1): Cormorant Garamond for Latin, Noto Serif TC for Chinese.
+   Licences: assets/fonts/CormorantGaramond-OFL.txt and assets/fonts/NotoSerifTC-OFL.txt.
+   Headings use weight 600 with font-synthesis off. Body, nav, prices, buttons and chips stay DM Sans. */
 @font-face {
-  font-family: "Tack Display Fallback";
-  src: local("Arial"), local("Liberation Sans"), local("Arimo"), local("Nimbus Sans");
-  font-weight: 400; font-style: normal; font-display: swap;
-  size-adjust: 107.33%; ascent-override: 103.7%; descent-override: 26.37%; line-gap-override: 0%;
+  font-family: "Cormorant Garamond";
+  src: url("/assets/fonts/CormorantGaramond-VariableFont_wght.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
 }
 @font-face {
-  font-family: "Tack Display";
-  src: url("/assets/fonts/tack-display-latin.woff2") format("woff2");
-  font-weight: 400; font-style: normal; font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* CJK companion for display headings. Declared at weight 400 so a heading can stay
-   font-weight 400 (Tack Display has no other weight, and font-synthesis must stay off).
-   The local faces are the heavy cuts, so 野口勇 matches the weight of AKARI. */
-@font-face {
-  font-family: "Tack Display CJK";
-  src: local("PingFang HK Semibold"), local("PingFangHK-Semibold"),
-       local("PingFang TC Semibold"), local("PingFangTC-Semibold"),
-       local("Noto Sans TC Bold"), local("NotoSansTC-Bold"),
-       local("Noto Sans CJK TC Bold"), local("Noto Sans TC"), local("Noto Sans CJK TC"),
-       local("Microsoft JhengHei Bold"), local("Microsoft JhengHei");
-  font-weight: 400; font-style: normal; font-display: swap;
-  unicode-range: U+2E80-2EFF, U+2F00-2FDF, U+3000-303F, U+3100-312F, U+31C0-31EF, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FF00-FFEF;
+  font-family: "Noto Serif TC";
+  src: url("/assets/fonts/NotoSerifTC-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 :root {
@@ -50,7 +39,7 @@
   --radius-sm: 12px;
   --wrap: 1240px;
   --gutter: clamp(20px, 4vw, 48px);
-  --display: "Tack Display", "Tack Display Fallback", "DM Sans", system-ui, sans-serif;
+  --display: "Cormorant Garamond", "Noto Serif TC", serif;
   --font: "DM Sans", "PingFang HK", "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", system-ui, sans-serif;
   --shadow: 0 1px 2px rgba(75,46,33,.06), 0 8px 30px rgba(75,46,33,.06);
 }
@@ -82,15 +71,13 @@ button, input, select { font: inherit; color: inherit; }
 :focus-visible { outline: 2.5px solid var(--walnut); outline-offset: 3px; border-radius: 6px; }
 h1, h2, h3, h4 { font-weight: 600; line-height: 1.1; letter-spacing: -.022em; margin: 0 0 .5em; }
 html[data-lang="zh"] :is(h1, h2, h3, h4) { letter-spacing: .01em; line-height: 1.3; }
-/* display headings: Paytone One is a single heavy weight, so no faux bold and a touch less size */
+/* display headings: Cormorant Garamond 600 for Latin, Noto Serif TC for Chinese glyphs */
 :is(.hero h1, .page-head h1, .section-head h2, .story h2, h1.display) {
-  font-family: var(--display); font-weight: 400; font-synthesis: none; letter-spacing: -.012em; line-height: 1.04;
+  font-family: var(--display); font-weight: 600; font-synthesis: none; letter-spacing: 0; line-height: 1.04;
 }
-/* Chinese display headings keep Tack Display for Latin (HAY, AKARI, &Tradition, Seating)
-   and the heavy CJK face for 漢字. Weight stays 400 so Tack Display is not skipped or faux-bolded. */
 html[data-lang="zh"] :is(.hero h1, .page-head h1, .section-head h2, .story h2, h1.display) {
-  font-family: "Tack Display", "Tack Display CJK", "Tack Display Fallback", "PingFang HK", "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", var(--font);
-  font-weight: 400; font-synthesis: none; letter-spacing: .01em; line-height: 1.3;
+  font-family: var(--display);
+  font-weight: 600; font-synthesis: none; letter-spacing: 0; line-height: 1.3;
 }
 h1 { font-size: clamp(2.3rem, 5.6vw, 4.4rem); }
 h2 { font-size: clamp(1.6rem, 3.2vw, 2.4rem); }
@@ -114,8 +101,20 @@ html[data-lang="zh"] .label, html[data-lang="zh"] .eyebrow { letter-spacing: .12
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(245, 239, 228, .92); backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid transparent; transition: border-color .2s; }
 .site-header.scrolled { border-bottom-color: var(--line); }
 .header-inner { display: flex; align-items: center; gap: 12px; height: 52px; }
-.brand { flex: none; }
-.brand img { height: 27px; width: auto; }   /* Paytone lockup: keeps the mark >= 22 px (brand minimum) */
+.brand {
+  flex: none; display: inline-flex; align-items: center; gap: 8px;
+  text-decoration: none !important;
+}
+.brand-tt { height: 27px; width: auto; display: block; }
+.brand-wordmark {
+  display: inline-block; font-family: "Cormorant Garamond", serif; font-weight: 600; font-style: normal;
+  font-size: 40px; line-height: 1; letter-spacing: 0.005em; color: #4B2E21; white-space: nowrap;
+  font-synthesis: none;
+}
+.brand-lockup {
+  display: inline-flex; align-items: center; gap: 8px; text-decoration: none !important;
+}
+.brand-lockup-rev .brand-wordmark { color: #ADDCFB; }
 .nav { display: none; gap: 28px; margin-left: auto; font-size: 12px; font-weight: 400; }
 .nav a { text-decoration: none; padding: 6px 0; border-bottom: 1.5px solid transparent; }
 .nav a:hover, .nav a[aria-current="page"] { border-bottom-color: var(--walnut); }
@@ -127,12 +126,16 @@ html[data-lang="zh"] .label, html[data-lang="zh"] .eyebrow { letter-spacing: .12
 .lang-toggle:hover, .menu-btn:hover { background: var(--paper); }
 a.lang-toggle { text-decoration: none; letter-spacing: normal; }   /* the language switch is a real link to the paired /zh/ page */
 .menu-btn svg { width: 16px; height: 16px; }
-/* small phones: the Paytone lockup is wider, so the menu button goes icon-only (label kept for screen readers) */
+/* small phones: keep the wordmark on one line beside the language switch and Menu */
 @media (max-width: 389px) {
   .menu-btn { padding: 0 11px; }
   .menu-btn > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
-@media (max-width: 349px) { .brand img { height: 23px; } }
+@media (max-width: 760px) {
+  .brand, .brand-lockup { gap: 6px; }
+  .brand .brand-tt { height: 23px; }
+  .brand .brand-wordmark { font-size: 34px; }
+}
 .mobile-nav { border-top: 1px solid var(--line); background: var(--cream); padding: 8px var(--gutter) 24px; }
 .mobile-nav a { display: block; padding: 14px 0; font-size: 1.25rem; font-weight: 500; text-decoration: none; border-bottom: 1px solid var(--line); }
 .mobile-nav .mobile-meta { display: flex; gap: 16px; padding-top: 18px; font-size: .9rem; }
@@ -141,7 +144,6 @@ a.lang-toggle { text-decoration: none; letter-spacing: normal; }   /* the langua
   .nav { display: flex; }
   .header-actions { margin-left: 12px; }
   .menu-btn, .mobile-nav { display: none !important; }
-  .brand img { height: 32px; }
   .header-inner { height: 56px; gap: 24px; }
 }
 
@@ -239,12 +241,12 @@ html[data-lang="zh"] .badge { letter-spacing: .06em; font-size: .72rem; }
 .cat { display: flex; flex-direction: row; align-items: baseline; justify-content: flex-start; min-height: 0; padding: 22px 4px; border-radius: 0; background: transparent; text-decoration: none; border: 0; border-bottom: 1px solid var(--line); box-shadow: none; transition: opacity .2s; }
 .cat:hover { background: transparent; transform: none; opacity: .75; }
 .cat svg, .cat .count, .chip-btn .n, #result-count { display: none; }
-.cat h3 { margin: 0; font-family: var(--display), "Tack Display CJK", sans-serif; font-size: clamp(1.35rem, 2.4vw, 1.75rem); font-weight: 400; letter-spacing: -.015em; }
+.cat h3 { margin: 0; font-family: var(--display); font-size: clamp(1.35rem, 2.4vw, 1.75rem); font-weight: 600; font-synthesis: none; letter-spacing: 0; }
 .cat.is-empty { background: transparent; }
 .brand-row { display: flex; flex-direction: column; flex-wrap: nowrap; gap: 0; border-top: 1px solid var(--line); }
 .shop-browse { margin: 28px 0 0; font-size: .92rem; }
 .brand-line, .brand-pill { display: block; padding: 14px 0; border-radius: 0; background: transparent; border: 0; border-bottom: 1px solid var(--line); min-width: 0; text-decoration: none; color: var(--walnut); box-shadow: none; }
-.brand-line strong, .brand-pill strong { font-family: var(--display), "Tack Display CJK", sans-serif; font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 400; letter-spacing: -.01em; }
+.brand-line strong, .brand-pill strong { font-family: var(--display); font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 600; font-synthesis: none; letter-spacing: 0; }
 .brand-pill span { display: none; }
 .brand-line:hover, .brand-pill:hover { background: transparent; opacity: .72; }
 
@@ -340,7 +342,8 @@ html[data-lang="zh"] p.official-dealer { letter-spacing: .02em; font-size: .8rem
 .notices li { padding: 10px 14px; border-radius: 10px; background: var(--paper); border: 1px solid var(--line); font-size: .92rem; line-height: 1.5; }
 .page-head .notices { max-width: 60ch; }
 .photo-note { font-size: .8rem; color: var(--muted); margin-top: 10px; }
-.pdp-info h1 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); margin: .25em 0 .35em; }
+.pdp-info h1 { font-family: var(--display); font-weight: 600; font-synthesis: none; letter-spacing: 0; font-size: clamp(1.9rem, 3.6vw, 2.8rem); margin: .25em 0 .35em; }
+html[data-lang="zh"] .pdp-info h1 { letter-spacing: 0; }
 .pdp-price { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; font-size: 1.6rem; font-weight: 600; margin: 14px 0 6px; }
 .pdp-price .retail { font-size: .88rem; font-weight: 400; color: var(--muted); }
 .sold-label { display: inline-block; font-size: .68rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--walnut); border: 1px solid rgba(75, 46, 33, .35); border-radius: 0; background: transparent; padding: 3px 8px; }
@@ -434,7 +437,9 @@ body.has-sticky { padding-bottom: 76px; }
 .site-footer a:hover { text-decoration: underline; }
 .footer-top { display: grid; gap: 36px; }
 @media (min-width: 900px) { .footer-top { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
-.footer-brand img { height: 34px; width: auto; margin-bottom: 18px; }
+.footer-brand .brand-lockup { margin-bottom: 18px; }
+.footer-brand .brand-tt { height: 34px; }
+.footer-brand .brand-wordmark { font-size: 46px; color: #ADDCFB; }
 .footer-brand p { color: rgba(245,239,228,.75); max-width: 36ch; font-size: .94rem; }
 .site-footer h2 { font-size: .72rem; letter-spacing: .15em; text-transform: uppercase; font-weight: 600; color: var(--blue); margin: 4px 0 14px; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 9px; font-size: .95rem; }
@@ -533,11 +538,12 @@ body[data-page="home"] .site-header { background: #FBF7F0; }
 .w-hero picture, .w-hero img { display: block; width: 100%; height: 100%; }
 .w-hero img { object-fit: cover; object-position: 50% 50%; }
 .w-hero-text { position: absolute; left: clamp(24px, 5vw, 72px); top: 56%; color: var(--walnut); margin: 0; }
-.w-hero-title { display: block; font-family: var(--display); font-size: clamp(2.9rem, 5.8vw, 5.25rem); line-height: 1; letter-spacing: -.012em; }
-.w-hero-sub { display: block; margin-top: 18px; font-family: var(--display); font-size: clamp(.9rem, 1.4vw, 1.25rem); }
+.w-hero-title { display: block; font-family: var(--display); font-weight: 600; font-synthesis: none; font-size: clamp(2.9rem, 5.8vw, 5.25rem); line-height: 1; letter-spacing: 0; }
+.w-hero-sub { display: block; margin-top: 18px; font-family: var(--display); font-weight: 600; font-synthesis: none; font-size: clamp(.9rem, 1.4vw, 1.25rem); letter-spacing: 0; }
 .w-hero-sub a { text-decoration: none; color: inherit; }
 .w-intro { max-width: 720px; margin: 0 auto; padding: clamp(88px, 10vw, 150px) 26px clamp(88px, 9vw, 140px); text-align: center; }
-.w-intro h1 { font-size: clamp(2rem, 3.2vw, 2.9rem); margin: 22px 0 0; }
+.w-intro h1 { font-family: var(--display); font-weight: 600; font-synthesis: none; letter-spacing: 0; font-size: clamp(2rem, 3.2vw, 2.9rem); margin: 22px 0 0; }
+html[data-lang="zh"] .w-intro h1 { letter-spacing: 0; }
 .w-intro .w-slogan { font-family: var(--font); font-size: clamp(1.2rem, 1.7vw, 1.5rem); line-height: 1.7; margin-top: 18px; font-weight: 300; letter-spacing: 2px; }
 .w-intro p.w-lede { font-size: clamp(1rem, 1.25vw, 1.125rem); line-height: 1.8; margin: 44px 0 0; color: #6b5346; }
 .w-pill { display: inline-block; margin-top: 40px; background: var(--blue); color: var(--walnut); font-size: .875rem; padding: 12px 26px; border-radius: 999px; letter-spacing: .02em; text-decoration: none; }
@@ -554,8 +560,8 @@ body[data-page="home"] .grid-4 { gap: clamp(36px, 4vw, 52px) clamp(20px, 2.5vw, 
 .w-tile { position: relative; display: block; aspect-ratio: 4 / 5; overflow: hidden; text-decoration: none; color: var(--walnut); }
 .w-tile picture, .w-tile img { display: block; width: 100%; height: 100%; }
 .w-tile img { object-fit: cover; }
-.w-tile-t { position: absolute; left: 0; right: 0; top: 9%; text-align: center; font-family: var(--display); font-size: clamp(2.2rem, 3.4vw, 3rem); line-height: 1.05; }
-.w-tile-c { position: absolute; left: 0; right: 0; top: calc(9% + 64px); text-align: center; font-family: var(--display); font-size: clamp(.95rem, 1.3vw, 1.125rem); }
+.w-tile-t { position: absolute; left: 0; right: 0; top: 9%; text-align: center; font-family: var(--display); font-weight: 600; font-synthesis: none; font-size: clamp(2.2rem, 3.4vw, 3rem); line-height: 1.05; letter-spacing: 0; }
+.w-tile-c { position: absolute; left: 0; right: 0; top: calc(9% + 64px); text-align: center; font-family: var(--display); font-weight: 600; font-synthesis: none; font-size: clamp(.95rem, 1.3vw, 1.125rem); letter-spacing: 0; }
 .w-tile.is-light { color: #F6EFE3; }
 .w-tile.is-right .w-tile-t, .w-tile.is-right .w-tile-c { text-align: right; left: auto; right: 40px; }
 body[data-page="home"] .panel-blue, body[data-page="home"] .panel-paper { background: transparent; }
@@ -575,7 +581,7 @@ body[data-page="home"] .site-footer { border-top: 3px solid var(--blue); margin-
 /* warm editorial story: no box, white space, a short #ADDCFB rule as the only accent */
 .story.story-warm { background: none; border-radius: 0; padding: clamp(24px, 4vw, 48px) 0; }
 .story.story-warm .eyebrow::before { content: ""; display: block; width: 32px; height: 3px; background: #ADDCFB; border-radius: 2px; margin-bottom: 12px; }
-.story.story-warm h2 { font-family: var(--display); }
+.story.story-warm h2 { font-family: var(--display); font-weight: 600; font-synthesis: none; letter-spacing: 0; }
 
 /* Betty TK1 hero: the lifestyle photo is busy behind the left-hand title.
    A cream plate keeps the walnut type readable. Desktop sits low enough
@@ -654,7 +660,7 @@ body[data-page="sold"] .page-head > p { max-width: 42ch; color: var(--muted); fo
 .w-tile.is-captioned .w-caption { padding: 14px 4px 8px; display: flex; flex-direction: column; gap: 4px; }
 .w-tile.is-captioned .w-tile-t,
 .w-tile.is-captioned .w-tile-c { position: static; left: auto; right: auto; top: auto; text-align: left; max-width: none; color: var(--walnut); }
-.w-tile.is-captioned .w-tile-t { font-family: var(--display), "Tack Display CJK", sans-serif; font-size: clamp(1.25rem, 2vw, 1.55rem); line-height: 1.15; }
+.w-tile.is-captioned .w-tile-t { font-family: var(--display); font-weight: 600; font-synthesis: none; letter-spacing: 0; font-size: clamp(1.25rem, 2vw, 1.55rem); line-height: 1.15; }
 .w-tile.is-captioned .w-tile-c { font-family: var(--font); font-size: .92rem; color: var(--muted); letter-spacing: .01em; }
 @media (max-width: 600px) {
   .w-tile.is-captioned .w-tile-t,
