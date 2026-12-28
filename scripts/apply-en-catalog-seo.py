@@ -163,6 +163,10 @@ PAGES = {
         "Sold: Heller Swell Mini · Blue | Tack, tack!",
         "Heller Swell Mini in Blue has found a new home. WhatsApp us for something similar.",
     ),
+    "item/hay-door-mat-trio-blue/index.html": (
+        "Sold: HAY Door Mat (Trio) · Blue | Tack, tack!",
+        "HAY Door Mat (Trio) · Blue has found a new home. WhatsApp us for something similar.",
+    ),
     "item/heller-swell-mini-red-orange/index.html": (
         "Sold: Heller Swell Mini · Red Orange | Tack, tack!",
         "Heller Swell Mini in Red Orange has found a new home. WhatsApp us for something similar.",
